@@ -7,10 +7,11 @@ import Footer from "@/components/Footer";
 import FadeUp from "@/components/FadeUp";
 import CompactVideoShowcase from "@/components/CompactVideoShowcase";
 import { PROJECTS_DATA, CATEGORIES_DATA } from "@/data/projectsData";
+import { SITE_URL } from "@/lib/site";
 
 export const instant = false;
 
-const BASE_URL = "https://dhineshdevtech.vercel.app";
+const BASE_URL = SITE_URL;
 
 export function generateStaticParams() {
   return Object.keys(PROJECTS_DATA).map((slug) => ({ slug }));
@@ -76,44 +77,75 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   const category = CATEGORIES_DATA[project.categoryKey];
 
   const isVideoAd = project.categoryKey === "ai-videos";
-  const projectSchema = isVideoAd
-    ? {
-        "@context": "https://schema.org",
-        "@type": "VideoObject",
-        name: project.title,
-        description: project.tagline,
-        thumbnailUrl: `${BASE_URL}${project.thumbnail || "/profile.webp"}`,
-        uploadDate: "2026-10-28",
-        contentUrl: `${BASE_URL}${project.videoUrl}`,
-        creator: {
-          "@type": "Person",
-          name: "Dhinesh",
-          url: BASE_URL,
-        },
-        productionCompany: {
-          "@type": "Organization",
-          name: "Strategy 360",
-          location: "Chennai, Tamil Nadu, India",
-        },
-      }
-    : {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        name: project.title,
-        description: project.tagline,
-        applicationCategory: project.categoryKey,
-        operatingSystem: project.categoryKey === "mobile" ? "Android, iOS" : "Web Browser",
-        author: {
-          "@type": "Person",
-          name: "Dhinesh",
-          url: BASE_URL,
-        },
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "USD",
-        },
-      };
+  const projectUrl = `${BASE_URL}/projects/${slug}`;
+  const projectSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      isVideoAd
+        ? {
+            "@type": "VideoObject",
+            "@id": `${projectUrl}#project`,
+            url: projectUrl,
+            name: project.title,
+            description: project.tagline,
+            thumbnailUrl: `${BASE_URL}${project.thumbnail || "/profile.webp"}`,
+            uploadDate: "2026-10-28",
+            contentUrl: `${BASE_URL}${project.videoUrl}`,
+            creator: {
+              "@type": "Person",
+              name: "Dhinesh",
+              url: BASE_URL,
+            },
+            productionCompany: {
+              "@type": "Organization",
+              name: "Strategy 360",
+              location: "Chennai, Tamil Nadu, India",
+            },
+          }
+        : {
+            "@type": "SoftwareApplication",
+            "@id": `${projectUrl}#project`,
+            url: projectUrl,
+            name: project.title,
+            description: project.tagline,
+            applicationCategory: project.categoryKey,
+            operatingSystem: project.categoryKey === "mobile" ? "Android, iOS" : "Web Browser",
+            author: {
+              "@type": "Person",
+              name: "Dhinesh",
+              url: BASE_URL,
+            },
+            offers: {
+              "@type": "Offer",
+              price: "0",
+              priceCurrency: "USD",
+            },
+          },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: BASE_URL,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Projects",
+            item: `${BASE_URL}/projects`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: project.title,
+            item: projectUrl,
+          },
+        ],
+      },
+    ],
+  };
 
   return (
     <div className="relative min-h-screen bg-[var(--background)] text-[var(--foreground)] selection:bg-[#0066ff]/20 selection:text-slate-900 flex flex-col justify-between">

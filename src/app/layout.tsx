@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,7 +13,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const BASE_URL = "https://dhineshdevtech.vercel.app";
+const BASE_URL = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -54,7 +55,7 @@ export const metadata: Metadata = {
     telephone: false,
   },
   alternates: {
-    canonical: BASE_URL,
+    canonical: "./",
   },
   openGraph: {
     type: "website",
@@ -133,6 +134,21 @@ const jsonLd = {
         addressRegion: "Tamil Nadu",
         addressCountry: "IN",
       },
+      areaServed: [
+        { "@type": "City", name: "Chennai" },
+        { "@type": "State", name: "Tamil Nadu" },
+        { "@type": "Country", name: "India" },
+        "Worldwide",
+      ],
+      hasOccupation: {
+        "@type": "Occupation",
+        name: "Full-Stack Software Engineer & AI Video Creator",
+        occupationLocation: {
+          "@type": "City",
+          name: "Chennai",
+        },
+        skills: "Next.js, React Native, Flutter, TypeScript, Python, Firebase, Generative AI Video",
+      },
       sameAs: [
         "https://github.com/dhineshdevtech",
         "https://www.linkedin.com/in/dhineshdevtech/",
@@ -175,6 +191,21 @@ const jsonLd = {
         "@id": `${BASE_URL}/#person`,
       },
       inLanguage: "en-US",
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${BASE_URL}/#profilepage`,
+      url: BASE_URL,
+      name: "Dhinesh — Engineering Portfolio & AI Studio",
+      isPartOf: {
+        "@id": `${BASE_URL}/#website`,
+      },
+      about: {
+        "@id": `${BASE_URL}/#person`,
+      },
+      mainEntity: {
+        "@id": `${BASE_URL}/#person`,
+      },
     },
   ],
 };

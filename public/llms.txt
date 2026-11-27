@@ -1,0 +1,32 @@
+# Dhinesh — Full-Stack Web & Mobile Developer • AI Video Creator
+
+> Portfolio, engineering case studies, and commercial AI video production studio of Dhinesh (Dhinesh V / dhineshdevtech), based in Chennai, Tamil Nadu, India.
+
+Canonical Website: https://www.dhineshbuilds.com
+
+## Overview
+Dhinesh is a full-stack software engineer, cross-platform mobile application developer, and commercial AI video creator based in Chennai, India, available for software engineering roles, freelance product builds, and AI commercial video commissions worldwide.
+
+- **Primary Stack**: Next.js, React, React Native, Flutter, TypeScript, Python, Node.js, Firebase Firestore, Supabase, Tailwind CSS.
+- **AI Video Pipeline**: Gemini Veo, Google Vids, CapCut, and commercial generative AI storytelling at Strategy 360.
+- **Location**: Chennai, Tamil Nadu, India (IST / UTC+5:30) — available for global remote collaboration.
+- **Contact**: dhineshbuilder@gmail.com | +91 9025873422
+
+## Core Pages
+- [Home](https://www.dhineshbuilds.com): Overview of featured engineering work, AI video commercials, services, and tech stack.
+- [Projects Directory](https://www.dhineshbuilds.com/projects): Full catalog of production mobile apps, web platforms, POS systems, and commercial AI video campaigns.
+- [About](https://www.dhineshbuilds.com/about): Engineering philosophy, production architecture approach, and background.
+- [Resume](https://www.dhineshbuilds.com/resume): Technical skills, production accomplishments, education, and career experience.
+- [Certificates](https://www.dhineshbuilds.com/certificates): Verified technical credentials in Python (myGyan) and Web Development (Corizo).
+- [Contact](https://www.dhineshbuilds.com/contact): Project inquiries, engineering roles, and AI video ad commissions.
+
+## Flagship Projects
+- [MPNMJEC Bus Tracking Platform](https://www.dhineshbuilds.com/projects/mpnmjec-bus-tracker): Live on Google Play Store; real-time college fleet GPS tracking with Flutter, Node.js WebSockets, Leaflet, and Supabase.
+- [VANYA Luxury E-Commerce](https://www.dhineshbuilds.com/projects/vanya-ecommerce): Full-stack Next.js 16 & React 19 e-commerce platform featuring AI Virtual Try-On, Razorpay checkout, and atomic Firebase stock locking.
+- [Bubbleworks POS](https://www.dhineshbuilds.com/projects/bubbleworks-pos): Multi-branch cloud laundry POS with 80mm/58mm Web Bluetooth thermal printing and Firebase Firestore sync.
+- [QuizForge AI](https://www.dhineshbuilds.com/projects/quizforge-ai): AI-powered assessment and anti-cheating examination platform powered by Groq LPU AI and Firebase.
+
+## Social & Developer Profiles
+- GitHub: https://github.com/dhineshdevtech
+- LinkedIn: https://www.linkedin.com/in/dhineshdevtech/
+- Instagram: https://www.instagram.com/dhinesh.devtech

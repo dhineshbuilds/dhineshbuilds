@@ -1,7 +1,8 @@
 import { MetadataRoute } from "next";
 import { PROJECTS_DATA } from "@/data/projectsData";
+import { SITE_URL } from "@/lib/site";
 
-const BASE_URL = "https://dhineshdevtech.vercel.app";
+const BASE_URL = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const currentDate = new Date().toISOString();
