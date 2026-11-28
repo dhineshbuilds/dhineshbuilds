@@ -261,7 +261,7 @@ export default function Navbar() {
                 <span className="text-blue-200" aria-hidden="true">•</span>
                 <span>Published Android Apps on Google Play Store</span>
                 <span className="text-blue-200" aria-hidden="true">•</span>
-                <span>Next.js, Flutter, React Native &amp; Cloud POS Systems</span>
+                <span>Next.js, React, Flutter &amp; Cloud POS Systems</span>
                 <span className="text-blue-200" aria-hidden="true">•</span>
                 <span>Commercial AI Video Ads &amp; Brand Reels</span>
                 <span className="text-blue-200" aria-hidden="true">•</span>

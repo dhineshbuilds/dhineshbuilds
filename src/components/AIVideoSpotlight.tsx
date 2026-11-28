@@ -71,6 +71,8 @@ function VideoPlayerCard({
             loop
             muted={isMuted}
             preload="none"
+            controlsList="nodownload"
+            disablePictureInPicture
             className="w-full h-full object-cover"
             onPlay={() => setIsPlaying(true)}
             onPause={() => setIsPlaying(false)}

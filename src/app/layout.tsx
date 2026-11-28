@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import ContentProtection from "@/components/ContentProtection";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -225,6 +226,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="min-h-full flex flex-col">
+        <ContentProtection />
         <a href="#main-content" className="skip-to-content">
           Skip to main content
         </a>

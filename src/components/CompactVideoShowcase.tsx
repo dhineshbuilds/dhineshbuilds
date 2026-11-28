@@ -89,6 +89,8 @@ export default function CompactVideoShowcase({
           loop
           muted={isMuted}
           preload="metadata"
+          controlsList="nodownload"
+          disablePictureInPicture
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
           onTimeUpdate={handleTimeUpdate}
