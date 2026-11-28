@@ -100,9 +100,9 @@ export default function ContactCTA() {
   return (
     <section
       id="contact"
-      className="relative py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white text-slate-900 border-t border-[#bfd8f6]/60"
+      className="relative py-8 sm:py-10 px-4 sm:px-6 lg:px-8 bg-white text-slate-900 border-t border-[#bfd8f6]/60"
     >
-      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-10">
+      <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         
         {/* ========================================================================= */}
         {/* SECTION HEADER                                                            */}
@@ -418,57 +418,6 @@ export default function ContactCTA() {
                     </button>
                   </div>
                 </div>
-              </div>
-            </div>
-
-            {/* CARD 3: Location & Profiles */}
-            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#0070f3] hover:shadow-[0_6px_20px_rgba(0,112,243,0.08)] transition-all text-left space-y-3">
-              <div className="flex items-start gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#0070f3] flex items-center justify-center shrink-0">
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
-                </div>
-
-                <div className="space-y-0.5 min-w-0 flex-1">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
-                    Location &amp; Remote
-                  </span>
-                  <span className="text-xs sm:text-sm font-bold text-slate-900 block">
-                    Chennai, Tamil Nadu, India
-                  </span>
-                  <p className="text-xs text-slate-500">
-                    Open to Onsite, Hybrid &amp; Global Remote Roles
-                  </p>
-                </div>
-              </div>
-
-              {/* Profiles Row */}
-              <div className="pt-2 border-t border-[#e2ecf8] grid grid-cols-2 gap-2">
-                <a
-                  href="https://www.linkedin.com/in/dhineshdevtech/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-2 rounded-xl bg-white border border-[#bfd8f6] hover:border-[#0070f3] hover:bg-[#f0f7ff] transition-all flex items-center justify-between group/link"
-                >
-                  <span className="text-xs font-bold text-slate-700 group-hover/link:text-[#0070f3]">
-                    LinkedIn
-                  </span>
-                  <span className="text-xs text-[#0070f3]">↗</span>
-                </a>
-
-                <a
-                  href="https://github.com/dhineshdevtech"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-2 rounded-xl bg-white border border-[#bfd8f6] hover:border-[#0070f3] hover:bg-[#f0f7ff] transition-all flex items-center justify-between group/link"
-                >
-                  <span className="text-xs font-bold text-slate-700 group-hover/link:text-[#0070f3]">
-                    GitHub
-                  </span>
-                  <span className="text-xs text-[#0070f3]">↗</span>
-                </a>
               </div>
             </div>
 

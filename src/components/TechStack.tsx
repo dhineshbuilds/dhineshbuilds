@@ -367,6 +367,14 @@ const techCategories: TechCategory[] = [
         ),
       },
       {
+        name: "Claude",
+        icon: (
+          <svg className="w-4 h-4 text-[#D97757]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+            <path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9" />
+          </svg>
+        ),
+      },
+      {
         name: "CapCut",
         icon: (
           <svg className="w-4 h-4 text-slate-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
@@ -384,95 +392,74 @@ const techCategories: TechCategory[] = [
       },
     ],
   },
-];
-
-interface SecondaryTool {
-  name: string;
-  icon: React.ReactNode;
-}
-
-const secondaryTools: SecondaryTool[] = [
   {
-    name: "Postman",
-    icon: (
-      <svg className="w-3.5 h-3.5 text-[#FF6C37]" viewBox="0 0 24 24" fill="currentColor">
-        <circle cx="12" cy="12" r="10" fill="#FF6C37" />
-        <path d="M12 7l4 5-4 5-1.5-1.5L13 12l-2.5-3.5L12 7z" fill="#ffffff" />
+    id: "deployment",
+    title: "Deployment & Hosting",
+    icon: (cls = "w-5 h-5") => (
+      <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"
+        />
       </svg>
     ),
-  },
-  {
-    name: "Vercel",
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none">
-        <path d="M12 2L24 22H0L12 2z" fill="#000000" />
-      </svg>
-    ),
-  },
-  {
-    name: "Render",
-    icon: (
-      <svg className="w-3.5 h-3.5 text-cyan-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
-        <path d="M17.5 19H9a7 7 0 116.71-9h1.79a4.5 4.5 0 110 9z" fill="#e0f2fe" />
-      </svg>
-    ),
-  },
-  {
-    name: "Bluetooth Web APIs",
-    icon: (
-      <svg className="w-3.5 h-3.5 text-[#0A84FF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M6.5 6.5l11 11L12 23V1l5.5 5.5-11 11" />
-      </svg>
-    ),
-  },
-  {
-    name: "JWT Authentication",
-    icon: (
-      <svg className="w-3.5 h-3.5 text-fuchsia-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#fae8ff" />
-      </svg>
-    ),
-  },
-  {
-    name: "Figma",
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none">
-        <path d="M8 2h4v4H8z" fill="#F24E1E" />
-        <path d="M12 2h4a4 4 0 010 8h-4V2z" fill="#FF7262" />
-        <path d="M8 6h4v4H8z" fill="#A259FF" />
-        <path d="M8 10h4v4H8z" fill="#1ABCFE" />
-        <circle cx="14" cy="12" r="2" fill="#1ABCFE" />
-        <path d="M8 14h4v4a4 4 0 01-4-4z" fill="#0ACF83" />
-      </svg>
-    ),
-  },
-  {
-    name: "Android Studio",
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none">
-        <rect width="24" height="24" rx="4" fill="#3DDC84" />
-        <circle cx="8.5" cy="11.5" r="1" fill="#ffffff" />
-        <circle cx="15.5" cy="11.5" r="1" fill="#ffffff" />
-        <path d="M6 7l2 3m10-3l-2 3" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" />
-      </svg>
-    ),
-  },
-  {
-    name: "VS Code",
-    icon: (
-      <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none">
-        <rect width="24" height="24" rx="4" fill="#007ACC" />
-        <path d="M17 3l-8 7-4-3-2 1.5v11l2 1.5 4-3 8 7 4-2V5l-4-2z" fill="#ffffff" transform="scale(0.8) translate(3,3)" />
-      </svg>
-    ),
-  },
-  {
-    name: "AI-Assisted Engineering",
-    icon: (
-      <svg className="w-3.5 h-3.5 text-amber-500" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z" />
-      </svg>
-    ),
+    skills: [
+      {
+        name: "Vercel",
+        icon: (
+          <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L24 22H0L12 2z" fill="#000000" />
+          </svg>
+        ),
+      },
+      {
+        name: "Render",
+        icon: (
+          <svg className="w-4 h-4 text-cyan-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+            <path d="M17.5 19H9a7 7 0 116.71-9h1.79a4.5 4.5 0 110 9z" fill="#e0f2fe" />
+          </svg>
+        ),
+      },
+      {
+        name: "Hostinger",
+        icon: (
+          <svg className="w-4 h-4 text-[#673DE6]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M5 3v18h4v-7h6v7h4V3h-4v7H9V3H5z" />
+          </svg>
+        ),
+      },
+      {
+        name: "GoDaddy",
+        icon: (
+          <svg className="w-4 h-4 text-[#00A4A6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 010 18M12 3a14 14 0 000 18" />
+          </svg>
+        ),
+      },
+      {
+        name: "VPS Hosting",
+        icon: (
+          <svg className="w-4 h-4 text-slate-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <rect x="3" y="4" width="18" height="6" rx="1.5" />
+            <rect x="3" y="14" width="18" height="6" rx="1.5" />
+            <circle cx="7" cy="7" r="1" fill="currentColor" />
+            <circle cx="7" cy="17" r="1" fill="currentColor" />
+          </svg>
+        ),
+      },
+      {
+        name: "DNS & SSL",
+        icon: (
+          <svg className="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M9 12l2 2 4-4" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        ),
+      },
+    ],
   },
 ];
 
@@ -504,7 +491,7 @@ export default function TechStack() {
     <section
       ref={sectionRef}
       id="skills"
-      className="relative py-12 sm:py-14 lg:py-16 px-6 sm:px-8 lg:px-12 bg-white text-slate-900 border-t border-slate-200/80 overflow-hidden"
+      className="relative py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-white text-slate-900 border-t border-slate-200/80 overflow-hidden"
     >
       <div className="max-w-6xl mx-auto space-y-8 sm:space-y-10">
         {/* Section Header */}
@@ -567,33 +554,6 @@ export default function TechStack() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Bottom 'Also working with' Strip */}
-        <div
-          className={`pt-2 transition-all duration-500 delay-300 ease-out ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-        >
-          <div className="p-5 sm:p-6 rounded-xl bg-slate-50/80 border border-slate-200 shadow-2xs flex flex-col sm:flex-row items-center sm:items-baseline gap-3 text-center sm:text-left">
-            <span className="font-bold text-xs sm:text-sm text-slate-800 uppercase tracking-wide whitespace-nowrap flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#0066ff]" />
-              Also working with:
-            </span>
-            <div className="flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
-              {secondaryTools.map((tool) => (
-                <span
-                  key={tool.name}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium text-slate-700 bg-white border border-slate-200 hover:border-slate-300 transition-colors select-none"
-                >
-                  <span className="w-3.5 h-3.5 flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                    {tool.icon}
-                  </span>
-                  <span>{tool.name}</span>
-                </span>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </section>

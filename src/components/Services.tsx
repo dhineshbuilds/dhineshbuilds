@@ -4,22 +4,18 @@ import { useState, useEffect, useRef } from "react";
 
 interface ServiceItem {
   id: string;
-  number: string;
   title: string;
   description: string;
-  tags: string[];
   icon: (cls?: string) => React.ReactNode;
 }
 
 const servicesList: ServiceItem[] = [
   {
     id: "flutter-mobile",
-    number: "01",
-    title: "Flutter Mobile Apps",
+    title: "Mobile Apps",
     description:
-      "High-performance Android & cross-platform mobile apps, built for scale and published directly to the Google Play Store.",
-    tags: ["Flutter", "Dart", "Android", "Google Play Console"],
-    icon: (cls = "w-6 h-6") => (
+      "Play Store Flutter & Android apps built for speed, live GPS, and offline reliability.",
+    icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path
           strokeLinecap="round"
@@ -32,12 +28,10 @@ const servicesList: ServiceItem[] = [
   },
   {
     id: "fullstack-web",
-    number: "02",
-    title: "Full-Stack Web Apps",
+    title: "Full-Stack Web & POS",
     description:
-      "Fast, responsive web applications and modern dashboards built with clean architecture, high performance, and SEO in mind.",
-    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    icon: (cls = "w-6 h-6") => (
+      "Next.js platforms, e-commerce checkouts, dashboards, and thermal-print POS systems.",
+    icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path
           strokeLinecap="round"
@@ -50,12 +44,10 @@ const servicesList: ServiceItem[] = [
   },
   {
     id: "ai-video-ads",
-    number: "03",
-    title: "Realistic AI Video Ads",
+    title: "AI Video Ads",
     description:
-      "High-converting 9:16 vertical video commercials and promotional campaigns engineered to drive real product sales.",
-    tags: ["Google Vids", "Gemini Veo", "ChatGPT", "CapCut", "Edits"],
-    icon: (cls = "w-6 h-6") => (
+      "High-converting 9:16 vertical product commercials engineered to drive real sales.",
+    icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path
           strokeLinecap="round"
@@ -68,12 +60,10 @@ const servicesList: ServiceItem[] = [
   },
   {
     id: "backend-cloud",
-    number: "04",
-    title: "Backend & Real-Time Cloud",
+    title: "Real-Time Cloud & APIs",
     description:
-      "Scalable REST APIs, live GPS telemetry, and cloud database architectures with instant real-time data synchronization.",
-    tags: ["Node.js", "Supabase", "Firebase", "WebSockets"],
-    icon: (cls = "w-6 h-6") => (
+      "Scalable Node.js APIs, WebSockets, and instant Firebase/Supabase data sync.",
+    icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path
           strokeLinecap="round"
@@ -114,72 +104,47 @@ export default function Services() {
     <section
       ref={sectionRef}
       id="services"
-      className="relative py-12 sm:py-14 lg:py-16 px-6 sm:px-8 lg:px-12 bg-slate-50/60 text-slate-900 border-t border-slate-200/80 overflow-hidden"
+      className="relative py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-slate-50/60 text-slate-900 border-t border-slate-200/80 overflow-hidden"
     >
-      <div className="max-w-5xl mx-auto space-y-8 sm:space-y-10">
-        {/* Section Header */}
+      <div className="max-w-6xl mx-auto space-y-5 sm:space-y-6">
+        {/* Compact Section Header */}
         <div
-          className={`space-y-3 max-w-3xl text-left transition-all duration-700 ease-out ${
+          className={`space-y-1.5 text-left transition-all duration-700 ease-out ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
             <span>CORE CAPABILITIES</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.1]">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-tight">
             Software Development &amp; AI Video Creation
           </h2>
-
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            I develop production-ready mobile and web applications that scale, and produce realistic AI video commercials that drive real sales.
-          </p>
         </div>
 
-        {/* 2x2 Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+        {/* Ultra-Slim 4-Column Strip */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
           {servicesList.map((service, index) => (
             <div
               key={service.id}
-              style={{ transitionDelay: `${index * 80}ms` }}
-              className={`h-full flex flex-col transition-all duration-500 ease-out ${
-                isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+              style={{ transitionDelay: `${index * 60}ms` }}
+              className={`h-full transition-all duration-500 ease-out ${
+                isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
-              <div className="group relative flex flex-col justify-between h-full p-6 sm:p-7 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0066ff] hover:shadow-md transition-[border-color,box-shadow] duration-200 overflow-hidden space-y-5">
-                {/* Top Row: Index Badge & Clean Icon */}
-                <div className="flex items-center justify-between">
-                  <span className="font-mono text-xs font-bold tracking-wider text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">
-                    {service.number}
-                  </span>
-
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#0066ff] group-hover:bg-[#0066ff] group-hover:text-white transition-[background-color,color] duration-200">
-                    {service.icon("w-5 h-5")}
-                  </div>
+              <div className="group h-full p-4 sm:p-5 rounded-xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-2xs hover:shadow-sm transition-[border-color,box-shadow] duration-200 flex flex-col gap-3">
+                <div className="w-9 h-9 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#0066ff] group-hover:bg-[#0066ff] group-hover:text-white transition-[background-color,color] duration-200">
+                  {service.icon("w-4.5 h-4.5")}
                 </div>
 
-                {/* Title & Description */}
-                <div className="space-y-2 flex-1">
-                  <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
+                <div className="space-y-1">
+                  <h3 className="text-base font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
                     {service.title}
                   </h3>
-
-                  <p className="text-sm text-slate-600 leading-relaxed font-normal">
+                  <p className="text-xs text-slate-600 leading-relaxed">
                     {service.description}
                   </p>
-                </div>
-
-                {/* Tech Stack Pills */}
-                <div className="pt-3 flex flex-wrap gap-1.5 border-t border-slate-100">
-                  {service.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="px-2 py-0.5 rounded-md text-[11px] font-medium text-slate-600 bg-slate-50 border border-slate-200"
-                    >
-                      {tag}
-                    </span>
-                  ))}
                 </div>
               </div>
             </div>

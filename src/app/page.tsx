@@ -4,7 +4,6 @@ import FeaturedWork from "@/components/FeaturedWork";
 import AIVideoSpotlight from "@/components/AIVideoSpotlight";
 import Services from "@/components/Services";
 import TechStack from "@/components/TechStack";
-import Approach from "@/components/Approach";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
 
@@ -30,9 +29,6 @@ export default function Home() {
 
         {/* Tech Stack & Arsenal Section */}
         <TechStack />
-
-        {/* Engineering Approach & Practices */}
-        <Approach />
 
         {/* Final Contact Call-to-Action Section */}
         <ContactCTA />

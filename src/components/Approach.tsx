@@ -117,24 +117,11 @@ export default function Approach() {
     return () => observer.disconnect();
   }, []);
 
-  const scrollTo = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      const navOffset = 80;
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - navOffset;
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth",
-      });
-    }
-  };
-
   return (
     <section
       ref={sectionRef}
       id="approach"
-      className="relative py-12 sm:py-14 lg:py-16 px-6 sm:px-8 lg:px-12 bg-white text-slate-900 border-t border-slate-200/80 overflow-hidden"
+      className="relative py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-white text-slate-900 border-t border-slate-200/80 overflow-hidden"
     >
       <div className="max-w-5xl mx-auto space-y-10 sm:space-y-12">
         {/* Section Header */}
@@ -181,72 +168,6 @@ export default function Approach() {
                 </span>
               </div>
             ))}
-          </div>
-        </div>
-
-        {/* AI & Automation Callout Card */}
-        <div
-          className={`p-6 sm:p-8 rounded-2xl bg-slate-50/80 border border-slate-200 max-w-3xl mx-auto transition-all duration-500 delay-200 ease-out ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-        >
-          <div className="text-center space-y-3">
-            <span className="text-xs font-mono font-bold tracking-wider uppercase text-[#0066ff]">
-              ADDITIONAL SPECIALIZATION
-            </span>
-
-            <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-              AI Integrations &amp; Workflow Automations
-            </h3>
-
-            <p className="text-sm text-slate-600 max-w-xl mx-auto leading-relaxed">
-              Alongside core mobile and web applications, I build lightweight AI workflows and business automations that eliminate manual overhead and speed up data processing.
-            </p>
-
-            <div className="pt-2">
-              <button
-                type="button"
-                onClick={() => scrollTo("contact")}
-                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#0066ff] hover:text-[#0052cc] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff] rounded-md transition-colors cursor-pointer"
-              >
-                <span>Discuss an automation or AI feature</span>
-                <span aria-hidden="true">→</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        {/* GitHub Proof Banner */}
-        <div
-          className={`text-center space-y-4 max-w-xl mx-auto transition-all duration-500 delay-300 ease-out ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-        >
-          <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-            Review Source Repositories &amp; Commits
-          </h3>
-
-          <p className="text-sm text-slate-600 leading-relaxed">
-            All featured projects feature clean git commit histories, semantic branch architecture, and verified codebases on GitHub.
-          </p>
-
-          <div className="pt-1">
-            <a
-              href="https://github.com/dhineshdevtech"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm text-slate-900 bg-white border border-slate-300 hover:border-[#0066ff] hover:text-[#0066ff] shadow-xs hover:shadow-sm transition-[border-color,color,box-shadow,transform] active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff] cursor-pointer"
-            >
-              <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
-                />
-              </svg>
-              <span>Visit GitHub Profile</span>
-              <span aria-hidden="true">→</span>
-            </a>
           </div>
         </div>
       </div>

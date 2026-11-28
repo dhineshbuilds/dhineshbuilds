@@ -213,9 +213,9 @@ export default function FeaturedWork() {
     <section
       ref={sectionRef}
       id="projects"
-      className="relative py-12 sm:py-14 lg:py-16 px-6 sm:px-8 lg:px-12 bg-white text-slate-900 border-t border-slate-200/80 overflow-hidden"
+      className="relative py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-white text-slate-900 border-t border-slate-200/80 overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-10">
+      <div className="max-w-6xl mx-auto space-y-6 sm:space-y-7">
         {/* Section Header */}
         <div
           className={`space-y-3 max-w-3xl text-left transition-all duration-700 ease-out ${
@@ -285,18 +285,6 @@ export default function FeaturedWork() {
                     </p>
                   </div>
 
-                  {/* Tech Stack Pills */}
-                  <div className="flex flex-wrap gap-1.5 pt-1" aria-label="Technologies used">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="px-2.5 py-1 rounded-lg text-xs font-medium text-slate-700 bg-slate-50 border border-slate-200"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
                   {/* Actions Bar */}
                   <div className="pt-3 flex items-center justify-between border-t border-slate-100">
                     <Link
@@ -325,7 +313,7 @@ export default function FeaturedWork() {
 
         {/* Bottom CTA to All Projects */}
         <div
-          className={`pt-4 flex justify-center transition-all duration-500 delay-300 ease-out ${
+          className={`pt-1 flex justify-center transition-all duration-500 delay-300 ease-out ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >

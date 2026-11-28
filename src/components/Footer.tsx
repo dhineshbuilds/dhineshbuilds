@@ -11,8 +11,8 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-white border-t border-slate-200/90 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 text-slate-600">
-      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-10">
+    <footer className="relative bg-white border-t border-slate-200/90 py-8 sm:py-10 px-6 sm:px-8 lg:px-12 text-slate-600">
+      <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         
         {/* ========================================================================= */}
         {/* 4-COLUMN SITEMAP GRID                                                     */}

@@ -24,7 +24,6 @@ function VideoPlayerCard({
   category,
   videoSrc,
   posterSrc,
-  tags,
   deliverable,
   clientContext,
 }: VideoCardProps) {
@@ -137,52 +136,35 @@ function VideoPlayerCard({
       </div>
 
       {/* Card Content & Details (Compact) */}
-      <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3">
-        <div className="space-y-1.5 text-left">
+      <div className="p-3.5 sm:p-4 flex-1 flex flex-col justify-between space-y-2.5">
+        <div className="space-y-1 text-left">
           {/* Eyebrow Category */}
-          <div className="flex items-center gap-2">
-            <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-bold tracking-wider uppercase bg-blue-50 text-[#0070f3] border border-blue-200">
+          <div className="flex items-center justify-between gap-2">
+            <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-bold tracking-wider uppercase bg-blue-50 text-[#0070f3] border border-blue-200 whitespace-nowrap">
               {category}
             </span>
-            <span className="text-[11px] text-slate-400 font-medium">
+            <span className="text-[11px] text-slate-400 font-medium truncate">
               {clientContext}
             </span>
           </div>
 
           {/* Title & Tagline */}
-          <h3 className="text-base sm:text-lg font-bold text-slate-900 tracking-tight leading-snug">
+          <h3 className="text-sm sm:text-base font-bold text-slate-900 tracking-tight leading-snug line-clamp-1">
             {title}
           </h3>
-          <p className="text-xs text-slate-600 leading-relaxed font-normal line-clamp-2">
+          <p className="text-xs text-slate-600 leading-snug font-normal line-clamp-1">
             {subtitle}
           </p>
         </div>
 
-        {/* AI Toolchain Badges & Action */}
-        <div className="space-y-2.5 pt-2.5 border-t border-slate-100 text-left">
-          <div className="flex flex-wrap gap-1">
-            {tags.map((tag) => (
-              <span
-                key={tag}
-                className="px-2 py-0.5 rounded text-[10px] font-medium bg-slate-50 text-slate-700 border border-slate-200"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
-
-          {/* Action Link */}
-          <div className="pt-1">
-            <Link
-              href={`/projects/${slug}`}
-              className="w-full inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#0070f3] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-[#0070f3]"
-            >
-              <span>View Case Study &amp; Workflow</span>
-              <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
-
+        {/* Action Link */}
+        <Link
+          href={`/projects/${slug}`}
+          className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-white bg-[#0070f3] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-[#0070f3]"
+        >
+          <span>View Case Study</span>
+          <span aria-hidden="true">→</span>
+        </Link>
       </div>
     </div>
   );
@@ -193,53 +175,49 @@ export default function AIVideoSpotlight() {
     {
       id: "durga-gold-jewellery-ad",
       slug: "durga-gold-jewellery-ad",
-      title: "Durga Gold – Edition I (Instant Cash & Loan Release)",
-      subtitle:
-        "High-converting regional commercial for Durga Gold (T. Nagar), demonstrating pledged gold release, digital appraisal, and same-day cash payout.",
+      title: "Durga Gold – Edition I",
+      subtitle: "Instant pledged gold release & same-day cash ad.",
       category: "Retail Jewellery",
       videoSrc: "/videos/durga-gold-ad1.mp4",
       posterSrc: "/projects/durga-gold-ad1-thumb.webp",
       deliverable: "9:16 Vertical Reel",
-      clientContext: "Strategy 360 • Durga Gold",
+      clientContext: "Durga Gold",
       tags: ["Google Vids", "Gemini Veo", "ChatGPT", "CapCut", "Edits"],
     },
     {
       id: "durga-gold-jewellery-ad-2",
       slug: "durga-gold-jewellery-ad-2",
-      title: "Durga Gold – Edition II (Jewellery Valuation)",
-      subtitle:
-        "Luxury boutique edition showcasing transparent gold purity testing, certified diamond appraisal, and instant spot cash liquidation.",
+      title: "Durga Gold – Edition II",
+      subtitle: "Luxury gold purity testing & instant valuation ad.",
       category: "Retail Jewellery",
       videoSrc: "/videos/durga-gold-ad2.mp4",
       posterSrc: "/projects/durga-gold-ad2-thumb.webp",
       deliverable: "9:16 Vertical Reel",
-      clientContext: "Strategy 360 • Durga Gold",
+      clientContext: "Durga Gold",
       tags: ["Google Vids", "Gemini Veo", "ChatGPT", "CapCut", "Edits"],
     },
     {
       id: "strategy360-performance-marketing-ad",
       slug: "strategy360-performance-marketing-ad",
-      title: "Strategy 360 – Performance Marketing Ad",
-      subtitle:
-        "High-authority podcast-style ad engineered for Strategy 360, driving direct-response client acquisition for digital marketing services.",
-      category: "Agency Marketing",
+      title: "Strategy 360 – Performance Ad",
+      subtitle: "Podcast-style direct-response marketing commercial.",
+      category: "Agency",
       videoSrc: "/videos/strategy360-performance-ad.mp4",
       posterSrc: "/projects/strategy360-performance-thumb.webp",
       deliverable: "9:16 Vertical Reel",
-      clientContext: "Strategy 360 Agency",
+      clientContext: "Strategy 360",
       tags: ["Google Vids", "Gemini Veo", "ChatGPT", "CapCut", "Edits"],
     },
     {
       id: "strategy360-commercial-production-ad",
       slug: "strategy360-commercial-production-ad",
-      title: "Strategy 360 – Commercial Brand Growth Ad",
-      subtitle:
-        "Corporate B2B commercial presenting Strategy 360's creative suite: viral short-form video reels, studio shoots, and full-funnel expansion.",
-      category: "Corporate Video",
+      title: "Strategy 360 – Brand Growth Ad",
+      subtitle: "B2B commercial showcasing viral reels & studio shoots.",
+      category: "Corporate",
       videoSrc: "/videos/strategy360-commercial-ad.mp4",
       posterSrc: "/projects/strategy360-commercial-thumb.webp",
       deliverable: "9:16 Vertical Reel",
-      clientContext: "Strategy 360 Agency",
+      clientContext: "Strategy 360",
       tags: ["Google Vids", "Gemini Veo", "ChatGPT", "CapCut", "Edits"],
     },
   ];
@@ -247,9 +225,9 @@ export default function AIVideoSpotlight() {
   return (
     <section
       id="ai-video-showcase"
-      className="relative py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#f8fbfe] text-slate-900 border-b border-slate-200/80 overflow-hidden"
+      className="relative py-8 sm:py-10 px-4 sm:px-6 lg:px-8 bg-[#f8fbfe] text-slate-900 border-b border-slate-200/80 overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-9">
+      <div className="max-w-6xl mx-auto space-y-6 sm:space-y-7">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-2">

@@ -174,6 +174,7 @@ const jsonLd = {
         "AI Video Generation",
         "Gemini Veo",
         "Google Vids",
+        "Claude",
         "CapCut",
         "Generative AI",
         "Point of Sale (POS) Systems",
