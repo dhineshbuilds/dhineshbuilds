@@ -90,12 +90,12 @@ const featuredProjects: FeaturedProject[] = [
 function ProjectVisualPreview({ type }: { type: FeaturedProject["type"] }) {
   if (type === "vanya") {
     return (
-      <div className="relative w-full h-full select-none overflow-hidden">
+      <div className="relative w-full h-full select-none overflow-hidden bg-white">
         <Image
           src="/projects/vanya/vanya_storefront_tab.webp"
           alt="VANYA Luxury Men's Textiles & AI Virtual Try-On Tablet Showcase"
           fill
-          className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-300"
+          className="object-contain object-center scale-[1.08] group-hover:scale-[1.11] transition-transform duration-300"
           sizes="(max-width: 1024px) 100vw, 50vw"
           priority
         />
@@ -105,12 +105,12 @@ function ProjectVisualPreview({ type }: { type: FeaturedProject["type"] }) {
 
   if (type === "mpnmjec") {
     return (
-      <div className="relative w-full h-full select-none">
+      <div className="relative w-full h-full select-none overflow-hidden bg-[#f4f9ff]">
         <Image
           src="/projects/mpnmjec/mpnmjec_showcase_light.webp"
           alt="MPNMJEC Bus Tracking Ecosystem - Combined Multi-App Showcase"
           fill
-          className="object-cover object-center group-hover:scale-[1.02] transition-transform duration-300"
+          className="object-contain object-center scale-[1.06] group-hover:scale-[1.09] transition-transform duration-300"
           sizes="(max-width: 1024px) 100vw, 50vw"
           priority
         />
@@ -120,9 +120,9 @@ function ProjectVisualPreview({ type }: { type: FeaturedProject["type"] }) {
 
   if (type === "6ixquest") {
     return (
-      <div className="relative w-full h-full flex items-center justify-center p-4 select-none">
+      <div className="relative w-full h-full flex items-center justify-center p-3 sm:p-4 select-none">
         {/* Main Desktop Screen */}
-        <div className="relative w-full max-w-[340px] sm:max-w-[400px] h-[180px] sm:h-[205px] rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
+        <div className="relative w-full max-w-[320px] sm:max-w-[360px] h-full rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
           {/* Browser Header Bar */}
           <div className="h-5 bg-slate-100 px-2.5 flex items-center justify-between border-b border-slate-200">
             <div className="flex gap-1" aria-hidden="true">
@@ -145,7 +145,7 @@ function ProjectVisualPreview({ type }: { type: FeaturedProject["type"] }) {
         </div>
 
         {/* Floating Mobile Login Preview */}
-        <div className="absolute -bottom-1 right-6 sm:right-10 w-[75px] sm:w-[90px] h-[135px] sm:h-[150px] rounded-xl overflow-hidden border border-slate-300 shadow-lg bg-white z-10 hidden xs:block">
+        <div className="absolute -bottom-1 right-5 sm:right-8 w-[68px] sm:w-[80px] h-[120px] sm:h-[135px] rounded-xl overflow-hidden border border-slate-300 shadow-lg bg-white z-10 hidden xs:block">
           <Image
             src="/projects/quizforge/login.webp"
             alt="QuizForge Teacher Authentication Screen"
@@ -161,18 +161,18 @@ function ProjectVisualPreview({ type }: { type: FeaturedProject["type"] }) {
   // Bubbleworks Laundry POS (Tablet Mockup)
   return (
     <div className="relative w-full h-full flex items-center justify-center p-3 select-none">
-      <div className="relative w-full max-w-[360px] sm:max-w-[420px] aspect-[16/10] rounded-xl overflow-hidden shadow-md group-hover:scale-[1.02] transition-transform duration-300">
+      <div className="relative h-full aspect-[16/10] max-w-full rounded-xl overflow-hidden shadow-md group-hover:scale-[1.02] transition-transform duration-300">
         <Image
           src="/projects/bubbleworks/bubbleworks_pos_counter_tab.webp"
           alt="Bubbleworks POS Counter Billing System on Tablet"
           fill
-          className="object-cover object-center"
+          className="object-contain object-center"
           sizes="(max-width: 1024px) 100vw, 450px"
         />
       </div>
 
       {/* Floating Thermal Receipt Print Center Snippet */}
-      <div className="absolute -bottom-1 right-4 sm:right-8 w-[130px] sm:w-[155px] aspect-[16/10] rounded-xl overflow-hidden border border-slate-300 shadow-lg bg-white z-10 hidden xs:block">
+      <div className="absolute -bottom-1 right-4 sm:right-8 w-[120px] sm:w-[140px] aspect-[16/10] rounded-xl overflow-hidden border border-slate-300 shadow-lg bg-white z-10 hidden xs:block">
         <Image
           src="/projects/bubbleworks/bubbleworks_print_center_tab.webp"
           alt="Bubbleworks Thermal Receipt Print Center on Tablet"
@@ -237,7 +237,7 @@ export default function FeaturedWork() {
         </div>
 
         {/* 2x2 Project Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
           {featuredProjects.map((project, index) => (
             <div
               key={project.id}
@@ -250,43 +250,30 @@ export default function FeaturedWork() {
                 {/* Visual Preview Header (Clickable Link to Case Study) */}
                 <Link
                   href={`/projects/${project.slug}`}
-                  className="relative h-64 sm:h-72 w-full bg-gradient-to-b from-slate-50 to-slate-100 border-b border-slate-200 flex items-center justify-center overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
+                  className="relative h-56 sm:h-60 w-full bg-gradient-to-b from-slate-50 to-slate-100 border-b border-slate-200 flex items-center justify-center overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
                   aria-label={`View case study for ${project.title}`}
                 >
-                  {/* Category Tag Badge */}
-                  <div className="absolute top-4 left-4 z-20 flex flex-wrap items-center gap-2">
-                    <span className="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-bold tracking-wider uppercase bg-white/95 text-slate-800 border border-slate-200 shadow-xs">
-                      {project.category}
-                    </span>
-
-                    {project.badgeLabel && (
-                      <span className={`inline-block px-2.5 py-1 rounded-full text-[10px] font-bold tracking-wide shadow-2xs ${project.badgeBg}`}>
-                        {project.badgeLabel}
-                      </span>
-                    )}
-                  </div>
-
                   <ProjectVisualPreview type={project.type} />
                 </Link>
 
                 {/* Card Content Area */}
-                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4 text-left bg-white">
-                  <div className="space-y-2">
+                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3 text-left bg-white">
+                  <div className="space-y-1.5">
                     <Link
                       href={`/projects/${project.slug}`}
                       className="group/title block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff] rounded-md"
                     >
-                      <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight group-hover/title:text-[#0066ff] transition-colors">
+                      <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover/title:text-[#0066ff] transition-colors">
                         {project.title}
                       </h3>
                     </Link>
-                    <p className="text-sm text-slate-600 leading-relaxed">
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-2">
                       {project.description}
                     </p>
                   </div>
 
                   {/* Actions Bar */}
-                  <div className="pt-3 flex items-center justify-between border-t border-slate-100">
+                  <div className="pt-2.5 flex items-center justify-between border-t border-slate-100">
                     <Link
                       href={`/projects/${project.slug}`}
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#0066ff] hover:bg-slate-50 transition-[color,background-color] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"

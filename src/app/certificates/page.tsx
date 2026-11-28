@@ -173,40 +173,32 @@ export default function CertificatesPage() {
           </div>
 
           {/* ========================================================================= */}
-          {/* BOTTOM NAVIGATION: EXPLORE RESUME OR PROJECTS                             */}
+          {/* BOTTOM NAVIGATION: EXPLORE PROJECTS OR CONTACT                            */}
           {/* ========================================================================= */}
           <FadeUp delay={100}>
             <div className="mt-10 sm:mt-12 pt-8 sm:pt-10 border-t border-[#d8e6f7] text-center space-y-4">
               <div className="space-y-1.5 max-w-xl mx-auto">
                 <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                  Interested in my complete background?
+                  Interested in my work?
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600">
-                  Explore my full resume or check out production applications.
+                  Explore my production applications or get in touch directly.
                 </p>
               </div>
 
               <div className="flex flex-wrap items-center justify-center gap-3.5 pt-1">
                 <Link
-                  href="/resume"
+                  href="/projects"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#0070f3] to-[#00c2ff] text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all"
                 >
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-                    />
-                  </svg>
-                  <span>View Resume</span>
+                  <span>Explore {TOTAL_PROJECTS_COUNT} Projects</span>
                 </Link>
 
                 <Link
-                  href="/projects"
+                  href="/contact"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white border-2 border-[#bfd8f6] text-slate-800 font-semibold text-xs sm:text-sm hover:border-[#0070f3] hover:text-[#0070f3] transition-all shadow-xs"
                 >
-                  <span>Explore {TOTAL_PROJECTS_COUNT} Projects</span>
+                  <span>Get in Touch</span>
                 </Link>
               </div>
             </div>

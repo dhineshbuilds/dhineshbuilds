@@ -16,7 +16,6 @@ Dhinesh is a full-stack software engineer, cross-platform mobile application dev
 - [Home](https://www.dhineshbuilds.com): Overview of featured engineering work, AI video commercials, services, and tech stack.
 - [Projects Directory](https://www.dhineshbuilds.com/projects): Full catalog of production mobile apps, web platforms, POS systems, and commercial AI video campaigns.
 - [About](https://www.dhineshbuilds.com/about): Engineering philosophy, production architecture approach, and background.
-- [Resume](https://www.dhineshbuilds.com/resume): Technical skills, production accomplishments, education, and career experience.
 - [Certificates](https://www.dhineshbuilds.com/certificates): Verified technical credentials in Python (myGyan) and Web Development (Corizo).
 - [Contact](https://www.dhineshbuilds.com/contact): Project inquiries, engineering roles, and AI video ad commissions.
 

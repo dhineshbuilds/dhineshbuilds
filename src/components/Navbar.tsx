@@ -99,15 +99,6 @@ const navItems: NavItem[] = [
     ),
   },
   {
-    name: "Resume",
-    href: "/resume",
-    icon: (cls = "w-5 h-5") => (
-      <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-      </svg>
-    ),
-  },
-  {
     name: "Contact",
     href: "/contact",
     icon: (cls = "w-5 h-5") => (
@@ -199,9 +190,6 @@ export default function Navbar() {
     if (item.href === "/certificates") {
       return pathname === "/certificates";
     }
-    if (item.href === "/resume") {
-      return pathname === "/resume";
-    }
     if (item.href === "/contact") {
       return pathname === "/contact";
     }
@@ -264,6 +252,31 @@ export default function Navbar() {
           visible ? "translate-y-0" : "-translate-y-full shadow-none"
         } ${scrolled ? "shadow-sm" : "shadow-2xs"}`}
       >
+        {/* Top Scrolling Ticker Bar */}
+        <div className="marquee-wrapper w-full h-8 bg-[#0066ff] text-white overflow-hidden flex items-center border-b border-[#0052cc]">
+          <div className="animate-marquee flex items-center text-[11px] sm:text-xs font-medium tracking-wide whitespace-nowrap">
+            {[0, 1].map((dup) => (
+              <div key={dup} className="flex items-center gap-6 pr-6" aria-hidden={dup === 1}>
+                <span>Full-Stack Web &amp; Mobile Application Developer</span>
+                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span>Published Android Apps on Google Play Store</span>
+                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span>Next.js, Flutter, React Native &amp; Cloud POS Systems</span>
+                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span>Commercial AI Video Ads &amp; Brand Reels</span>
+                <span className="text-blue-200" aria-hidden="true">•</span>
+                <Link
+                  href="/contact"
+                  className="font-semibold hover:text-blue-100 transition-colors"
+                >
+                  Available for Engineering Roles &amp; Freelance Projects →
+                </Link>
+                <span className="text-blue-200" aria-hidden="true">•</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
         <div className="max-w-6xl mx-auto px-6 sm:px-8 h-20 flex items-center justify-between">
           {/* Left Side: Branded Logo + Bold Name */}
           <Link
@@ -520,19 +533,15 @@ export default function Navbar() {
             </nav>
           </div>
 
-          {/* Bottom of Drawer: Resume Button & Contact Pill */}
+          {/* Bottom of Drawer: Contact Button */}
           <div className="pt-6 border-t border-[#eef5fd] space-y-3">
-            <a
-              href="https://drive.google.com/file/d/1azy675F6qNYeU9Vqk2fnJEPtLRbSePCD/view?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/contact"
+              onClick={() => setIsOpen(false)}
               className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-[#0070f3] to-[#00c2ff] shadow-sm hover:opacity-95 transition-all"
             >
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-              </svg>
-              <span>Download Resume</span>
-            </a>
+              <span>Get in Touch</span>
+            </Link>
 
             <div className="flex items-center justify-center gap-2 pt-1 text-xs text-slate-400">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />

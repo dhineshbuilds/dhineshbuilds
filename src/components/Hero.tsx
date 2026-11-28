@@ -21,7 +21,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative pt-20 sm:pt-24 pb-8 sm:pb-10 px-6 sm:px-8 lg:px-12 bg-[#f0f6fe]/60 bg-tech-grid overflow-hidden border-b border-slate-200/70"
+      className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-6 sm:px-8 lg:px-12 bg-[#f0f6fe]/60 bg-tech-grid overflow-hidden border-b border-slate-200/70"
     >
       {/* Precision ambient lighting — restrained and purposeful */}
       <div 

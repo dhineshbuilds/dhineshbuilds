@@ -72,14 +72,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/resume"
-                  className="hover:text-[#0066ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#0066ff] rounded-xs"
-                >
-                  Resume &amp; Experience
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/about"
                   className="hover:text-[#0066ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#0066ff] rounded-xs"
                 >
