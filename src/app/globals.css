@@ -164,6 +164,65 @@ video {
   animation-play-state: paused;
 }
 
+@keyframes beam-flow {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-beam-flow {
+  stroke-dasharray: 4 4;
+  animation: beam-flow 1.4s linear infinite;
+}
+
+.animate-float-gentle {
+  animation: float-gentle 4.5s ease-in-out infinite;
+}
+
+@keyframes playhead-scan {
+  0% {
+    left: 12%;
+  }
+  50% {
+    left: 84%;
+  }
+  100% {
+    left: 12%;
+  }
+}
+
+@keyframes bar-grow {
+  0%,
+  100% {
+    transform: scaleY(0.82);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-playhead {
+  animation: playhead-scan 4.2s ease-in-out infinite;
+}
+
+.animate-bar-grow {
+  transform-origin: bottom;
+  animation: bar-grow 2.6s ease-in-out infinite;
+}
+
 /* Strict prefers-reduced-motion Compliance */
 @media (prefers-reduced-motion: reduce) {
   *,
