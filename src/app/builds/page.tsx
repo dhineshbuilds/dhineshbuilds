@@ -46,7 +46,21 @@ const WORK_ORIGINS: Record<string, WorkOrigin> = {
   "appu-canteen-pos": { type: "client", label: "Client • Appu Canteen (Erode)" },
 };
 
+const CATEGORY_TABS: { key: CategoryKey | "all"; label: string }[] = [
+  { key: "all", label: "All" },
+  { key: "mobile", label: "Mobile Apps" },
+  { key: "websites", label: "Websites" },
+  { key: "business", label: "Software & POS" },
+  { key: "ai-videos", label: "AI Videos" },
+];
+
 const isDemoSlug = (slug: string) => WORK_ORIGINS[slug]?.type === "demo";
+
+const matchesWorkType = (slug: string, workType: WorkType) => {
+  if (workType === "client") return !isDemoSlug(slug);
+  if (workType === "demo") return isDemoSlug(slug);
+  return true;
+};
 
 const ALL_SLUGS: string[] = Array.from(
   new Set([
@@ -75,19 +89,28 @@ function OurWorkContent() {
     : ALL_SLUGS;
 
   const visibleProjects: ProjectDetail[] = baseSlugs
-    .filter((slug) => {
-      if (workType === "client") return !isDemoSlug(slug);
-      if (workType === "demo") return isDemoSlug(slug);
-      return true;
-    })
+    .filter((slug) => matchesWorkType(slug, workType))
     .map((slug) => PROJECTS_DATA[slug])
     .filter(Boolean);
 
-  const clientCount = ALL_SLUGS.filter((slug) => !isDemoSlug(slug)).length;
-  const demoCount = ALL_SLUGS.filter((slug) => isDemoSlug(slug)).length;
+  const clientCount = baseSlugs.filter((slug) => !isDemoSlug(slug)).length;
+  const demoCount = baseSlugs.filter((slug) => isDemoSlug(slug)).length;
 
-  const handleTypeSelect = (nextType: WorkType) => {
-    setWorkType(nextType);
+  const getCategoryCount = (key: CategoryKey | "all") => {
+    const slugs = key === "all" ? ALL_SLUGS : CATEGORY_PROJECT_SLUGS[key] || [];
+    return slugs.filter((slug) => matchesWorkType(slug, workType)).length;
+  };
+
+  const handleCategorySelect = (nextCategory: CategoryKey | "all") => {
+    if (nextCategory === "all") {
+      router.push("/builds", { scroll: false });
+    } else {
+      router.push(`/builds?category=${nextCategory}`, { scroll: false });
+    }
+  };
+
+  const handleResetFilters = () => {
+    setWorkType("all");
     if (activeCategory) {
       router.push("/builds", { scroll: false });
     }
@@ -130,86 +153,118 @@ function OurWorkContent() {
           </div>
         </section>
 
-        {/* 2. 3-Pill Filter Bar, Wide Cards & Bottom CTA */}
+        {/* 2. Combined Category + Origin Filter Bar, Wide Cards & Bottom CTA */}
         <div className="py-8 sm:py-10 px-6 sm:px-8 lg:px-12">
           <div className="max-w-6xl mx-auto space-y-8">
-            {/* Clean 3-Pill Work Type Filter */}
-            <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
-              <button
-                type="button"
-                onClick={() => handleTypeSelect("all")}
-                className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
-                  workType === "all" && !activeCategory
-                    ? "bg-[#09172c] text-white border-[#09172c] shadow-sm"
-                    : "bg-white text-slate-700 border-slate-200 hover:border-[#0066ff] hover:text-[#0066ff]"
-                }`}
-              >
-                <span>All Work</span>
-                <span
-                  className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
-                    workType === "all" && !activeCategory
-                      ? "bg-white/15 text-white"
-                      : "bg-slate-100 text-slate-500"
-                  }`}
-                >
-                  {ALL_SLUGS.length}
-                </span>
-              </button>
+            {/* 2-Part Filter Toolbar */}
+            <div className="space-y-4">
+              {/* Row 1: Category Tabs */}
+              <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-4">
+                {CATEGORY_TABS.map((tab) => {
+                  const isActive =
+                    tab.key === "all" ? !activeCategory : activeCategory === tab.key;
+                  const count = getCategoryCount(tab.key);
 
-              <button
-                type="button"
-                onClick={() => handleTypeSelect("client")}
-                className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
-                  workType === "client"
-                    ? "bg-[#0066ff] text-white border-[#0066ff] shadow-sm"
-                    : "bg-white text-slate-700 border-slate-200 hover:border-[#0066ff] hover:text-[#0066ff]"
-                }`}
-              >
-                <span
-                  className={`w-2 h-2 rounded-full ${
-                    workType === "client" ? "bg-emerald-300" : "bg-emerald-500"
-                  }`}
-                />
-                <span>Client &amp; Agency Work</span>
-                <span
-                  className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
-                    workType === "client"
-                      ? "bg-white/20 text-white"
-                      : "bg-slate-100 text-slate-500"
-                  }`}
-                >
-                  {clientCount}
-                </span>
-              </button>
+                  return (
+                    <button
+                      key={tab.key}
+                      type="button"
+                      onClick={() => handleCategorySelect(tab.key)}
+                      className={`inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
+                        isActive
+                          ? "bg-[#0066ff] text-white border-[#0066ff] shadow-xs"
+                          : "bg-white text-slate-700 border-slate-200 hover:border-[#0066ff] hover:text-[#0066ff]"
+                      }`}
+                    >
+                      <span>{tab.label}</span>
+                      <span
+                        className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
+                          isActive ? "bg-white/20 text-white" : "bg-slate-100 text-slate-500"
+                        }`}
+                      >
+                        {count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
 
-              <button
-                type="button"
-                onClick={() => handleTypeSelect("demo")}
-                className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
-                  workType === "demo"
-                    ? "bg-[#0066ff] text-white border-[#0066ff] shadow-sm"
-                    : "bg-white text-slate-700 border-slate-200 hover:border-[#0066ff] hover:text-[#0066ff]"
-                }`}
-              >
-                <span
-                  className={`w-2 h-2 rounded-full ${
-                    workType === "demo" ? "bg-blue-200" : "bg-[#0066ff]"
-                  }`}
-                />
-                <span>Demos &amp; Prototypes</span>
-                <span
-                  className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
-                    workType === "demo"
-                      ? "bg-white/20 text-white"
-                      : "bg-slate-100 text-slate-500"
-                  }`}
-                >
-                  {demoCount}
-                </span>
-              </button>
+              {/* Row 2: Results Count + Work-Type Segmented Toggle */}
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <p className="text-xs sm:text-sm font-medium text-slate-500">
+                  Showing <span className="font-bold text-[#09172c]">{visibleProjects.length}</span>{" "}
+                  {visibleProjects.length === 1 ? "build" : "builds"}
+                </p>
+
+                <div className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-full bg-slate-100 border border-slate-200 self-start sm:self-auto">
+                  <button
+                    type="button"
+                    onClick={() => setWorkType("all")}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                      workType === "all"
+                        ? "bg-[#09172c] text-white shadow-2xs"
+                        : "text-slate-600 hover:text-[#09172c]"
+                    }`}
+                  >
+                    <span>All Work</span>
+                    <span
+                      className={`text-[10px] font-mono ${
+                        workType === "all" ? "text-slate-300" : "text-slate-400"
+                      }`}
+                    >
+                      {baseSlugs.length}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setWorkType("client")}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                      workType === "client"
+                        ? "bg-white text-[#09172c] shadow-2xs border border-slate-200"
+                        : "text-slate-600 hover:text-[#09172c]"
+                    }`}
+                  >
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    <span>Client &amp; Agency</span>
+                    <span className="text-[10px] font-mono text-slate-400">{clientCount}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setWorkType("demo")}
+                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
+                      workType === "demo"
+                        ? "bg-white text-[#09172c] shadow-2xs border border-slate-200"
+                        : "text-slate-600 hover:text-[#09172c]"
+                    }`}
+                  >
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+                    <span>Demos &amp; Prototypes</span>
+                    <span className="text-[10px] font-mono text-slate-400">{demoCount}</span>
+                  </button>
+                </div>
+              </div>
             </div>
 
             {/* Single-Column Wide Showcase Cards */}
+            {visibleProjects.length === 0 ? (
+              <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-8 sm:p-10 text-center space-y-3">
+                <p className="text-sm sm:text-base font-bold text-[#09172c]">
+                  No builds match this filter combination.
+                </p>
+                <p className="text-xs sm:text-sm text-slate-500">
+                  Try switching to All Work or resetting the category filter.
+                </p>
+                <button
+                  type="button"
+                  onClick={handleResetFilters}
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] transition-colors cursor-pointer"
+                >
+                  Reset Filters
+                </button>
+              </div>
+            ) : (
             <div className="space-y-5 sm:space-y-6">
               {visibleProjects.map((project) => {
                 const origin = WORK_ORIGINS[project.slug];
@@ -350,6 +405,7 @@ function OurWorkContent() {
                 );
               })}
             </div>
+            )}
 
             {/* Bottom CTA Banner */}
             <section className="rounded-2xl bg-gradient-to-r from-[#f0f6fe] to-[#e6f0fd] border border-[#cde0f8] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
