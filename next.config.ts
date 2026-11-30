@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/projects/:path*",
+        source: "/projects/:path((?!.*\\.).*)",
         destination: "/builds",
         permanent: true,
       },
