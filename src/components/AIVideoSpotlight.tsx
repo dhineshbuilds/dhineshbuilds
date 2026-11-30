@@ -18,7 +18,6 @@ interface VideoCardProps {
 }
 
 function VideoPlayerCard({
-  slug,
   title,
   subtitle,
   category,
@@ -160,13 +159,15 @@ function VideoPlayerCard({
         </div>
 
         {/* Action Link */}
-        <Link
-          href={`/projects/${slug}`}
+        <a
+          href={videoSrc}
+          target="_blank"
+          rel="noopener noreferrer"
           className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-white bg-[#0070f3] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-[#0070f3]"
         >
-          <span>View Case Study</span>
-          <span aria-hidden="true">→</span>
-        </Link>
+          <span>Watch Full Video</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </div>
   );
@@ -274,7 +275,7 @@ export default function AIVideoSpotlight() {
 
             <div className="flex items-center gap-2 shrink-0">
               <Link
-                href="/projects?category=ai-videos"
+                href="/builds?category=ai-videos"
                 className="px-3 py-2 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors"
               >
                 Browse All 6 Video Campaigns

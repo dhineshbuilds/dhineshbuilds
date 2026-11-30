@@ -1,5 +1,4 @@
 import { MetadataRoute } from "next";
-import { PROJECTS_DATA } from "@/data/projectsData";
 import { SITE_URL } from "@/lib/site";
 
 const BASE_URL = SITE_URL;
@@ -7,8 +6,7 @@ const BASE_URL = SITE_URL;
 export default function sitemap(): MetadataRoute.Sitemap {
   const currentDate = new Date().toISOString();
 
-  // Core Static Routes
-  const staticRoutes: MetadataRoute.Sitemap = [
+  return [
     {
       url: BASE_URL,
       lastModified: currentDate,
@@ -22,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
-      url: `${BASE_URL}/projects`,
+      url: `${BASE_URL}/builds`,
       lastModified: currentDate,
       changeFrequency: "daily",
       priority: 0.95,
@@ -46,30 +44,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
   ];
-
-  // Dynamic Project Routes
-  const projectRoutes: MetadataRoute.Sitemap = Object.keys(PROJECTS_DATA).map(
-    (slug) => {
-      // Give higher priority to flagship featured projects
-      const isFeatured = [
-        "vanya-ecommerce",
-        "mpnmjec-bus-tracker",
-        "durga-gold-jewellery-ad",
-        "durga-gold-jewellery-ad-2",
-        "strategy360-performance-marketing-ad",
-        "strategy360-commercial-production-ad",
-        "bubbleworks-pos",
-        "quizforge-ai",
-      ].includes(slug);
-
-      return {
-        url: `${BASE_URL}/projects/${slug}`,
-        lastModified: currentDate,
-        changeFrequency: "weekly" as const,
-        priority: isFeatured ? 0.9 : 0.8,
-      };
-    }
-  );
-
-  return [...staticRoutes, ...projectRoutes];
 }

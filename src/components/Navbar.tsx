@@ -12,12 +12,11 @@ interface NavLinkItem {
 
 const navItems: NavLinkItem[] = [
   { name: "Services", href: "/services", matchPrefixes: ["/services"] },
+  { name: "Builds", href: "/builds", matchPrefixes: ["/builds", "/our-work", "/projects", "/work"] },
   { name: "Products", href: "/products", matchPrefixes: ["/products"] },
-  { name: "Industries", href: "/industries", matchPrefixes: ["/industries"] },
   { name: "Academy", href: "/academy", matchPrefixes: ["/academy", "/certificates"] },
-  { name: "Our Work", href: "/projects", matchPrefixes: ["/projects", "/work"] },
-  { name: "Company", href: "/company", matchPrefixes: ["/about", "/company", "/contact"] },
-  { name: "Connect", href: "/connect", matchPrefixes: ["/connect"] },
+  { name: "About", href: "/about", matchPrefixes: ["/about", "/company", "/contact"] },
+  { name: "Media", href: "/media", matchPrefixes: ["/media", "/connect"] },
 ];
 
 export default function Navbar() {

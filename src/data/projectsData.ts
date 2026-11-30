@@ -113,13 +113,6 @@ export const CATEGORIES_DATA: Record<CategoryKey, CategoryData> = {
         projectSlugs: ["mpnmjec-dispatch-console"],
       },
       {
-        key: "edutech",
-        title: "EduTech",
-        description: "AI-assisted exam synthesis, instant quiz generation, and live candidate assessment rooms.",
-        projectCount: 1,
-        projectSlugs: ["quizforge-ai"],
-      },
-      {
         key: "corporate-agency",
         title: "Corporate & Agency Web",
         description: "Regulatory compliance portals and digital agency showcase platforms.",
@@ -196,7 +189,6 @@ export const CATEGORY_PROJECT_SLUGS: Record<CategoryKey, string[]> = {
   websites: [
     "vanya-ecommerce",
     "mpnmjec-dispatch-console",
-    "quizforge-ai",
     "aletheia-compliance",
     "zapple-digital",
   ],
@@ -215,7 +207,7 @@ export const CATEGORY_PROJECT_SLUGS: Record<CategoryKey, string[]> = {
   ],
 };
 
-export const TOTAL_PROJECTS_COUNT = 16;
+export const TOTAL_PROJECTS_COUNT = 15;
 
 export const PROJECTS_DATA: Record<string, ProjectDetail> = {
   // --------------------------------------------------------------------------
@@ -573,209 +565,6 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
   },
 
   // --------------------------------------------------------------------------
-  // 4. WEBSITES -> EDUTECH
-  // --------------------------------------------------------------------------
-  "quizforge-ai": {
-    slug: "quizforge-ai",
-    title: "QuizForge – AI Assessment & Anti-Cheat Platform",
-    tagline: "AI-powered exam platform generating syllabus-aligned assessments in 5–15 seconds with in-browser anti-cheat proctoring.",
-    categoryKey: "websites",
-    subcategoryKey: "edutech",
-    subcategoryTitle: "EduTech",
-    badge: "⚡ Groq LPU AI + Firebase",
-    badgeColor: "bg-blue-50 text-[#0070f3] border-blue-200",
-    thumbnail: "/projects/quizforge/quizforge_dashboard_laptop.webp",
-    details: {
-      type: "AI-Powered Assessment & Anti-Cheating Examination Platform",
-      duration: "May 2026 – Oct 2026 (~4 Months)",
-      role: "Solo Full-Stack Developer",
-      status: "Live in Production",
-      architecture: "React 18, TypeScript, Vite, Groq LPU AI (batch chunking), Firebase Auth, Cloud Firestore, Tailwind CSS",
-      clientOrContext: "Educators, Universities & Technical Training Coordinators",
-    },
-    overview: {
-      challenge:
-        "Teachers, educators, and bootcamp coordinators spend hours manually crafting quiz questions, researching multiple-choice options, and typing them into generic form builders (like Google Forms). Worse, standard forms have zero exam security—students easily switch tabs, copy-paste questions into search engines or ChatGPT, and submit multiple times using fake names.",
-      solution:
-        "Architected QuizForge, an end-to-end exam platform that turns any topic prompt or raw lecture notes into 5 to 50+ balanced, categorized quiz questions in 5–15 seconds using Groq AI with a custom batch-chunking engine. Enforces strict client-side exam proctoring—full-screen lock, tab-blur detection, disabled clipboard/context menus, and automated 3-strike submission.",
-      impact:
-        "Reduces test authoring time by 90% (from hours to 5–15 seconds), delivers 0-friction testing with no student signups required, enforces 1-attempt identity verification, and prevents digital cheating with automated 3-strike exam termination.",
-    },
-    coreFeatures: [
-      {
-        title: "Sub-15s AI Generation with Batch Chunking",
-        description: "Harnesses Groq LPU hardware acceleration to generate 1 to 50+ questions from topics or lecture notes. Slices large requests into parallel 25-item chunks with strict JSON schema validation to guarantee zero token truncation.",
-      },
-      {
-        title: "In-Browser Anti-Cheat Proctoring Canvas",
-        description: "Locks down the student exam experience with mandatory fullscreen mode, Page Visibility tab-switch tracking, blocked right-click menus, and disabled copy/paste events.",
-      },
-      {
-        title: "Automated 3-Strike Violation Termination",
-        description: "Monitors infractions in real time; warns the student on attempts to bypass rules, and automatically calculates the score and forces submission upon the 3rd detected strike.",
-      },
-      {
-        title: "Zero-Friction 1-Attempt Verification",
-        description: "Students join instantly without creating accounts. Multi-field verification across student email and registration number enforces a strict single-attempt policy.",
-      },
-      {
-        title: "Creator Studio & Live Response Analytics",
-        description: "Visual question editor, 3 difficulty tiers (Easy, Medium, Hard), scheduling windows (valid_from to valid_until), and instant CSV export of all student responses.",
-      },
-    ],
-    gallery: [
-      {
-        url: "/projects/quizforge/quizforge_dashboard_laptop.webp",
-        caption: "QuizForge Creator Dashboard (Laptop View): Quiz management roster, active test counters, and quick actions",
-        alt: "QuizForge Creator Dashboard Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_ai_modal_laptop.webp",
-        caption: "Groq AI Generation Studio (Laptop View): Topic / study notes synthesis, question count, and difficulty tiers",
-        alt: "QuizForge Groq AI Generation Studio Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_proctoring_laptop.webp",
-        caption: "Anti-Cheating Monitored Assessment (Laptop View): Fullscreen lock, tab-switch tracking, and 3-strike policy",
-        alt: "QuizForge Anti-Cheat Proctoring Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_exam_taking_laptop.webp",
-        caption: "Live Candidate Exam Canvas (Laptop View): Single-focus test taking environment with distraction-free layout",
-        alt: "QuizForge Live Candidate Exam Canvas Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_analytics_laptop.webp",
-        caption: "Real-Time Response Analytics & CSV Export (Laptop View): Candidate scores, timestamps, and one-click data export",
-        alt: "QuizForge Response Analytics and CSV Export Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_auth_laptop.webp",
-        caption: "Teacher Authentication Portal (Laptop View): Firebase Email/Password & Google OAuth sign-in flow",
-        alt: "QuizForge Teacher Authentication Portal Laptop Mockup",
-      },
-    ],
-    skillsUsed: [
-      {
-        group: "Frontend & UI",
-        skills: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "React Router v7", "Lucide React"],
-      },
-      {
-        group: "AI & LLM Orchestration",
-        skills: ["Groq SDK (LPU Acceleration)", "Prompt Engineering", "Batch-Chunking Engine", "JSON Schema Enforcement", "Model Auto-Fallback"],
-      },
-      {
-        group: "Backend & Cloud Services",
-        skills: ["Firebase Authentication (Email & Google)", "Cloud Firestore (NoSQL)", "Firestore Security Rules", "Vercel Deployment", "CSV Export Engine"],
-      },
-    ],
-    links: {
-      liveUrl: "https://quizforge-live.vercel.app",
-      githubUrl: "https://github.com/dhineshdevtech/quizforge",
-    },
-  },
-  // Backward-compatibility alias for legacy 6ixquest slug
-  "6ixquest-ai": {
-    slug: "quizforge-ai",
-    title: "QuizForge – AI Assessment & Anti-Cheat Platform",
-    tagline: "AI-powered exam platform generating syllabus-aligned assessments in 5–15 seconds with in-browser anti-cheat proctoring.",
-    categoryKey: "websites",
-    subcategoryKey: "edutech",
-    subcategoryTitle: "EduTech",
-    badge: "⚡ Groq LPU AI + Firebase",
-    badgeColor: "bg-blue-50 text-[#0070f3] border-blue-200",
-    thumbnail: "/projects/quizforge/quizforge_dashboard_laptop.webp",
-    details: {
-      type: "AI-Powered Assessment & Anti-Cheating Examination Platform",
-      duration: "May 2026 – Oct 2026 (~4 Months)",
-      role: "Solo Full-Stack Developer",
-      status: "Live in Production",
-      architecture: "React 18, TypeScript, Vite, Groq LPU AI (batch chunking), Firebase Auth, Cloud Firestore, Tailwind CSS",
-      clientOrContext: "Educators, Universities & Technical Training Coordinators",
-    },
-    overview: {
-      challenge:
-        "Teachers, educators, and bootcamp coordinators spend hours manually crafting quiz questions, researching multiple-choice options, and typing them into generic form builders (like Google Forms). Worse, standard forms have zero exam security—students easily switch tabs, copy-paste questions into search engines or ChatGPT, and submit multiple times using fake names.",
-      solution:
-        "Architected QuizForge, an end-to-end exam platform that turns any topic prompt or raw lecture notes into 5 to 50+ balanced, categorized quiz questions in 5–15 seconds using Groq AI with a custom batch-chunking engine. Enforces strict client-side exam proctoring—full-screen lock, tab-blur detection, disabled clipboard/context menus, and automated 3-strike submission.",
-      impact:
-        "Reduces test authoring time by 90% (from hours to 5–15 seconds), delivers 0-friction testing with no student signups required, enforces 1-attempt identity verification, and prevents digital cheating with automated 3-strike exam termination.",
-    },
-    coreFeatures: [
-      {
-        title: "Sub-15s AI Generation with Batch Chunking",
-        description: "Harnesses Groq LPU hardware acceleration to generate 1 to 50+ questions from topics or lecture notes. Slices large requests into parallel 25-item chunks with strict JSON schema validation to guarantee zero token truncation.",
-      },
-      {
-        title: "In-Browser Anti-Cheat Proctoring Canvas",
-        description: "Locks down the student exam experience with mandatory fullscreen mode, Page Visibility tab-switch tracking, blocked right-click menus, and disabled copy/paste events.",
-      },
-      {
-        title: "Automated 3-Strike Violation Termination",
-        description: "Monitors infractions in real time; warns the student on attempts to bypass rules, and automatically calculates the score and forces submission upon the 3rd detected strike.",
-      },
-      {
-        title: "Zero-Friction 1-Attempt Verification",
-        description: "Students join instantly without creating accounts. Multi-field verification across student email and registration number enforces a strict single-attempt policy.",
-      },
-      {
-        title: "Creator Studio & Live Response Analytics",
-        description: "Visual question editor, 3 difficulty tiers (Easy, Medium, Hard), scheduling windows (valid_from to valid_until), and instant CSV export of all student responses.",
-      },
-    ],
-    gallery: [
-      {
-        url: "/projects/quizforge/quizforge_dashboard_laptop.webp",
-        caption: "QuizForge Creator Dashboard (Laptop View): Quiz management roster, active test counters, and quick actions",
-        alt: "QuizForge Creator Dashboard Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_ai_modal_laptop.webp",
-        caption: "Groq AI Generation Studio (Laptop View): Topic / study notes synthesis, question count, and difficulty tiers",
-        alt: "QuizForge Groq AI Generation Studio Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_proctoring_laptop.webp",
-        caption: "Anti-Cheating Monitored Assessment (Laptop View): Fullscreen lock, tab-switch tracking, and 3-strike policy",
-        alt: "QuizForge Anti-Cheat Proctoring Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_exam_taking_laptop.webp",
-        caption: "Live Candidate Exam Canvas (Laptop View): Single-focus test taking environment with distraction-free layout",
-        alt: "QuizForge Live Candidate Exam Canvas Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_analytics_laptop.webp",
-        caption: "Real-Time Response Analytics & CSV Export (Laptop View): Candidate scores, timestamps, and one-click data export",
-        alt: "QuizForge Response Analytics and CSV Export Laptop Mockup",
-      },
-      {
-        url: "/projects/quizforge/quizforge_auth_laptop.webp",
-        caption: "Teacher Authentication Portal (Laptop View): Firebase Email/Password & Google OAuth sign-in flow",
-        alt: "QuizForge Teacher Authentication Portal Laptop Mockup",
-      },
-    ],
-    skillsUsed: [
-      {
-        group: "Frontend & UI",
-        skills: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "React Router v7", "Lucide React"],
-      },
-      {
-        group: "AI & LLM Orchestration",
-        skills: ["Groq SDK (LPU Acceleration)", "Prompt Engineering", "Batch-Chunking Engine", "JSON Schema Enforcement", "Model Auto-Fallback"],
-      },
-      {
-        group: "Backend & Cloud Services",
-        skills: ["Firebase Authentication (Email & Google)", "Cloud Firestore (NoSQL)", "Firestore Security Rules", "Vercel Deployment", "CSV Export Engine"],
-      },
-    ],
-    links: {
-      liveUrl: "https://quizforge-live.vercel.app",
-      githubUrl: "https://github.com/dhineshdevtech/quizforge",
-    },
-  },
-
-  // --------------------------------------------------------------------------
   // 5. WEBSITES -> CORPORATE & AGENCY WEB
   // --------------------------------------------------------------------------
   "aletheia-compliance": {
@@ -791,10 +580,10 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
     details: {
       type: "Commercial Healthcare Regulatory Web Platform & Admin Suite",
       duration: "Jun 2026 – Aug 2026 (Active & Production Maintained)",
-      role: "Lead Frontend & Systems Architect",
+      role: "Frontend & Systems Developer (Zapple Digital Intern)",
       status: "Live in Production",
       architecture: "Semantic HTML5, Modular CSS3, Vanilla ES6+ Architecture, Firebase Firestore, Vercel Serverless Edge APIs, Zoho Verification, Google Tag Manager",
-      clientOrContext: "Aletheia Compliance (Healthcare & Medical Device Regulatory Authority, India)",
+      clientOrContext: "Zapple Digital Agency Client — Aletheia Compliance (Chennai, Tamil Nadu)",
     },
     overview: {
       challenge:
@@ -888,7 +677,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       role: "Full Stack Developer Intern / Platform Architect",
       status: "Live Production Platform",
       architecture: "React 18, Vite 5, Tailwind CSS v4, Firebase Realtime Database (RTDB) & Firestore, HTML5 Canvas Particle Engine, Lucide Icons",
-      clientOrContext: "Zapple Digital Performance Marketing Agency, Chennai",
+      clientOrContext: "Zapple Digital Performance Marketing Agency (Internship, Chennai, Tamil Nadu)",
     },
     overview: {
       challenge:
@@ -990,7 +779,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       role: "Solo Full-Stack / Frontend Systems Developer",
       status: "Live in Production on Vercel",
       architecture: "React 19, TypeScript, Vite 7, Tailwind CSS v4, Dexie.js (IndexedDB), Web Bluetooth API (ESC/POS), Zustand, i18next (Tamil/English), Workbox PWA",
-      clientOrContext: "Campus Dining Halls, Hospital Food Courts & Factory Canteens",
+      clientOrContext: "Appu Canteen (Offline POS Client, Erode, Tamil Nadu)",
     },
     overview: {
       challenge:
@@ -1084,7 +873,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       role: "Solo Full-Stack / Frontend Systems Developer",
       status: "Live in Production on Vercel",
       architecture: "React 19, TypeScript, Vite 7, Tailwind CSS v4, Dexie.js (IndexedDB), Web Bluetooth API (ESC/POS), Zustand, i18next (Tamil/English), Workbox PWA",
-      clientOrContext: "Campus Dining Halls, Hospital Food Courts & Factory Canteens",
+      clientOrContext: "Appu Canteen (Offline POS Client, Erode, Tamil Nadu)",
     },
     overview: {
       challenge:
@@ -1178,10 +967,10 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
     details: {
       type: "Commercial Laundry & Dry Cleaning Operations Platform",
       duration: "2026 (Active & Production Maintained)",
-      role: "Lead Full-Stack Architect",
+      role: "Full-Stack Developer (Zapple Digital Intern)",
       status: "Live in Production on Vercel",
       architecture: "React 18, TypeScript, Vite 5, Tailwind CSS, Firebase Cloud Firestore & Auth, Web Bluetooth API (80mm/58mm ESC/POS), Recharts, Shared Zod Monorepo",
-      clientOrContext: "Bubbleworks Laundry & Dry Cleaners (Franchise & Retail Operations)",
+      clientOrContext: "Zapple Digital Agency Client — Bubbleworks Laundry & Dry Cleaners (Chennai, Tamil Nadu)",
     },
     overview: {
       challenge:
@@ -1266,7 +1055,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
 
   "invoice-generator": {
     slug: "invoice-generator",
-    title: "Quick Laundry POS & Receipt Generator",
+    title: "Quick POS – Vela Dry Wash Laundry & Receipt Generator",
     tagline: "High-efficiency Point of Sale & billing counter software with 80mm ESC/POS thermal receipt printing, Firebase Cloud Firestore ledger, and multi-format accounting exports.",
     categoryKey: "business",
     subcategoryKey: "commercial-laundry",
@@ -1280,7 +1069,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       role: "Solo Full-Stack Developer",
       status: "Live in Production",
       architecture: "React 18, TypeScript, Vite 5, Tailwind CSS, shadcn/ui, Radix UI, Firebase Auth, Cloud Firestore, 80mm ESC/POS Thermal Print, SheetJS (xlsx), jsPDF",
-      clientOrContext: "Commercial Laundry & Dry Wash Enterprises",
+      clientOrContext: "Vela Dry Wash Laundry Shop (Erode, Tamil Nadu)",
     },
     overview: {
       challenge:
@@ -1356,7 +1145,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
   // Backward-compatibility alias for laundry-pos slug
   "laundry-pos": {
     slug: "invoice-generator",
-    title: "Quick Laundry POS & Receipt Generator",
+    title: "Quick POS – Vela Dry Wash Laundry & Receipt Generator",
     tagline: "High-efficiency Point of Sale & billing counter software with 80mm ESC/POS thermal receipt printing, Firebase Cloud Firestore ledger, and multi-format accounting exports.",
     categoryKey: "business",
     subcategoryKey: "commercial-laundry",
@@ -1370,7 +1159,7 @@ export const PROJECTS_DATA: Record<string, ProjectDetail> = {
       role: "Solo Full-Stack Developer",
       status: "Live in Production",
       architecture: "React 18, TypeScript, Vite 5, Tailwind CSS, shadcn/ui, Radix UI, Firebase Auth, Cloud Firestore, 80mm ESC/POS Thermal Print, SheetJS (xlsx), jsPDF",
-      clientOrContext: "Commercial Laundry & Dry Wash Enterprises",
+      clientOrContext: "Vela Dry Wash Laundry Shop (Erode, Tamil Nadu)",
     },
     overview: {
       challenge:

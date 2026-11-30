@@ -188,7 +188,7 @@ export default function CertificatesPage() {
 
               <div className="flex flex-wrap items-center justify-center gap-3.5 pt-1">
                 <Link
-                  href="/projects"
+                  href="/builds"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#0070f3] to-[#00c2ff] text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all"
                 >
                   <span>Explore {TOTAL_PROJECTS_COUNT} Projects</span>

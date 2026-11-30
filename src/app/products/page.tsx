@@ -18,8 +18,8 @@ export default function ProductsComingSoonPage() {
       description="Our flagship software suite — including DhineshBuilds POS, DhineshBuilds Billing, and DhineshBuilds Inventory — is launching soon."
       primaryHref="/contact"
       primaryLabel="Request Early Access"
-      secondaryHref="/projects"
-      secondaryLabel="Explore Our Work"
+      secondaryHref="/builds"
+      secondaryLabel="Explore Builds"
     />
   );
 }

@@ -14,16 +14,15 @@ Dhinesh is a full-stack software engineer, cross-platform mobile application dev
 
 ## Core Pages
 - [Home](https://www.dhineshbuilds.com): Overview of featured engineering work, AI video commercials, services, and tech stack.
-- [Projects Directory](https://www.dhineshbuilds.com/projects): Full catalog of production mobile apps, web platforms, POS systems, and commercial AI video campaigns.
+- [Builds](https://www.dhineshbuilds.com/builds): Full catalog of client & agency builds, prototypes, mobile apps, web platforms, POS systems, and commercial AI video campaigns.
 - [About](https://www.dhineshbuilds.com/about): Engineering philosophy, production architecture approach, and background.
 - [Certificates](https://www.dhineshbuilds.com/certificates): Verified technical credentials in Python (myGyan) and Web Development (Corizo).
 - [Contact](https://www.dhineshbuilds.com/contact): Project inquiries, engineering roles, and AI video ad commissions.
 
 ## Flagship Projects
-- [MPNMJEC Bus Tracking Platform](https://www.dhineshbuilds.com/projects/mpnmjec-bus-tracker): Live on Google Play Store; real-time college fleet GPS tracking with Flutter, Node.js WebSockets, Leaflet, and Supabase.
-- [VANYA Luxury E-Commerce](https://www.dhineshbuilds.com/projects/vanya-ecommerce): Full-stack Next.js 16 & React 19 e-commerce platform featuring AI Virtual Try-On, Razorpay checkout, and atomic Firebase stock locking.
-- [Bubbleworks POS](https://www.dhineshbuilds.com/projects/bubbleworks-pos): Multi-branch cloud laundry POS with 80mm/58mm Web Bluetooth thermal printing and Firebase Firestore sync.
-- [QuizForge AI](https://www.dhineshbuilds.com/projects/quizforge-ai): AI-powered assessment and anti-cheating examination platform powered by Groq LPU AI and Firebase.
+- [MPNMJEC Bus Tracking Platform](https://www.dhineshbuilds.com/builds?category=mobile): Live on Google Play Store; real-time college fleet GPS tracking with Flutter, Node.js WebSockets, Leaflet, and Supabase.
+- [VANYA Luxury E-Commerce](https://www.dhineshbuilds.com/builds?category=websites): Full-stack Next.js 16 & React 19 e-commerce platform featuring AI Virtual Try-On, Razorpay checkout, and atomic Firebase stock locking.
+- [Bubbleworks POS](https://www.dhineshbuilds.com/builds?category=business): Multi-branch cloud laundry POS with 80mm/58mm Web Bluetooth thermal printing and Firebase Firestore sync.
 
 ## Social & Developer Profiles
 - GitHub: https://github.com/dhineshdevtech

@@ -16,8 +16,8 @@ export default function AcademyComingSoonPage() {
     <ComingSoonSection
       title="DhineshBuilds Academy"
       description="We're building practical online courses, interactive books, learning roadmaps, hands-on engineering projects, and live workshops. Stay tuned for the launch."
-      primaryHref="/projects"
-      primaryLabel="Explore Our Work"
+      primaryHref="/builds"
+      primaryLabel="Explore Builds"
       secondaryHref="/contact"
       secondaryLabel="Get in Touch"
     />

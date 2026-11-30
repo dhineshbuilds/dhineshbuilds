@@ -60,10 +60,10 @@ export default function ServicesPage() {
                 <span aria-hidden="true">→</span>
               </Link>
               <Link
-                href="/projects"
+                href="/builds"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#0066ff] hover:text-[#0066ff] transition-colors"
               >
-                <span>View Our Work</span>
+                <span>Explore Builds</span>
               </Link>
             </div>
           </div>

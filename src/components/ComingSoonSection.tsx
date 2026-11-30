@@ -14,8 +14,8 @@ interface ComingSoonSectionProps {
 export default function ComingSoonSection({
   title,
   description,
-  primaryHref = "/projects",
-  primaryLabel = "Explore Our Work",
+  primaryHref = "/builds",
+  primaryLabel = "Explore Builds",
   secondaryHref = "/contact",
   secondaryLabel = "Get a Quote",
 }: ComingSoonSectionProps) {

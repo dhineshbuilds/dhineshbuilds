@@ -17,7 +17,7 @@ interface FeaturedProject {
   badgeLabel?: string;
   liveUrl?: string;
   githubUrl?: string;
-  type: "vanya" | "mpnmjec" | "6ixquest" | "bubbleworks" | "canteen";
+  type: "vanya" | "mpnmjec" | "aletheia" | "bubbleworks" | "canteen";
   categories: CategoryKey[];
 }
 
@@ -54,19 +54,18 @@ const featuredProjects: FeaturedProject[] = [
     categories: ["mobile", "websites"],
   },
   {
-    id: "quizforge-ai",
-    slug: "quizforge-ai",
-    category: "EDUTECH • AI PLATFORM",
-    title: "QuizForge",
+    id: "aletheia-compliance",
+    slug: "aletheia-compliance",
+    category: "HEALTHCARE • REGULATORY WEB",
+    title: "Aletheia Compliance",
     description:
-      "AI-powered assessment & anti-cheating examination platform generating syllabus-aligned tests in 5–15s via Groq LPU AI, featuring strict client-side proctoring, Firebase, and live CSV analytics.",
-    tags: ["React 18", "TypeScript", "Groq LPU AI", "Cloud Firestore", "Firebase Auth"],
+      "Enterprise healthcare regulatory infrastructure and digital dossier portal for CDSCO, AERB, MoEFCC, and EPR workflows with real-time Firebase Firestore scheduling.",
+    tags: ["HTML5", "CSS3", "Firebase Firestore", "Vercel Edge"],
     backdropBg: "from-blue-100/60 via-[#f0f6fe] to-indigo-50/60 border-blue-200/70",
     badgeBg: "bg-blue-50 text-[#0066ff] border border-blue-200",
-    badgeLabel: "⚡ Groq LPU AI + Firebase",
-    liveUrl: "https://quizforge-live.vercel.app",
-    githubUrl: "https://github.com/dhineshdevtech/quizforge",
-    type: "6ixquest",
+    badgeLabel: "Healthcare Regulatory Engine",
+    liveUrl: "https://www.aletheiacompliance.com",
+    type: "aletheia",
     categories: ["websites"],
   },
   {
@@ -118,42 +117,16 @@ function ProjectVisualPreview({ type }: { type: FeaturedProject["type"] }) {
     );
   }
 
-  if (type === "6ixquest") {
+  if (type === "aletheia") {
     return (
-      <div className="relative w-full h-full flex items-center justify-center p-3 sm:p-4 select-none">
-        {/* Main Desktop Screen */}
-        <div className="relative w-full max-w-[320px] sm:max-w-[360px] h-full rounded-xl overflow-hidden border border-slate-200 shadow-md bg-white">
-          {/* Browser Header Bar */}
-          <div className="h-5 bg-slate-100 px-2.5 flex items-center justify-between border-b border-slate-200">
-            <div className="flex gap-1" aria-hidden="true">
-              <span className="w-1.5 h-1.5 rounded-full bg-rose-400" />
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-            </div>
-            <span className="text-[8px] font-mono font-medium text-slate-500">quizforge-live.vercel.app</span>
-            <span className="w-2" />
-          </div>
-          <div className="relative w-full h-[calc(100%-20px)]">
-            <Image
-              src="/projects/quizforge/dashboard.webp"
-              alt="QuizForge AI Assessment Platform"
-              fill
-              className="object-cover object-top"
-              sizes="400px"
-            />
-          </div>
-        </div>
-
-        {/* Floating Mobile Login Preview */}
-        <div className="absolute -bottom-1 right-5 sm:right-8 w-[68px] sm:w-[80px] h-[120px] sm:h-[135px] rounded-xl overflow-hidden border border-slate-300 shadow-lg bg-white z-10 hidden xs:block">
-          <Image
-            src="/projects/quizforge/login.webp"
-            alt="QuizForge Teacher Authentication Screen"
-            fill
-            className="object-cover object-top"
-            sizes="90px"
-          />
-        </div>
+      <div className="relative w-full h-full select-none overflow-hidden bg-white">
+        <Image
+          src="/projects/aletheia/aletheia_hero_tab.webp"
+          alt="Aletheia Compliance Healthcare Regulatory Platform"
+          fill
+          className="object-contain object-center scale-[1.06] group-hover:scale-[1.09] transition-transform duration-300"
+          sizes="(max-width: 1024px) 100vw, 50vw"
+        />
       </div>
     );
   }
@@ -247,49 +220,38 @@ export default function FeaturedWork() {
               }`}
             >
               <article className="group relative flex flex-col h-full rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-xs hover:shadow-md transition-[border-color,box-shadow] duration-200 overflow-hidden">
-                {/* Visual Preview Header (Clickable Link to Case Study) */}
-                <Link
-                  href={`/projects/${project.slug}`}
+                {/* Visual Preview Header */}
+                <a
+                  href={project.liveUrl || project.githubUrl || "#"}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="relative h-56 sm:h-60 w-full bg-gradient-to-b from-slate-50 to-slate-100 border-b border-slate-200 flex items-center justify-center overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
-                  aria-label={`View case study for ${project.title}`}
+                  aria-label={`Open live preview for ${project.title}`}
                 >
                   <ProjectVisualPreview type={project.type} />
-                </Link>
+                </a>
 
                 {/* Card Content Area */}
                 <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3 text-left bg-white">
                   <div className="space-y-1.5">
-                    <Link
-                      href={`/projects/${project.slug}`}
-                      className="group/title block focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff] rounded-md"
-                    >
-                      <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover/title:text-[#0066ff] transition-colors">
-                        {project.title}
-                      </h3>
-                    </Link>
+                    <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
+                      {project.title}
+                    </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-2">
                       {project.description}
                     </p>
                   </div>
 
                   {/* Actions Bar */}
-                  <div className="pt-2.5 flex items-center justify-between border-t border-slate-100">
-                    <Link
-                      href={`/projects/${project.slug}`}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#0066ff] hover:bg-slate-50 transition-[color,background-color] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
-                    >
-                      <span>Read Case Study</span>
-                      <span aria-hidden="true">↗</span>
-                    </Link>
-
+                  <div className="pt-2.5 flex items-center justify-end border-t border-slate-100">
                     <a
                       href={project.liveUrl || project.githubUrl || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs transition-[background-color,box-shadow] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
                     >
-                      <span>{project.liveUrl ? "Live Demo" : "View Code"}</span>
-                      <span aria-hidden="true">→</span>
+                      <span>{project.liveUrl ? "Live Preview" : "View Code"}</span>
+                      <span aria-hidden="true">↗</span>
                     </a>
                   </div>
                 </div>
@@ -305,7 +267,7 @@ export default function FeaturedWork() {
           }`}
         >
           <Link
-            href="/projects"
+            href="/builds"
             className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#0066ff] hover:text-[#0066ff] shadow-xs hover:shadow-sm transition-[border-color,color,box-shadow,transform] active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
           >
             <span>Browse Complete Project Directory ({TOTAL_PROJECTS_COUNT})</span>
