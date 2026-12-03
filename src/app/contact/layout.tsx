@@ -2,17 +2,24 @@ import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact & Project Commissions — Work with Dhinesh",
+  title: "Work With Me — Contact & Project Commissions",
   description:
-    "Get in touch with Dhinesh for full-stack engineering contracts, cross-platform mobile app development, or commercial AI video ad commissions. Based in Chennai, available for global remote work.",
+    "Work with Dhinesh and DhineshBuilds for custom web platforms, Flutter mobile apps, offline-first POS systems, and commercial AI video ads. Serving Chennai, Erode, and global remote clients.",
   alternates: {
     canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
-    title: "Contact Dhinesh | Full-Stack & Mobile Developer • AI Video Creator",
+    title: "Work With Me | DhineshBuilds",
     description:
-      "Commission an AI commercial ad, discuss software engineering roles, or collaborate on web & mobile apps.",
+      "Commission an AI commercial ad, discuss engineering roles, or build custom web, mobile, and POS software.",
     url: `${SITE_URL}/contact`,
+    images: ["/profile.webp"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Work With Me | DhineshBuilds",
+    description:
+      "Commission an AI commercial ad, discuss engineering roles, or build custom web, mobile, and POS software.",
     images: ["/profile.webp"],
   },
 };

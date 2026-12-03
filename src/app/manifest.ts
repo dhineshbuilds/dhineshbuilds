@@ -2,14 +2,14 @@ import { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Dhinesh — Web & Mobile Application Developer • AI Video Creator",
-    short_name: "Dhinesh DevTech",
+    name: "DhineshBuilds — Custom Software, Web, Mobile & AI Studio",
+    short_name: "DhineshBuilds",
     description:
-      "Software engineer and AI video creator building scalable web & mobile applications and directing high-converting realistic AI video commercials.",
+      "Custom web platforms, Google Play Store Flutter mobile apps, offline-first POS systems, and commercial AI video ads by Dhinesh V.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#0070f3",
+    background_color: "#f8fafc",
+    theme_color: "#0066ff",
     icons: [
       {
         src: "/icon.svg",

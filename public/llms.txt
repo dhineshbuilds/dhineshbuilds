@@ -1,27 +1,38 @@
-# Dhinesh — Full-Stack Web & Mobile Developer • AI Video Creator
+# DhineshBuilds & Dhinesh V — Website & Mobile Engineer • AI Video Creator
 
-> Portfolio, engineering case studies, and commercial AI video production studio of Dhinesh (Dhinesh V / dhineshdevtech), based in Chennai, Tamil Nadu, India.
+> Studio site (DhineshBuilds) and personal engineering portfolio (/dhinesh) of Dhinesh V, based in Tamil Nadu (Chennai & Erode), India.
 
 Canonical Website: https://www.dhineshbuilds.com
+Personal Portfolio: https://www.dhineshbuilds.com/dhinesh
 
 ## Overview
-Dhinesh is a full-stack software engineer, cross-platform mobile application developer, and commercial AI video creator based in Chennai, India, available for software engineering roles, freelance product builds, and AI commercial video commissions worldwide.
+Dhinesh V is a Website & Mobile Engineer and AI Video Creator from India (B.E. ECE 2023–2027 at M.P. Nachimuthu M. Jaganathan Engineering College, Erode). Through DhineshBuilds, he builds custom web platforms, Google Play Store Flutter mobile apps, offline-first POS systems, and commercial AI video ads for direct businesses in Erode and digital agencies in Chennai.
 
-- **Primary Stack**: Next.js, React, React Native, Flutter, TypeScript, Python, Node.js, Firebase Firestore, Supabase, Tailwind CSS.
-- **AI Video Pipeline**: Gemini Veo, Google Vids, CapCut, and commercial generative AI storytelling at Strategy 360.
-- **Location**: Chennai, Tamil Nadu, India (IST / UTC+5:30) — available for global remote collaboration.
-- **Contact**: dhineshbuilder@gmail.com | +91 9025873422
+- **AI-Native Engineering (Vibe Coding):** Antigravity, Claude, Codex
+- **Core Languages & Stack:** Python, Java, Next.js, React, Flutter, TypeScript, Firebase Firestore, Supabase, Tailwind CSS
+- **AI Ad Video Pipeline:** Google Vids, Gemini Veo, Claude, CapCut
+- **Locations:** Chennai & Erode, Tamil Nadu, India (IST / UTC+5:30) — available for global remote work
+- **Contact:** dhineshbuilder@gmail.com | +91 9025873422
 
 ## Core Pages
-- [Home](https://www.dhineshbuilds.com): Overview of featured engineering work, AI video commercials, services, and tech stack.
-- [Builds](https://www.dhineshbuilds.com/builds): Full catalog of client & agency builds, prototypes, mobile apps, web platforms, POS systems, and commercial AI video campaigns.
-- [Services](https://www.dhineshbuilds.com/services): Custom web, mobile, POS & billing software, and AI video services.
-- [Contact](https://www.dhineshbuilds.com/contact): Project inquiries, engineering roles, and AI video ad commissions.
+- [DhineshBuilds Home](https://www.dhineshbuilds.com): Studio overview of featured builds, AI video commercials, services, and FAQ.
+- [Dhinesh V Portfolio](https://www.dhineshbuilds.com/dhinesh): Personal profile, skills, hackathon & mentoring journey, selected builds, and course certificates.
+- [Services](https://www.dhineshbuilds.com/services): Custom software, web & mobile apps, POS systems, AI automation, and AI video production.
+- [Builds](https://www.dhineshbuilds.com/builds): Full catalog of 15 shipped projects (11 client & agency builds, 4 product prototypes).
+- [Contact](https://www.dhineshbuilds.com/contact): Work with Dhinesh on software builds, AI video ads, or engineering roles.
 
-## Flagship Projects
-- [MPNMJEC Bus Tracking Platform](https://www.dhineshbuilds.com/builds?category=mobile): Live on Google Play Store; real-time college fleet GPS tracking with Flutter, Node.js WebSockets, Leaflet, and Supabase.
-- [VANYA Luxury E-Commerce](https://www.dhineshbuilds.com/builds?category=websites): Full-stack Next.js 16 & React 19 e-commerce platform featuring AI Virtual Try-On, Razorpay checkout, and atomic Firebase stock locking.
-- [Bubbleworks POS](https://www.dhineshbuilds.com/builds?category=business): Multi-branch cloud laundry POS with 80mm/58mm Web Bluetooth thermal printing and Firebase Firestore sync.
+## Flagship Shipped Systems
+- [MPNMJEC Bus Tracker](https://www.dhineshbuilds.com/builds?category=mobile): Live on Google Play Store; real-time college fleet GPS tracking (Flutter, Node.js WebSockets, Leaflet, Supabase, OSRM).
+- [VANYA Luxury E-Commerce](https://www.dhineshbuilds.com/builds?category=websites): Full-stack Next.js & React e-commerce platform with AI Virtual Try-On, Razorpay checkout, and Firebase stock locking.
+- [Bubbleworks POS & Appu Canteen POS](https://www.dhineshbuilds.com/builds?category=business): Cloud and offline-first POS billing platforms with 80mm/58mm thermal receipt printing.
+- [Strategy 360 & Durga Gold AI Ads](https://www.dhineshbuilds.com/builds?category=ai-videos): Commercial and performance marketing AI video reels.
+
+## Notable Awards & Recognition
+- Best Innovation Award — Hack Fusion 1.0, Jeppiaar Institute of Technology (Feb 2026)
+- III Prize — 24-Hours Makeathon, GARUDA '26, Nandha Engineering College (Feb 2026)
+- 1st Runner Up (₹15,000) — Hackfest 2026, Gojan School of Business and Technology (Jan 2026)
+- 1st Prize — AI Nexus Hackathon, CogentAI & WTCDC (Jan 2026)
+- First Prize — Paper Presentations at PPG Institute of Technology & Nandha Engineering College (Oct 2025)
 
 ## Social & Developer Profiles
 - GitHub: https://github.com/dhineshbuilds

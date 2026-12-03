@@ -9,7 +9,7 @@ import ServicesFAQ from "@/components/ServicesFAQ";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services — Custom Software, Web, Mobile, AI & Video | DhineshBuilds",
+  title: "Services — Custom Software, Web, Mobile, AI & Video",
   description:
     "Explore DhineshBuilds services: Custom Software Development, Web Development, Mobile App Development, AI & Business Automation, AI Video Production, E-commerce Development, and Maintenance & Support.",
   alternates: {
@@ -20,6 +20,13 @@ export const metadata: Metadata = {
     description:
       "Custom software, web & mobile apps, AI automation, e-commerce, and commercial AI video production.",
     url: `${SITE_URL}/services`,
+    images: ["/profile.webp"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Services | DhineshBuilds",
+    description:
+      "Custom software, web & mobile apps, AI automation, e-commerce, and commercial AI video production.",
     images: ["/profile.webp"],
   },
 };

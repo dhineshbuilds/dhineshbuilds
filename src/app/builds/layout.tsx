@@ -15,6 +15,13 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/builds`,
     images: ["/profile.webp"],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Builds | DhineshBuilds",
+    description:
+      "Explore 15 production applications, agency builds, prototypes, and commercial AI video campaigns engineered by DhineshBuilds.",
+    images: ["/profile.webp"],
+  },
 };
 
 export default function ProjectsLayout({

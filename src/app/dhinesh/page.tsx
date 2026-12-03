@@ -12,24 +12,83 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Dhinesh V",
+    absolute: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
   },
   description:
-    "Personal portfolio of Dhinesh V — Website & Mobile Engineer and AI Video Creator.",
+    "Personal portfolio of Dhinesh V — Website & Mobile Engineer and AI Video Creator from India. 15 shipped builds, 11 client & agency projects, 2 Google Play Store apps, hackathon winner, and verified Python & Web certifications.",
   alternates: {
     canonical: `${SITE_URL}/dhinesh`,
   },
   openGraph: {
-    title: "Dhinesh V",
+    title: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
     description:
-      "Website & Mobile Engineer • AI Video Creator based in India.",
+      "15 shipped builds, 2 Google Play Store apps, hackathon awards, and AI-native engineering portfolio of Dhinesh V.",
     url: `${SITE_URL}/dhinesh`,
+    images: ["/profile.webp"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
+    description:
+      "Personal portfolio of Dhinesh V: Website & Mobile Engineer, AI Video Creator, and Hackathon Winner.",
     images: ["/profile.webp"],
   },
   icons: {
     icon: "/profile.webp",
     shortcut: "/profile.webp",
     apple: "/profile.webp",
+  },
+};
+
+const dhineshJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: `${SITE_URL}/dhinesh`,
+  mainEntity: {
+    "@type": "Person",
+    name: "Dhinesh V",
+    url: `${SITE_URL}/dhinesh`,
+    image: `${SITE_URL}/profile.webp`,
+    jobTitle: "Website & Mobile Engineer • AI Video Creator",
+    email: "mailto:dhineshbuilder@gmail.com",
+    telephone: "+919025873422",
+    nationality: "India",
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "M.P. Nachimuthu M. Jaganathan Engineering College",
+    },
+    award: [
+      "Best Innovation Award — Hack Fusion 1.0 (Jeppiaar Institute of Technology, Feb 2026)",
+      "III Prize — 24-Hours Makeathon, GARUDA '26 (Nandha Engineering College, Feb 2026)",
+      "1st Runner Up — Hackfest 2026 (Gojan School of Business and Technology, Jan 2026)",
+      "1st Prize — AI Nexus Hackathon (CogentAI & WTCDC, Jan 2026)",
+      "First Prize — Paper Presentation (PPG Institute of Technology, Oct 2025)",
+      "First Prize — Paper Presentation (Nandha Engineering College, Oct 2025)",
+    ],
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Python Foundations for SDE-1 Interviews",
+        recognizedBy: { "@type": "Organization", name: "myGyan" },
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        name: "Web Development Course",
+        recognizedBy: { "@type": "Organization", name: "Corizo" },
+      },
+    ],
+    knowsAbout: [
+      "Antigravity",
+      "Claude",
+      "Codex",
+      "Python",
+      "Java",
+      "Google Vids",
+      "Veo",
+      "Next.js",
+      "Flutter",
+      "POS Systems",
+    ],
   },
 };
 
@@ -322,6 +381,10 @@ export default function DhineshPortfolioPage() {
   const workProjects = WORK_SLUGS.map((slug) => PROJECTS_DATA[slug]).filter(Boolean);
   return (
     <div className="min-h-screen bg-white text-[#09172c] selection:bg-[#0066ff]/20 selection:text-slate-900">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(dhineshJsonLd) }}
+      />
       <DhineshNavbar />
 
       <main id="main-content">
