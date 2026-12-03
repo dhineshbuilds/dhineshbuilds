@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import ContactCTA from "@/components/ContactCTA";
+import CountUpNumber from "@/components/CountUpNumber";
 import DhineshNavbar from "@/components/DhineshNavbar";
+import FadeUp from "@/components/FadeUp";
 import SocialMediaSection from "@/components/SocialMediaSection";
 import { PROJECTS_DATA, TOTAL_PROJECTS_COUNT } from "@/data/projectsData";
 import { SITE_URL } from "@/lib/site";
@@ -40,9 +42,9 @@ const PROFILE_DETAILS = [
 ];
 
 const HERO_FACTS = [
-  { value: `${TOTAL_PROJECTS_COUNT}`, label: "Projects" },
-  { value: "11", label: "Client Builds" },
-  { value: "2", label: "Play Store Apps" },
+  { value: TOTAL_PROJECTS_COUNT, label: "Projects" },
+  { value: 11, label: "Client Builds" },
+  { value: 2, label: "Play Store Apps" },
 ];
 
 const TOOL_ICONS: Record<string, React.ReactNode> = {
@@ -325,83 +327,93 @@ export default function DhineshPortfolioPage() {
         <section
           id="about"
           aria-labelledby="dhinesh-hero-heading"
-          className="scroll-mt-16 pt-24 sm:pt-28 pb-10 sm:pb-12 px-6 sm:px-8 lg:px-12 bg-[#f8fafc]/70 bg-tech-grid"
+          className="scroll-mt-24 pt-32 sm:pt-36 pb-10 sm:pb-12 px-6 sm:px-8 lg:px-12 bg-[#f8fafc]/70 bg-tech-grid"
         >
           <div className="max-w-6xl mx-auto w-full">
             {/* Combined Details + Portrait Grid */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Details */}
               <div className="lg:col-span-7 space-y-6">
-                <div className="space-y-2">
-                  <h1
-                    id="dhinesh-hero-heading"
-                    className="text-4xl sm:text-5xl lg:text-[56px] font-black tracking-tight text-[#09172c] leading-[1.06]"
-                  >
-                    Dhinesh V
-                  </h1>
-                  <p className="text-lg sm:text-xl font-bold text-[#0066ff]">
-                    Website &amp; Mobile Engineer &bull; AI Video Creator
+                <FadeUp delay={0} duration={600} yOffset={16}>
+                  <div className="space-y-2">
+                    <h1
+                      id="dhinesh-hero-heading"
+                      className="text-4xl sm:text-5xl lg:text-[56px] font-black tracking-tight text-[#09172c] leading-[1.06]"
+                    >
+                      Dhinesh V
+                    </h1>
+                    <p className="text-lg sm:text-xl font-bold text-[#0066ff]">
+                      Website &amp; Mobile Engineer &bull; AI Video Creator
+                    </p>
+                  </div>
+                </FadeUp>
+
+                <FadeUp delay={80} duration={600} yOffset={16}>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3.5 text-sm sm:text-base">
+                    {PROFILE_DETAILS.map((item) => (
+                      <div key={item.label} className="flex items-center gap-2 min-w-0">
+                        <span className="text-[#0066ff] font-bold shrink-0" aria-hidden="true">
+                          &rsaquo;
+                        </span>
+                        <span className="font-bold text-[#09172c] shrink-0">
+                          {item.label}:
+                        </span>
+                        {item.href ? (
+                          <a
+                            href={item.href}
+                            target={item.href.startsWith("http") ? "_blank" : undefined}
+                            rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                            className="text-slate-600 hover:text-[#0066ff] truncate transition-colors"
+                          >
+                            {item.value}
+                          </a>
+                        ) : (
+                          <span className="text-slate-600 truncate">{item.value}</span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </FadeUp>
+
+                <FadeUp delay={140} duration={600} yOffset={16}>
+                  <p className="text-base sm:text-[17px] text-slate-600 leading-relaxed max-w-2xl">
+                    I build production Next.js web platforms, Google Play Store Flutter mobile apps, offline-first POS billing systems, and commercial AI video ads for direct businesses in Erode and digital agencies in Chennai.
                   </p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3.5 text-sm sm:text-base">
-                  {PROFILE_DETAILS.map((item) => (
-                    <div key={item.label} className="flex items-center gap-2 min-w-0">
-                      <span className="text-[#0066ff] font-bold shrink-0" aria-hidden="true">
-                        &rsaquo;
-                      </span>
-                      <span className="font-bold text-[#09172c] shrink-0">
-                        {item.label}:
-                      </span>
-                      {item.href ? (
-                        <a
-                          href={item.href}
-                          target={item.href.startsWith("http") ? "_blank" : undefined}
-                          rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          className="text-slate-600 hover:text-[#0066ff] truncate transition-colors"
-                        >
-                          {item.value}
-                        </a>
-                      ) : (
-                        <span className="text-slate-600 truncate">{item.value}</span>
-                      )}
-                    </div>
-                  ))}
-                </div>
-
-                <p className="text-base sm:text-[17px] text-slate-600 leading-relaxed max-w-2xl">
-                  I build production Next.js web platforms, Google Play Store Flutter mobile apps, offline-first POS billing systems, and commercial AI video ads for direct businesses in Erode and digital agencies in Chennai.
-                </p>
+                </FadeUp>
 
                 {/* Left-Aligned Facts Row */}
-                <div className="grid grid-cols-3 gap-6 sm:gap-10 max-w-lg pt-3">
-                  {HERO_FACTS.map((fact) => (
-                    <div key={fact.label}>
-                      <p className="text-3xl sm:text-4xl font-black text-[#0066ff] tracking-tight leading-none">
-                        {fact.value}
-                      </p>
-                      <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5 whitespace-nowrap">
-                        {fact.label}
-                      </p>
-                    </div>
-                  ))}
-                </div>
+                <FadeUp delay={200} duration={600} yOffset={16}>
+                  <div className="grid grid-cols-3 gap-6 sm:gap-10 max-w-lg pt-3">
+                    {HERO_FACTS.map((fact) => (
+                      <div key={fact.label}>
+                        <p className="text-3xl sm:text-4xl font-black text-[#0066ff] tracking-tight leading-none">
+                          <CountUpNumber target={fact.value} />
+                        </p>
+                        <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5 whitespace-nowrap">
+                          {fact.label}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </FadeUp>
               </div>
 
               {/* Right Portrait */}
               <div className="lg:col-span-5 order-first lg:order-last flex justify-center lg:justify-end">
-                <div className="w-full max-w-[280px] sm:max-w-[360px] lg:max-w-[380px] rounded-3xl bg-white border border-slate-200 p-3 shadow-xs">
-                  <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-slate-100">
-                    <Image
-                      src="/profile.webp"
-                      alt="Dhinesh V — Website & Mobile Engineer, AI Video Creator"
-                      fill
-                      priority
-                      className="object-cover object-center"
-                      sizes="(max-width: 640px) 280px, (max-width: 1024px) 360px, 380px"
-                    />
+                <FadeUp delay={100} duration={650} yOffset={20} className="w-full max-w-[280px] sm:max-w-[360px] lg:max-w-[380px]">
+                  <div className="rounded-3xl bg-white border border-slate-200 p-3 shadow-xs">
+                    <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-slate-100">
+                      <Image
+                        src="/profile.webp"
+                        alt="Dhinesh V — Website & Mobile Engineer, AI Video Creator"
+                        fill
+                        priority
+                        className="object-cover object-center"
+                        sizes="(max-width: 640px) 280px, (max-width: 1024px) 360px, 380px"
+                      />
+                    </div>
                   </div>
-                </div>
+                </FadeUp>
               </div>
             </div>
           </div>
@@ -411,27 +423,27 @@ export default function DhineshPortfolioPage() {
         <section
           id="skills"
           aria-labelledby="skills-heading"
-          className="scroll-mt-16 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-white border-t border-slate-200/80"
+          className="scroll-mt-24 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-white border-t border-slate-200/80"
         >
           <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
-            <div className="space-y-2">
-              <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
-                Skills
-              </p>
-              <h2
-                id="skills-heading"
-                className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
-              >
-                What I Build With
-              </h2>
-            </div>
+            <FadeUp delay={0} duration={600} yOffset={16}>
+              <div className="space-y-2">
+                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                  Skills
+                </p>
+                <h2
+                  id="skills-heading"
+                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                >
+                  What I Build With
+                </h2>
+              </div>
+            </FadeUp>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {SKILL_PILLARS.map((pillar) => (
-                <div
-                  key={pillar.title}
-                  className="rounded-2xl border border-slate-200 bg-[#f8fafc] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-2xs"
-                >
+              {SKILL_PILLARS.map((pillar, idx) => (
+                <FadeUp key={pillar.title} delay={idx * 90} duration={600} yOffset={20} className="h-full">
+                  <div className="h-full rounded-2xl border border-slate-200 bg-[#f8fafc] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-2xs hover:border-[#0066ff]/50 hover:-translate-y-0.5 transition-all duration-300">
                   <div className="space-y-2.5">
                     <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#0066ff]">
                       {pillar.eyebrow}
@@ -455,7 +467,8 @@ export default function DhineshPortfolioPage() {
                       </span>
                     ))}
                   </div>
-                </div>
+                  </div>
+                </FadeUp>
               ))}
             </div>
           </div>
@@ -465,20 +478,22 @@ export default function DhineshPortfolioPage() {
         <section
           id="journey"
           aria-labelledby="journey-heading"
-          className="scroll-mt-16 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-[#f8fafc]/70 border-t border-slate-200/80"
+          className="scroll-mt-24 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-[#f8fafc]/70 border-t border-slate-200/80"
         >
           <div className="max-w-6xl mx-auto space-y-8">
-            <div className="space-y-2 md:text-center">
-              <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
-                Journey
-              </p>
-              <h2
-                id="journey-heading"
-                className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
-              >
-                My Path So Far
-              </h2>
-            </div>
+            <FadeUp delay={0} duration={600} yOffset={16}>
+              <div className="space-y-2 md:text-center">
+                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                  Journey
+                </p>
+                <h2
+                  id="journey-heading"
+                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                >
+                  My Path So Far
+                </h2>
+              </div>
+            </FadeUp>
 
             {/* Vertical Center Timeline */}
             <div className="relative space-y-10">
@@ -488,34 +503,32 @@ export default function DhineshPortfolioPage() {
                 className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-200 -translate-x-1/2"
               />
 
-              {JOURNEY_ITEMS.map((item) => (
-                <div
-                  key={`${item.year}-${item.title}`}
-                  className="relative grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-14 items-center"
-                >
-                  {/* Center Timeline Node (Desktop) */}
-                  <span
-                    aria-hidden="true"
-                    className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#0066ff] ring-4 ring-white shadow-xs z-10"
-                  />
+              {JOURNEY_ITEMS.map((item, idx) => (
+                <FadeUp key={`${item.year}-${item.title}`} delay={Math.min(idx * 40, 160)} duration={650} yOffset={24}>
+                  <div className="group relative grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-14 items-center">
+                    {/* Center Timeline Node (Desktop) */}
+                    <span
+                      aria-hidden="true"
+                      className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#0066ff] ring-4 ring-white shadow-xs z-10 group-hover:scale-125 transition-transform duration-300"
+                    />
 
-                  {/* Left Side: Visual Card or Photo */}
-                  <div className="md:pr-4">
-                    {item.image ? (
-                      <div className="max-w-md md:ml-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-2xs">
-                        <div className="relative h-56 sm:h-64 w-full rounded-xl overflow-hidden bg-slate-100">
-                          <Image
-                            src={item.image}
-                            alt={item.imageAlt || item.title}
-                            fill
-                            loading="eager"
-                            className="object-cover object-[50%_30%]"
-                            sizes="(max-width: 768px) 100vw, 448px"
-                          />
+                    {/* Left Side: Visual Card or Photo */}
+                    <div className="md:pr-4">
+                      {item.image ? (
+                        <div className="max-w-md md:ml-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-2xs group-hover:border-[#0066ff]/40 transition-colors duration-300">
+                          <div className="relative h-56 sm:h-64 w-full rounded-xl overflow-hidden bg-slate-100">
+                            <Image
+                              src={item.image}
+                              alt={item.imageAlt || item.title}
+                              fill
+                              loading="eager"
+                              className="object-cover object-[50%_30%] group-hover:scale-[1.02] transition-transform duration-500"
+                              sizes="(max-width: 768px) 100vw, 448px"
+                            />
+                          </div>
                         </div>
-                      </div>
-                    ) : (
-                      <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs flex items-center gap-5">
+                      ) : (
+                        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs flex items-center gap-5 group-hover:border-[#0066ff]/40 transition-colors duration-300">
                         <div className="w-14 h-14 shrink-0 rounded-2xl bg-[#f0f6fe] border border-[#dce8f8] text-[#0066ff] flex items-center justify-center">
                           {item.iconType === "work" ? (
                             <svg
@@ -587,7 +600,8 @@ export default function DhineshPortfolioPage() {
                       {item.summary}
                     </p>
                   </div>
-                </div>
+                  </div>
+                </FadeUp>
               ))}
             </div>
           </div>
@@ -597,47 +611,47 @@ export default function DhineshPortfolioPage() {
         <section
           id="work"
           aria-labelledby="work-heading"
-          className="scroll-mt-16 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-white border-t border-slate-200/80"
+          className="scroll-mt-24 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-white border-t border-slate-200/80"
         >
           <div className="max-w-6xl mx-auto space-y-8">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-              <div className="space-y-1.5">
-                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
-                  Work
-                </p>
-                <h2
-                  id="work-heading"
-                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
-                >
-                  Selected Builds
-                </h2>
-              </div>
+            <FadeUp delay={0} duration={600} yOffset={16}>
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div className="space-y-1.5">
+                  <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                    Work
+                  </p>
+                  <h2
+                    id="work-heading"
+                    className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                  >
+                    Selected Builds
+                  </h2>
+                </div>
 
-              <Link
-                href="/builds"
-                className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0066ff] hover:text-[#0052cc] transition-colors"
-              >
-                <span>View all {TOTAL_PROJECTS_COUNT} builds</span>
-                <span aria-hidden="true">→</span>
-              </Link>
-            </div>
+                <Link
+                  href="/builds"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0066ff] hover:text-[#0052cc] transition-colors"
+                >
+                  <span>View all {TOTAL_PROJECTS_COUNT} builds</span>
+                  <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </FadeUp>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {workProjects.map((project) => (
-                <article
-                  key={project.slug}
-                  className="rounded-2xl border border-slate-200 bg-[#f8fafc] overflow-hidden flex flex-col justify-between shadow-2xs"
-                >
-                  <div>
-                    <div className="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 overflow-hidden">
-                      <Image
-                        src={project.thumbnail}
-                        alt={project.title}
-                        fill
-                        className="object-cover object-top"
-                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      />
-                    </div>
+              {workProjects.map((project, idx) => (
+                <FadeUp key={project.slug} delay={(idx % 3) * 80} duration={600} yOffset={22} className="h-full">
+                  <article className="h-full group rounded-2xl border border-slate-200 bg-[#f8fafc] overflow-hidden flex flex-col justify-between shadow-2xs hover:border-[#0066ff]/50 hover:-translate-y-1 transition-all duration-300">
+                    <div>
+                      <div className="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 overflow-hidden">
+                        <Image
+                          src={project.thumbnail}
+                          alt={project.title}
+                          fill
+                          className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+                          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        />
+                      </div>
 
                     <div className="p-5 space-y-2.5">
                       <div className="flex items-center justify-between gap-2">
@@ -681,7 +695,8 @@ export default function DhineshPortfolioPage() {
                       </a>
                     )}
                   </div>
-                </article>
+                  </article>
+                </FadeUp>
               ))}
             </div>
           </div>
@@ -691,27 +706,27 @@ export default function DhineshPortfolioPage() {
         <section
           id="certificates"
           aria-labelledby="certificates-heading"
-          className="scroll-mt-16 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-[#f8fafc]/70 border-t border-slate-200/80"
+          className="scroll-mt-24 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 bg-[#f8fafc]/70 border-t border-slate-200/80"
         >
           <div className="max-w-6xl mx-auto space-y-8">
-            <div className="space-y-1.5">
-              <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
-                Certificates
-              </p>
-              <h2
-                id="certificates-heading"
-                className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
-              >
-                Course Certificates
-              </h2>
-            </div>
+            <FadeUp delay={0} duration={600} yOffset={16}>
+              <div className="space-y-1.5">
+                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                  Certificates
+                </p>
+                <h2
+                  id="certificates-heading"
+                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                >
+                  Course Certificates
+                </h2>
+              </div>
+            </FadeUp>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {COURSE_CREDENTIALS.map((cert) => (
-                <article
-                  key={cert.credentialId}
-                  className="rounded-2xl border border-slate-200 bg-white p-5 flex flex-col sm:flex-row items-center gap-5 shadow-2xs"
-                >
+              {COURSE_CREDENTIALS.map((cert, idx) => (
+                <FadeUp key={cert.credentialId} delay={idx * 100} duration={600} yOffset={20} className="h-full">
+                  <article className="h-full rounded-2xl border border-slate-200 bg-white p-5 flex flex-col sm:flex-row items-center gap-5 shadow-2xs hover:border-[#0066ff]/50 hover:-translate-y-0.5 transition-all duration-300">
                   <div className="relative w-full sm:w-40 aspect-4/3 shrink-0 rounded-xl overflow-hidden border border-slate-200 bg-[#f8fafc]">
                     <Image
                       src={cert.image}
@@ -736,7 +751,8 @@ export default function DhineshPortfolioPage() {
                       ID: {cert.credentialId}
                     </p>
                   </div>
-                </article>
+                  </article>
+                </FadeUp>
               ))}
             </div>
           </div>
