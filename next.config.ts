@@ -26,12 +26,22 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/company",
-        destination: "/about",
+        destination: "/",
         permanent: true,
       },
       {
         source: "/company/:path*",
-        destination: "/about",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/about",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/about/:path*",
+        destination: "/",
         permanent: true,
       },
       {
