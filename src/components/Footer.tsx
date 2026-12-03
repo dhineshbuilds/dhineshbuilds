@@ -137,34 +137,45 @@ export default function Footer() {
             <ul className="space-y-2 text-xs sm:text-sm">
               <li>
                 <a
-                  href="https://github.com/dhineshdevtech"
+                  href="https://github.com/dhineshbuilds"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
                 >
-                  <span>GitHub (@dhineshdevtech)</span>
+                  <span>GitHub (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
                 </a>
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/in/dhineshdevtech/"
+                  href="https://www.linkedin.com/in/dhineshbuilds/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
                 >
-                  <span>LinkedIn Profile</span>
+                  <span>LinkedIn (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
                 </a>
               </li>
               <li>
                 <a
-                  href="https://www.instagram.com/dhinesh.devtech"
+                  href="https://www.instagram.com/dhinesh.builds/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
                 >
-                  <span>Instagram (@dhinesh.devtech)</span>
+                  <span>Instagram (@dhinesh.builds)</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/dhinesh.builds/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>Facebook (@dhinesh.builds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
                 </a>
               </li>
@@ -176,6 +187,72 @@ export default function Footer() {
                   className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
                 >
                   <span>WhatsApp Direct</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://whatsapp.com/channel/0029VbEhCplJkK7AZnzByg3c"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>WhatsApp Channel</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/@Dhineshbuilds"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>YouTube (@Dhineshbuilds)</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://x.com/dhineshbuilds"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>X (@dhineshbuilds)</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://substack.com/@dhineshbuilds"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>Substack (@dhineshbuilds)</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.reddit.com/user/dhineshbuilds/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>Reddit (u/dhineshbuilds)</span>
+                  <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://t.me/dhineshbuilds"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                >
+                  <span>Telegram (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
                 </a>
               </li>

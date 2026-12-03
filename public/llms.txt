@@ -25,6 +25,13 @@ Dhinesh is a full-stack software engineer, cross-platform mobile application dev
 - [Bubbleworks POS](https://www.dhineshbuilds.com/builds?category=business): Multi-branch cloud laundry POS with 80mm/58mm Web Bluetooth thermal printing and Firebase Firestore sync.
 
 ## Social & Developer Profiles
-- GitHub: https://github.com/dhineshdevtech
-- LinkedIn: https://www.linkedin.com/in/dhineshdevtech/
-- Instagram: https://www.instagram.com/dhinesh.devtech
+- GitHub: https://github.com/dhineshbuilds
+- LinkedIn: https://www.linkedin.com/in/dhineshbuilds/
+- Instagram: https://www.instagram.com/dhinesh.builds/
+- Facebook: https://www.facebook.com/dhinesh.builds/
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbEhCplJkK7AZnzByg3c
+- YouTube: https://www.youtube.com/@Dhineshbuilds
+- X (Twitter): https://x.com/dhineshbuilds
+- Substack: https://substack.com/@dhineshbuilds
+- Reddit: https://www.reddit.com/user/dhineshbuilds/
+- Telegram: https://t.me/dhineshbuilds

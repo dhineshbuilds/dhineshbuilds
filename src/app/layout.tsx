@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     description:
       "Full-stack engineer, cross-platform mobile developer, and AI video creator based in Chennai, India.",
     images: ["/profile.webp"],
-    creator: "@dhineshdevtech",
+    creator: "@dhineshbuilds",
   },
   icons: {
     icon: "/icon.svg",
@@ -151,9 +151,16 @@ const jsonLd = {
         skills: "Next.js, React Native, Flutter, TypeScript, Python, Firebase, Generative AI Video",
       },
       sameAs: [
-        "https://github.com/dhineshdevtech",
-        "https://www.linkedin.com/in/dhineshdevtech/",
-        "https://www.instagram.com/dhinesh.devtech",
+        "https://github.com/dhineshbuilds",
+        "https://www.linkedin.com/in/dhineshbuilds/",
+        "https://www.instagram.com/dhinesh.builds/",
+        "https://www.facebook.com/dhinesh.builds/",
+        "https://whatsapp.com/channel/0029VbEhCplJkK7AZnzByg3c",
+        "https://www.youtube.com/@Dhineshbuilds",
+        "https://x.com/dhineshbuilds",
+        "https://substack.com/@dhineshbuilds",
+        "https://www.reddit.com/user/dhineshbuilds/",
+        "https://t.me/dhineshbuilds",
         BASE_URL,
       ],
       worksFor: {
