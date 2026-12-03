@@ -2,7 +2,15 @@
 
 import { useState } from "react";
 
-export default function ContactCTA() {
+interface ContactCTAProps {
+  headingPrefix?: string;
+  headingHighlight?: string;
+}
+
+export default function ContactCTA({
+  headingPrefix = "Get in",
+  headingHighlight = "Touch",
+}: ContactCTAProps) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -100,7 +108,7 @@ export default function ContactCTA() {
   return (
     <section
       id="contact"
-      className="relative py-8 sm:py-10 px-4 sm:px-6 lg:px-8 bg-white text-slate-900 border-t border-[#bfd8f6]/60"
+      className="scroll-mt-16 relative py-8 sm:py-10 px-4 sm:px-6 lg:px-8 bg-white text-slate-900 border-t border-[#bfd8f6]/60"
     >
       <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         
@@ -117,9 +125,9 @@ export default function ContactCTA() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-slate-900 tracking-tight leading-[1.1]">
-            Get in{" "}
+            {headingPrefix}{" "}
             <span className="bg-gradient-to-r from-[#0070f3] to-[#00c2ff] bg-clip-text text-transparent">
-              Touch
+              {headingHighlight}
             </span>
           </h2>
 

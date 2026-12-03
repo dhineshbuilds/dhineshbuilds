@@ -16,7 +16,7 @@ export default function Footer() {
         {/* 4-COLUMN SITEMAP GRID */}
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* Column 1: Brand & Bio */}
-          <div className="col-span-2 md:col-span-4 lg:col-span-4 space-y-3.5">
+          <div className="col-span-2 md:col-span-4 lg:col-span-3 space-y-3.5">
             <div className="flex items-center gap-2.5">
               <div className="flex items-center justify-center px-2.5 h-8 rounded-xl bg-white/10 border border-white/15">
                 <span className="font-black text-white text-sm tracking-tight font-sans">
@@ -40,7 +40,7 @@ export default function Footer() {
           </div>
 
           {/* Column 2: Core Navigation */}
-          <div className="col-span-1 md:col-span-2 lg:col-span-3 space-y-3">
+          <div className="col-span-1 md:col-span-2 lg:col-span-2 space-y-3">
             <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-white">
               Navigation
             </h3>
@@ -67,14 +67,6 @@ export default function Footer() {
                   className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
                 >
                   Builds
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/certificates"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
-                >
-                  Certificates &amp; Credentials
                 </Link>
               </li>
               <li>
@@ -130,11 +122,11 @@ export default function Footer() {
           </div>
 
           {/* Column 4: Connect & Direct */}
-          <div className="col-span-2 md:col-span-2 lg:col-span-3 space-y-3">
+          <div className="col-span-2 md:col-span-4 lg:col-span-5 space-y-3">
             <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-white">
               Connect
             </h3>
-            <ul className="space-y-2 text-xs sm:text-sm">
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm">
               <li>
                 <a
                   href="https://github.com/dhineshbuilds"

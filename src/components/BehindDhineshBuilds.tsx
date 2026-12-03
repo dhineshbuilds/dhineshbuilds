@@ -99,6 +99,13 @@ export default function BehindDhineshBuilds() {
                   <span aria-hidden="true">↗</span>
                 </Link>
               </div>
+
+              {/* Personal Quote */}
+              <blockquote className="mt-2 w-full rounded-xl bg-[#f0f6fe]/75 border border-[#dce8f8] border-l-4 border-l-[#0066ff] px-4 py-3 text-left">
+                <p className="text-sm sm:text-[15px] font-bold italic text-[#09172c] leading-snug">
+                  &ldquo;Driven by curiosity. Defined by what I build.&rdquo;
+                </p>
+              </blockquote>
             </div>
           </div>
         </div>

@@ -46,12 +46,22 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/connect",
-        destination: "/media",
+        destination: "/contact",
         permanent: true,
       },
       {
         source: "/connect/:path*",
-        destination: "/media",
+        destination: "/contact",
+        permanent: true,
+      },
+      {
+        source: "/media",
+        destination: "/builds?category=ai-videos",
+        permanent: true,
+      },
+      {
+        source: "/media/:path*",
+        destination: "/builds?category=ai-videos",
         permanent: true,
       },
     ];

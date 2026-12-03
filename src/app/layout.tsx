@@ -19,8 +19,8 @@ const BASE_URL = SITE_URL;
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "Dhinesh — Web & Mobile Application Developer • AI Video Creator",
-    template: "%s | Dhinesh",
+    default: "DhineshBuilds",
+    template: "%s | DhineshBuilds",
   },
   description:
     "Full-stack engineer, cross-platform mobile developer (React Native, Next.js, Python), and AI video creator in Chennai, India. Creator of MPNMJEC Bus Tracker on Google Play Store, VANYA Luxury E-commerce with AI Virtual Try-On, and Strategy 360 commercial AI video ads.",
