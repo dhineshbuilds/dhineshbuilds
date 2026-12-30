@@ -78,16 +78,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a
-                  href="https://neshvo.dhineshbuilds.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
-                >
-                  Neshvo ↗
-                </a>
-              </li>
-              <li>
                 <Link
                   href="/contact"
                   className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs font-semibold text-white"
