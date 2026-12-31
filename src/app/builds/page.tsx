@@ -22,9 +22,7 @@ interface WorkOrigin {
 }
 
 const WORK_ORIGINS: Record<string, WorkOrigin> = {
-  // Own Products, Demos & Prototypes (6)
-  neshcrm: { type: "demo", label: "Own Product • CRM SaaS" },
-  neshdm: { type: "demo", label: "Own Product • Automation" },
+  // Demos & Prototypes (4)
   "mpnmjec-bus-tracker": { type: "demo", label: "Demo / Prototype" },
   "mpnmjec-driver-app": { type: "demo", label: "Demo / Prototype" },
   "mpnmjec-dispatch-console": { type: "demo", label: "Demo / Prototype" },

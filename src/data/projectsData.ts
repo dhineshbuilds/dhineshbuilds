@@ -119,29 +119,15 @@ export const CATEGORIES_DATA: Record<CategoryKey, CategoryData> = {
         projectCount: 2,
         projectSlugs: ["aletheia-compliance", "zapple-digital"],
       },
-      {
-        key: "social-automation",
-        title: "Social & DM Automation",
-        description: "24/7 Instagram autoposting, keyword comment-to-DM automation, and webhook-driven lead capture dashboards.",
-        projectCount: 1,
-        projectSlugs: ["neshdm"],
-      },
     ],
   },
   business: {
     key: "business",
     title: "Business Software",
-    description: "Offline-first point of sale registers, CRM workspaces, hardware peripheral integrations, and enterprise billing systems.",
-    pitch: "Need a custom CRM workspace, offline-first POS, or commercial billing software?",
+    description: "Offline-first point of sale registers, hardware peripheral integrations, and enterprise billing systems.",
+    pitch: "Need an offline-first POS, Bluetooth thermal printing, or commercial billing software?",
     pitchCta: "Explore business solutions",
     subcategories: [
-      {
-        key: "crm-workspaces",
-        title: "CRM & Team Workspaces",
-        description: "Multi-workspace B2B & B2C CRM platforms with Google OAuth, Calendar sync, follow-up pipelines, and daily trackers.",
-        projectCount: 1,
-        projectSlugs: ["neshcrm"],
-      },
       {
         key: "canteen-pos",
         title: "Canteen POS",
@@ -201,14 +187,12 @@ export const CATEGORIES_DATA: Record<CategoryKey, CategoryData> = {
 export const CATEGORY_PROJECT_SLUGS: Record<CategoryKey, string[]> = {
   mobile: ["mpnmjec-bus-tracker", "mpnmjec-driver-app"],
   websites: [
-    "neshdm",
     "vanya-ecommerce",
     "mpnmjec-dispatch-console",
     "aletheia-compliance",
     "zapple-digital",
   ],
   business: [
-    "neshcrm",
     "appu-canteen-pos",
     "bubbleworks-pos",
     "invoice-generator",
@@ -223,164 +207,9 @@ export const CATEGORY_PROJECT_SLUGS: Record<CategoryKey, string[]> = {
   ],
 };
 
-export const TOTAL_PROJECTS_COUNT = 17;
+export const TOTAL_PROJECTS_COUNT = 15;
 
 export const PROJECTS_DATA: Record<string, ProjectDetail> = {
-  // --------------------------------------------------------------------------
-  // 0. OWN SAAS PRODUCTS -> NESHCRM & NESHDM
-  // --------------------------------------------------------------------------
-  neshcrm: {
-    slug: "neshcrm",
-    title: "NeshCRM – Multi-Workspace B2B & B2C CRM",
-    tagline:
-      "Lightweight multi-workspace CRM platform with B2B/B2C lead pipelines, Google OAuth & Calendar sync, follow-ups, meetings, notes, feedback tracking, and daily logs.",
-    categoryKey: "business",
-    subcategoryKey: "crm-workspaces",
-    subcategoryTitle: "CRM & Team Workspaces",
-    badge: "🟣 Multi-Workspace CRM • Neon & Drizzle",
-    badgeColor: "bg-purple-50 text-purple-800 border-purple-200",
-    thumbnail: "/projects/neshcrm/neshcrm_showcase.jpg",
-    details: {
-      type: "Full-Stack Multi-Workspace SaaS CRM",
-      duration: "Active Development & Deployment",
-      role: "Solo Full-Stack Architect",
-      status: "Live Production App",
-      architecture:
-        "Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Auth.js v5 (Google OAuth), Neon Serverless PostgreSQL, Drizzle ORM, Google Calendar API, Nodemailer",
-      clientOrContext: "DhineshBuilds Product / Internal CRM Workspace",
-    },
-    overview: {
-      challenge:
-        "Managing B2B institutional outreach, B2C student/lead pipelines, team follow-ups, meetings, and daily execution logs across scattered spreadsheets creates missed follow-ups and zero visibility across teams.",
-      solution:
-        "Engineered NeshCRM with a clean feature-based Next.js App Router architecture backed by Neon PostgreSQL and Drizzle ORM. Supports multi-workspace isolation with role-based team invites, B2B/B2C lead CRUD, activity timelines, Google Calendar/Meet meeting sync, folder-based notes, feedback triage, and daily IST execution trackers.",
-      impact:
-        "Centralizes the full outreach-to-conversion workflow inside one fast, zero-bloat workspace with secure Google OAuth login, email allowlisting, invite token hashing, and Excel (.xlsx) import/export support.",
-    },
-    coreFeatures: [
-      {
-        title: "Multi-Workspace Isolation & Role-Based Invites",
-        description:
-          "Isolated team workspaces (owner, admin, editor, viewer) with hashed email invite tokens, Auth.js v5 Google OAuth, and optional email allowlisting.",
-      },
-      {
-        title: "B2B & B2C Lead Pipelines with Activity Timelines",
-        description:
-          "Dedicated B2B organization/decision-maker and B2C contact tables with status filters, verification flags, duplicate detection, and chronological call/email/WhatsApp activity logs.",
-      },
-      {
-        title: "Meetings with Google Calendar & Meet Sync",
-        description:
-          "Automatic Google Calendar event creation and token refresh for online and onsite meetings linked directly to B2B or B2C leads.",
-      },
-      {
-        title: "Notes, Feedback Tracker & Daily Logs",
-        description:
-          "Built-in folder-organized doc editor, priority-tagged bug/feature feedback board, and IST daily progress & next-plan tracker.",
-      },
-    ],
-    gallery: [
-      {
-        url: "/projects/neshcrm/neshcrm_showcase.jpg",
-        caption: "NeshCRM Workspace Overview: Multi-workspace B2B/B2C lead pipelines, follow-ups, meetings, and team collaboration",
-        alt: "NeshCRM Multi-Workspace CRM Showcase",
-      },
-    ],
-    skillsUsed: [
-      {
-        group: "Frontend & Framework",
-        skills: ["Next.js 16 (App Router)", "React 19", "TypeScript", "Tailwind CSS v4", "Lucide React"],
-      },
-      {
-        group: "Database & Auth",
-        skills: ["Neon Serverless PostgreSQL", "Drizzle ORM", "Auth.js v5", "Google OAuth", "Role-Based Access Control"],
-      },
-      {
-        group: "Integrations & Tooling",
-        skills: ["Google Calendar API", "Nodemailer Invites", "SheetJS (xlsx)", "Vercel Hosting"],
-      },
-    ],
-    links: {
-      githubUrl: "https://github.com/dhineshbuilds/neshcrm",
-    },
-  },
-
-  neshdm: {
-    slug: "neshdm",
-    title: "NeshDM – Instagram Autoposter & Auto-DM Studio",
-    tagline:
-      "24/7 Vercel-hosted dashboard for Instagram autoposting, Google Drive media management, and Meta Graph API keyword comment-to-DM automation with follow-gate checks.",
-    categoryKey: "websites",
-    subcategoryKey: "social-automation",
-    subcategoryTitle: "Social & DM Automation",
-    badge: "⚡ Meta Graph API v27.0 • 24/7 Serverless",
-    badgeColor: "bg-indigo-50 text-indigo-800 border-indigo-200",
-    thumbnail: "/projects/neshdm/neshdm_showcase.jpg",
-    details: {
-      type: "Full-Stack Social Automation Web App",
-      duration: "Active Development & Deployment",
-      role: "Solo Full-Stack & Automation Engineer",
-      status: "Live Production App",
-      architecture:
-        "Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Meta Instagram Graph API v27.0, Webhooks, Neon Serverless PostgreSQL, Google Drive API",
-      clientOrContext: "DhineshBuilds Product / Creator Automation Tool",
-    },
-    overview: {
-      challenge:
-        "Creators and businesses often rely on expensive third-party SaaS tools or fragile self-hosted automation servers (like always-on n8n instances) just to publish Instagram content and reply to keyword comments with DMs.",
-      solution:
-        "Built NeshDM as a lean, 24/7 Vercel-native Next.js dashboard that connects directly to Meta's official Instagram Graph API v27.0 and webhooks. Includes a keyword Auto-DM rule engine with opener button templates, optional follow-gate verification, Google Drive media browsing/uploading, and one-click Instagram publishing.",
-      impact:
-        "Runs completely serverless with zero laptop or n8n uptime required—automating comment-to-DM lead capture, opener buttons, and post publishing from a single dark-mode dashboard.",
-    },
-    coreFeatures: [
-      {
-        title: "Webhook-Driven Auto-DM Keyword Engine",
-        description:
-          "Subscribes to Meta Instagram `comments` webhooks to match trigger keywords, deliver interactive button-template opener DMs, and track trigger counts in real time.",
-      },
-      {
-        title: "Built-In Follow-Gate Verification",
-        description:
-          "Checks `is_user_follow_business` via the Meta Graph API before sending gated links, prompting users with a one-tap profile visit button when needed.",
-      },
-      {
-        title: "Google Drive Media Picker & Uploads",
-        description:
-          "Integrated Drive API browser and upload endpoints so creators can manage and select photos or videos directly inside the posting workflow.",
-      },
-      {
-        title: "Direct Instagram Publishing & Auth Controls",
-        description:
-          "Authenticated dark-mode workspace with dedicated endpoints for media sync, post publishing, webhook verification status, and password management.",
-      },
-    ],
-    gallery: [
-      {
-        url: "/projects/neshdm/neshdm_showcase.jpg",
-        caption: "NeshDM Automation Studio: Instagram Auto-DM keyword rules, follow-gate checks, webhook status, and Drive media picker",
-        alt: "NeshDM Instagram Autoposter and Auto-DM Showcase",
-      },
-    ],
-    skillsUsed: [
-      {
-        group: "Frontend & Framework",
-        skills: ["Next.js 16 (App Router)", "React 19", "TypeScript", "Tailwind CSS v4", "Lucide React"],
-      },
-      {
-        group: "Meta & Cloud APIs",
-        skills: ["Meta Instagram Graph API v27.0", "Instagram Webhooks", "Google Drive API", "Follow-Gate Verification"],
-      },
-      {
-        group: "Backend & Storage",
-        skills: ["Neon Serverless PostgreSQL", "Serverless Route Handlers", "Session Auth Middleware", "Vercel 24/7 Hosting"],
-      },
-    ],
-    links: {
-      githubUrl: "https://github.com/dhineshbuilds/neshdm",
-    },
-  },
-
   // --------------------------------------------------------------------------
   // 1. MOBILE -> CAMPUS TRANSIT
   // --------------------------------------------------------------------------
