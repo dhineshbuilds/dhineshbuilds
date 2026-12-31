@@ -18,7 +18,7 @@ Dhinesh V is a Website & Mobile Engineer and AI Video Creator from India (B.E. E
 - [DhineshBuilds Home](https://www.dhineshbuilds.com): Studio overview of featured builds, AI video commercials, services, and FAQ.
 - [Dhinesh V Portfolio](https://www.dhineshbuilds.com/dhinesh): Personal profile, skills, hackathon & mentoring journey, selected builds, and course certificates.
 - [Services](https://www.dhineshbuilds.com/services): Custom software, web & mobile apps, POS systems, AI automation, and AI video production.
-- [Builds](https://www.dhineshbuilds.com/builds): Full catalog of 15 shipped projects (11 client & agency builds, 4 product prototypes).
+- [Builds](https://www.dhineshbuilds.com/builds): Full catalog of 17 shipped projects (11 client & agency builds, 6 own products & prototypes).
 - [Contact](https://www.dhineshbuilds.com/contact): Work with Dhinesh on software builds, AI video ads, or engineering roles.
 
 ## Flagship Shipped Systems

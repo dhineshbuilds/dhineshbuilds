@@ -111,7 +111,7 @@ export default function DhineshNavbar() {
                 <span className="text-blue-200" aria-hidden="true">•</span>
                 <span>Vibe Coding with Antigravity, Claude &amp; Codex</span>
                 <span className="text-blue-200" aria-hidden="true">•</span>
-                <span>15 Projects &bull; 11 Client Builds &bull; 2 Play Store Apps</span>
+                <span>17 Projects &bull; 11 Client Builds &bull; 2 Play Store Apps</span>
                 <span className="text-blue-200" aria-hidden="true">•</span>
                 <span>AI Ad Video Creation with Google Vids, Veo &amp; Claude</span>
                 <span className="text-blue-200" aria-hidden="true">•</span>

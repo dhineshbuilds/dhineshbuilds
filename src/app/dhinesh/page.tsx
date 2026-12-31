@@ -15,14 +15,14 @@ export const metadata: Metadata = {
     absolute: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
   },
   description:
-    "Personal portfolio of Dhinesh V — Website & Mobile Engineer and AI Video Creator from India. 15 shipped builds, 11 client & agency projects, 2 Google Play Store apps, hackathon winner, and verified Python & Web certifications.",
+    "Personal portfolio of Dhinesh V — Website & Mobile Engineer and AI Video Creator from India. 17 shipped builds, 11 client & agency projects, 2 Google Play Store apps, hackathon winner, and verified Python & Web certifications.",
   alternates: {
     canonical: `${SITE_URL}/dhinesh`,
   },
   openGraph: {
     title: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
     description:
-      "15 shipped builds, 2 Google Play Store apps, hackathon awards, and AI-native engineering portfolio of Dhinesh V.",
+      "17 shipped builds, 2 Google Play Store apps, hackathon awards, and AI-native engineering portfolio of Dhinesh V.",
     url: `${SITE_URL}/dhinesh`,
     images: ["/profile.webp"],
   },
