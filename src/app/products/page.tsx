@@ -14,7 +14,7 @@ const FEATURED_PRODUCTS = [
     id: "neshcrm",
     name: "NeshCRM",
     status: "Live",
-    subtitle: "neshcrm.vercel.app",
+    subtitle: "neshcrm.dhineshbuilds.com",
     icon: "/neshcrm-icon.svg",
     iconAlt: "NeshCRM",
     description:
@@ -25,7 +25,7 @@ const FEATURED_PRODUCTS = [
       "Team workspaces & invites",
     ],
     primaryLabel: "Open NeshCRM",
-    primaryHref: "https://neshcrm.vercel.app/",
+    primaryHref: "https://neshcrm.dhineshbuilds.com/",
     secondaryLabel: "Custom Setup",
     secondaryHref: "/contact",
   },
