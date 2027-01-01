@@ -91,7 +91,7 @@ export default function ProtectedVideoModal({
       aria-label={`${project.title} video preview`}
       onClick={onClose}
       onContextMenu={(e) => e.preventDefault()}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#09172c]/85 backdrop-blur-md p-4 select-none"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0f172a]/85 backdrop-blur-md p-4 select-none"
     >
       <div
         onClick={(e) => e.stopPropagation()}
@@ -101,10 +101,10 @@ export default function ProtectedVideoModal({
         } rounded-2xl bg-[#0b1b33] border border-white/15 shadow-2xl overflow-hidden flex flex-col`}
       >
         {/* Minimal Header */}
-        <div className="flex items-start justify-between gap-3 px-4 py-3 border-b border-white/10 bg-[#09172c]">
+        <div className="flex items-start justify-between gap-3 px-4 py-3 border-b border-white/10 bg-[#0f172a]">
           <div className="min-w-0 space-y-0.5">
             {originLabel && (
-              <span className="inline-block text-[10px] font-mono font-bold uppercase tracking-wider text-[#00c2ff]">
+              <span className="inline-block text-[10px] font-mono font-bold uppercase tracking-wider text-[#34d399]">
                 {originLabel}
               </span>
             )}
@@ -158,7 +158,7 @@ export default function ProtectedVideoModal({
             className="absolute inset-0 z-10 flex items-center justify-center bg-transparent cursor-pointer focus:outline-none"
           >
             {!isPlaying && (
-              <span className="w-14 h-14 rounded-full bg-[#09172c]/80 border border-white/25 text-white flex items-center justify-center shadow-lg backdrop-blur-xs">
+              <span className="w-14 h-14 rounded-full bg-[#0f172a]/80 border border-white/25 text-white flex items-center justify-center shadow-lg backdrop-blur-xs">
                 <svg className="w-6 h-6 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M8 5v14l11-7z" />
                 </svg>
@@ -168,12 +168,12 @@ export default function ProtectedVideoModal({
         </div>
 
         {/* Minimal Custom Controls (No Download / No PiP / No Export) */}
-        <div className="px-4 py-2.5 bg-[#09172c] border-t border-white/10 flex items-center gap-3 text-white">
+        <div className="px-4 py-2.5 bg-[#0f172a] border-t border-white/10 flex items-center gap-3 text-white">
           <button
             type="button"
             onClick={togglePlay}
             aria-label={isPlaying ? "Pause" : "Play"}
-            className="w-8 h-8 rounded-lg bg-white/10 hover:bg-[#0066ff] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
+            className="w-8 h-8 rounded-lg bg-white/10 hover:bg-[#10b981] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
           >
             {isPlaying ? (
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -194,7 +194,7 @@ export default function ProtectedVideoModal({
             value={Math.min(currentTime, duration || 0)}
             onChange={handleSeek}
             aria-label="Seek video"
-            className="flex-1 h-1.5 accent-[#00c2ff] cursor-pointer"
+            className="flex-1 h-1.5 accent-[#34d399] cursor-pointer"
           />
 
           <span className="text-[11px] font-mono text-slate-300 tabular-nums shrink-0">
@@ -205,7 +205,7 @@ export default function ProtectedVideoModal({
             type="button"
             onClick={toggleMute}
             aria-label={isMuted ? "Unmute" : "Mute"}
-            className="w-8 h-8 rounded-lg bg-white/10 hover:bg-[#0066ff] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
+            className="w-8 h-8 rounded-lg bg-white/10 hover:bg-[#10b981] flex items-center justify-center transition-colors shrink-0 cursor-pointer"
           >
             {isMuted ? (
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

@@ -10,8 +10,8 @@ export default function BehindDhineshBuilds() {
       <div className="max-w-5xl mx-auto">
         <div className="rounded-3xl bg-white border border-slate-200 shadow-xs p-5 sm:p-7">
           {/* Eyebrow */}
-          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2 mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2 mb-4">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>Behind DhineshBuilds</span>
           </div>
 
@@ -32,7 +32,7 @@ export default function BehindDhineshBuilds() {
                 <a
                   href="tel:+919025873422"
                   aria-label="Call Dhinesh"
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#0066ff] hover:text-[#0066ff] hover:bg-[#f0f6fe] text-xs font-bold whitespace-nowrap transition-colors"
+                  className="flex-1 inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#10b981] hover:text-[#10b981] hover:bg-[#ecfdf5] text-xs font-bold whitespace-nowrap transition-colors"
                 >
                   <svg className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -56,7 +56,7 @@ export default function BehindDhineshBuilds() {
                 <a
                   href="mailto:dhineshbuilder@gmail.com"
                   aria-label="Email Dhinesh"
-                  className="flex-1 inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#0066ff] hover:text-[#0066ff] hover:bg-[#f0f6fe] text-xs font-bold whitespace-nowrap transition-colors"
+                  className="flex-1 inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#10b981] hover:text-[#10b981] hover:bg-[#ecfdf5] text-xs font-bold whitespace-nowrap transition-colors"
                 >
                   <svg className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -71,11 +71,11 @@ export default function BehindDhineshBuilds() {
               <div className="space-y-1">
                 <h2
                   id="behind-dhineshbuilds-heading"
-                  className="text-2xl sm:text-3xl font-black text-[#09172c] tracking-tight"
+                  className="text-2xl sm:text-3xl font-black text-[#0f172a] tracking-tight"
                 >
                   Dhinesh V
                 </h2>
-                <p className="text-sm sm:text-base font-bold text-[#0066ff]">
+                <p className="text-sm sm:text-base font-bold text-[#10b981]">
                   Software Developer &amp; AI Creator
                 </p>
               </div>
@@ -93,7 +93,7 @@ export default function BehindDhineshBuilds() {
                   href="/dhinesh"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#09172c] hover:bg-[#0066ff] shadow-xs transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0f172a] hover:bg-[#10b981] shadow-xs transition-colors"
                 >
                   <span>View Full Portfolio</span>
                   <span aria-hidden="true">↗</span>
@@ -101,8 +101,8 @@ export default function BehindDhineshBuilds() {
               </div>
 
               {/* Personal Quote */}
-              <blockquote className="mt-2 w-full rounded-xl bg-[#f0f6fe]/75 border border-[#dce8f8] border-l-4 border-l-[#0066ff] px-4 py-3 text-left">
-                <p className="text-sm sm:text-[15px] font-bold italic text-[#09172c] leading-snug">
+              <blockquote className="mt-2 w-full rounded-xl bg-[#ecfdf5]/75 border border-[#dce8f8] border-l-4 border-l-[#10b981] px-4 py-3 text-left">
+                <p className="text-sm sm:text-[15px] font-bold italic text-[#0f172a] leading-snug">
                   &ldquo;Driven by curiosity. Defined by what I build.&rdquo;
                 </p>
               </blockquote>

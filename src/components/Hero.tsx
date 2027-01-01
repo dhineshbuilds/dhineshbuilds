@@ -50,26 +50,26 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 px-6 sm:px-8 lg:px-12 bg-[#f0f6fe]/60 bg-tech-grid overflow-hidden border-b border-slate-200/80"
+      className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/60 bg-tech-grid overflow-hidden border-b border-slate-200/80"
     >
       <div
         aria-hidden="true"
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[420px] rounded-full bg-gradient-to-b from-[#0066ff]/8 to-transparent blur-3xl pointer-events-none -z-10"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[420px] rounded-full bg-gradient-to-b from-[#10b981]/8 to-transparent blur-3xl pointer-events-none -z-10"
       />
 
       <div className="max-w-6xl w-full mx-auto flex flex-col items-center text-center space-y-6 sm:space-y-7">
         {/* Brand Eyebrow */}
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs">
-          <span className="w-2 h-2 rounded-full bg-[#0066ff]" />
+          <span className="w-2 h-2 rounded-full bg-[#10b981]" />
           <span className="text-[11px] sm:text-xs font-mono font-bold tracking-wider uppercase text-slate-700">
             DhineshBuilds • Software &amp; AI Studio
           </span>
         </div>
 
         {/* Concrete Value Proposition Headline */}
-        <h1 className="text-3xl sm:text-5xl lg:text-[56px] font-black text-[#09172c] tracking-tight leading-[1.08] max-w-4xl">
+        <h1 className="text-3xl sm:text-5xl lg:text-[56px] font-black text-[#0f172a] tracking-tight leading-[1.08] max-w-4xl">
           Custom Apps, POS Software &amp; AI Video
-          <span className="block text-[#0066ff] mt-1">
+          <span className="block text-[#10b981] mt-1">
             Built for Real Businesses.
           </span>
         </h1>
@@ -84,7 +84,7 @@ export default function Hero() {
         <div className="flex flex-wrap items-center justify-center gap-3.5 pt-1">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs hover:shadow-md transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs hover:shadow-md transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
           >
             <span>Start a Project</span>
             <span aria-hidden="true">→</span>
@@ -92,7 +92,7 @@ export default function Hero() {
 
           <Link
             href="/builds"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold border border-slate-300 bg-white text-[#09172c] hover:border-[#0066ff] hover:text-[#0066ff] shadow-2xs transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold border border-slate-300 bg-white text-[#0f172a] hover:border-[#10b981] hover:text-[#10b981] shadow-2xs transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
           >
             <span>Explore {TOTAL_PROJECTS_COUNT} Builds</span>
           </Link>
@@ -104,22 +104,22 @@ export default function Hero() {
             <Link
               key={pillar.title}
               href={pillar.href}
-              className="group rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] p-5 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-4"
+              className="group rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] p-5 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-4"
             >
               <div className="flex items-center justify-between">
-                <div className="w-10 h-10 rounded-xl bg-[#edf4fd] border border-[#cde0f8] text-[#0066ff] flex items-center justify-center group-hover:bg-[#0066ff] group-hover:text-white group-hover:border-[#0066ff] transition-colors">
+                <div className="w-10 h-10 rounded-xl bg-[#ecfdf5] border border-[#a7f3d0] text-[#10b981] flex items-center justify-center group-hover:bg-[#10b981] group-hover:text-white group-hover:border-[#10b981] transition-colors">
                   {pillar.icon}
                 </div>
                 <span
                   aria-hidden="true"
-                  className="text-sm font-bold text-slate-300 group-hover:text-[#0066ff] group-hover:translate-x-0.5 transition-all"
+                  className="text-sm font-bold text-slate-300 group-hover:text-[#10b981] group-hover:translate-x-0.5 transition-all"
                 >
                   →
                 </span>
               </div>
 
               <div className="space-y-1">
-                <h2 className="text-base font-bold text-[#09172c] group-hover:text-[#0066ff] transition-colors">
+                <h2 className="text-base font-bold text-[#0f172a] group-hover:text-[#10b981] transition-colors">
                   {pillar.title}
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">

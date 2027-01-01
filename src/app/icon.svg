@@ -1,50 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <defs>
-    <!-- Ice Mist Blue Frosted Background Gradient -->
-    <linearGradient id="ice-mist-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f2f7fe" />
-      <stop offset="50%" stop-color="#edf4fd" />
-      <stop offset="100%" stop-color="#e2eefb" />
-    </linearGradient>
-
-    <!-- Glowing Cyan Dot Gradient & Filter -->
-    <linearGradient id="cyan-dot-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a5f3fc" />
-      <stop offset="50%" stop-color="#00f2fe" />
-      <stop offset="100%" stop-color="#0070f3" />
-    </linearGradient>
-
-    <filter id="dot-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="1.2" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <linearGradient id="rim-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#cde0f8" />
-      <stop offset="100%" stop-color="#b6d4f6" />
-    </linearGradient>
-  </defs>
-
-  <!-- Background rounded squircle (Ice Mist Blue) -->
-  <rect width="32" height="32" rx="8" fill="url(#ice-mist-bg)" />
-  <rect width="31" height="31" x="0.5" y="0.5" rx="7.5" fill="none" stroke="url(#rim-border)" stroke-width="1" />
-
-  <!-- Bold Deep Slate D -->
-  <text
-    x="12.5"
-    y="22.5"
-    text-anchor="middle"
-    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-    font-size="19"
-    font-weight="900"
-    fill="#09172c"
-    letter-spacing="-0.5"
-  >D</text>
-
-  <!-- Signature Glowing Cyan Dot (Deloitte Style) -->
-  <circle cx="23.5" cy="20.5" r="2.8" fill="url(#cyan-dot-grad)" filter="url(#dot-glow)" />
-  <circle cx="23.5" cy="20.5" r="2" fill="#ffffff" opacity="0.7" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="177 177 669 669" width="64" height="64" role="img" aria-label="DhineshBuilds">
+  <rect x="177" y="177" width="669" height="669" rx="140" fill="#0F172A"/>
+  <path fill="#10B981" fill-rule="evenodd" d="M505,631L466,654L466,760L504,782Z M679,630L638,607L568,648L568,693Z M600,525L600,571L685,620L685,573Z M588,525L371,648L369,696L587,571Z M338,463L340,594L378,572L378,485Z M286,373L286,656L357,696L358,650L327,631L327,445L337,448L452,515L455,515L455,469Z M466,274L467,521L506,498L507,345L685,446L685,399Z"/>
+  <path fill="#F8FAFC" fill-rule="evenodd" d="M680,457L639,435L338,608L338,624L364,639Z M737,376L697,399L697,460L605,514L697,567L697,633L558,713L557,602L517,624L517,782L737,656L737,544L686,514L737,483Z M517,364L518,491L557,468L557,387Z M293,363L449,453L455,454L454,409L333,340Z M472,263L690,389L731,366L513,241Z"/>
 </svg>

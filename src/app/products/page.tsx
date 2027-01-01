@@ -57,12 +57,12 @@ export default function ProductsPage() {
 
       <main
         id="main-content"
-        className="flex-1 pt-32 pb-20 px-6 sm:px-8 lg:px-12 bg-[#f0f6fe]/50 bg-tech-grid"
+        className="flex-1 pt-32 pb-20 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/50 bg-tech-grid"
       >
         <div className="max-w-5xl mx-auto space-y-10">
           {/* Page Header */}
           <div className="max-w-2xl space-y-3">
-            <p className="text-xs font-mono font-bold uppercase tracking-wider text-[#0066ff]">
+            <p className="text-xs font-mono font-bold uppercase tracking-wider text-[#10b981]">
               Products
             </p>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
@@ -129,14 +129,14 @@ export default function ProductsPage() {
                       href={product.primaryHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs transition-colors"
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors"
                     >
                       <span>{product.primaryLabel}</span>
                       <span aria-hidden="true">↗</span>
                     </a>
                     <Link
                       href={product.secondaryHref}
-                      className="inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#0066ff] hover:text-[#0066ff] transition-colors"
+                      className="inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#10b981] hover:text-[#10b981] transition-colors"
                     >
                       {product.secondaryLabel}
                     </Link>

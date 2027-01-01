@@ -29,7 +29,7 @@ export default function DhineshWorkGrid({
               yOffset={22}
               className="h-full"
             >
-              <article className="h-full group rounded-2xl border border-slate-200 bg-[#f8fafc] overflow-hidden flex flex-col justify-between shadow-2xs hover:border-[#0066ff]/50 hover:-translate-y-1 transition-all duration-300">
+              <article className="h-full group rounded-2xl border border-slate-200 bg-[#f8fafc] overflow-hidden flex flex-col justify-between shadow-2xs hover:border-[#10b981]/50 hover:-translate-y-1 transition-all duration-300">
                 <div>
                   <div className="relative aspect-16/10 w-full bg-slate-100 border-b border-slate-200 overflow-hidden">
                     <Image
@@ -43,7 +43,7 @@ export default function DhineshWorkGrid({
 
                   <div className="p-5 space-y-2.5">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#0066ff]">
+                      <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#10b981]">
                         {project.subcategoryTitle}
                       </span>
                       <span className="text-[11px] font-semibold text-slate-500 truncate">
@@ -51,7 +51,7 @@ export default function DhineshWorkGrid({
                       </span>
                     </div>
 
-                    <h3 className="text-lg font-extrabold text-[#09172c] leading-snug">
+                    <h3 className="text-lg font-extrabold text-[#0f172a] leading-snug">
                       {project.title}
                     </h3>
 
@@ -76,7 +76,7 @@ export default function DhineshWorkGrid({
                     <button
                       type="button"
                       onClick={() => setActiveVideoProject(project)}
-                      className="inline-flex items-center gap-1.5 text-[#0066ff] hover:text-[#0052cc] transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-[#10b981] hover:text-[#059669] transition-colors cursor-pointer"
                     >
                       <span>Preview Ad</span>
                       <span aria-hidden="true">▶</span>
@@ -87,7 +87,7 @@ export default function DhineshWorkGrid({
                         href={project.links.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#0066ff] hover:text-[#0052cc] transition-colors"
+                        className="text-[#10b981] hover:text-[#059669] transition-colors"
                       >
                         Live App ↗
                       </a>

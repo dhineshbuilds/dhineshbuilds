@@ -113,10 +113,10 @@ export default function ServicesHero() {
   };
 
   return (
-    <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-4 sm:px-8 lg:px-12 bg-[#f0f6fe]/60 bg-tech-grid border-b border-slate-200/80 overflow-hidden">
+    <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-4 sm:px-8 lg:px-12 bg-[#ecfdf5]/60 bg-tech-grid border-b border-slate-200/80 overflow-hidden">
       <div
         aria-hidden="true"
-        className="absolute top-0 right-1/4 w-[480px] h-[480px] rounded-full bg-gradient-to-b from-[#0066ff]/8 to-transparent blur-3xl pointer-events-none -z-10"
+        className="absolute top-0 right-1/4 w-[480px] h-[480px] rounded-full bg-gradient-to-b from-[#10b981]/8 to-transparent blur-3xl pointer-events-none -z-10"
       />
 
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
@@ -125,7 +125,7 @@ export default function ServicesHero() {
           <h1 className="animate-slide-in-left text-3xl sm:text-5xl lg:text-[50px] xl:text-[54px] font-black text-slate-950 tracking-tight leading-[1.08]">
             <span className="block">Software &amp; Apps</span>
             <span className="block">Built to Grow</span>
-            <span className="block text-[#0066ff]">Your Business.</span>
+            <span className="block text-[#10b981]">Your Business.</span>
           </h1>
 
           <p className="animate-fadeIn text-sm sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
@@ -135,7 +135,7 @@ export default function ServicesHero() {
           <div className="animate-fadeIn flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-3.5 pt-1">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-sm hover:shadow-md transition-all active:translate-y-px"
+              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-sm hover:shadow-md transition-all active:translate-y-px"
             >
               <span>Get a Quote</span>
               <span aria-hidden="true">→</span>
@@ -144,7 +144,7 @@ export default function ServicesHero() {
             <button
               type="button"
               onClick={scrollToGrid}
-              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#0066ff] hover:text-[#0066ff] shadow-2xs transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#10b981] hover:text-[#10b981] shadow-2xs transition-all cursor-pointer"
             >
               <span>Explore Services</span>
               <span aria-hidden="true">↓</span>
@@ -177,7 +177,7 @@ export default function ServicesHero() {
             {/* Soft Ambient Glow */}
             <div
               aria-hidden="true"
-              className="absolute w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-[#0066ff]/15 blur-2xl pointer-events-none"
+              className="absolute w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-[#10b981]/15 blur-2xl pointer-events-none"
             />
 
             {/* Outer Subtle Solid Ring */}
@@ -193,10 +193,10 @@ export default function ServicesHero() {
             />
 
             {/* Center DhineshBuilds Tile */}
-            <div className="relative z-20 w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#0066ff] to-[#0052cc] text-white shadow-[0_16px_38px_rgba(0,102,255,0.35)] flex flex-col items-center justify-center border border-blue-300/40">
+            <div className="relative z-20 w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#10b981] to-[#059669] text-white shadow-[0_16px_38px_rgba(16,185,129,0.35)] flex flex-col items-center justify-center border border-blue-300/40">
               <div className="flex items-center text-2xl sm:text-3xl font-black tracking-tight leading-none">
                 <span>D</span>
-                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 ml-0.5 mt-2 sm:mt-2.5 rounded-full bg-[#00f2fe] shadow-[0_0_10px_#00f2fe]" />
+                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 ml-0.5 mt-2 sm:mt-2.5 rounded-full bg-[#34d399] shadow-[0_0_10px_#34d399]" />
               </div>
               <span className="text-[7px] sm:text-[9px] font-mono font-bold tracking-widest uppercase text-blue-100 mt-1 sm:mt-1.5">
                 DHINESHBUILDS
@@ -227,8 +227,8 @@ export default function ServicesHero() {
                       onClick={() => setActiveIndex(idx)}
                       className={`animate-[spin_36s_linear_infinite_reverse] group-hover/orbit:[animation-play-state:paused] relative w-[68px] h-[68px] sm:w-[88px] sm:h-[88px] lg:w-[94px] lg:h-[94px] rounded-xl sm:rounded-2xl border flex flex-col items-center justify-center gap-1 sm:gap-1.5 px-1 sm:px-2 text-center transition-all duration-300 cursor-pointer ${
                         isActive
-                          ? "bg-[#0066ff] text-white border-[#0066ff] shadow-[0_12px_28px_rgba(0,102,255,0.38)] scale-110 z-30"
-                          : "bg-white/95 text-slate-800 border-slate-200 shadow-sm hover:border-[#0066ff]/60 hover:scale-105"
+                          ? "bg-[#10b981] text-white border-[#10b981] shadow-[0_12px_28px_rgba(16,185,129,0.38)] scale-110 z-30"
+                          : "bg-white/95 text-slate-800 border-slate-200 shadow-sm hover:border-[#10b981]/60 hover:scale-105"
                       }`}
                     >
                       {node.popular && (
@@ -236,7 +236,7 @@ export default function ServicesHero() {
                           Popular
                         </span>
                       )}
-                      <span className={isActive ? "text-white" : "text-[#0066ff]"}>
+                      <span className={isActive ? "text-white" : "text-[#10b981]"}>
                         {node.icon("w-4 h-4 sm:w-5 sm:h-5")}
                       </span>
                       <span className="text-[9px] sm:text-[11px] font-bold leading-tight">

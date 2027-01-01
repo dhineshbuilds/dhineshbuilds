@@ -45,7 +45,7 @@ const featuredProjects: FeaturedProject[] = [
     description:
       "A zero-hardware college transport ecosystem connecting a live Flutter student app, driver telemetry console, and React command center with WebSocket real-time fleet GPS tracking.",
     tags: ["Flutter", "Dart", "Node.js", "WebSockets", "Leaflet", "Supabase", "OSRM"],
-    backdropBg: "from-sky-100/70 via-[#f0f6fe] to-blue-50/60 border-sky-200/70",
+    backdropBg: "from-sky-100/70 via-[#ecfdf5] to-blue-50/60 border-sky-200/70",
     badgeBg: "bg-emerald-50 text-emerald-800 border border-emerald-200",
     badgeLabel: "🏆 Live on Google Play Store",
     liveUrl: "https://play.google.com/store/apps/details?id=com.sixmindslabs.mpnmjecbustracker.student",
@@ -61,8 +61,8 @@ const featuredProjects: FeaturedProject[] = [
     description:
       "Enterprise healthcare regulatory infrastructure and digital dossier portal for CDSCO, AERB, MoEFCC, and EPR workflows with real-time Firebase Firestore scheduling.",
     tags: ["HTML5", "CSS3", "Firebase Firestore", "Vercel Edge"],
-    backdropBg: "from-blue-100/60 via-[#f0f6fe] to-indigo-50/60 border-blue-200/70",
-    badgeBg: "bg-blue-50 text-[#0066ff] border border-blue-200",
+    backdropBg: "from-blue-100/60 via-[#ecfdf5] to-indigo-50/60 border-blue-200/70",
+    badgeBg: "bg-blue-50 text-[#10b981] border border-blue-200",
     badgeLabel: "Healthcare Regulatory Engine",
     liveUrl: "https://www.aletheiacompliance.com",
     type: "aletheia",
@@ -195,8 +195,8 @@ export default function FeaturedWork() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>SELECTED PRODUCTION WORK</span>
           </div>
 
@@ -219,13 +219,13 @@ export default function FeaturedWork() {
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
             >
-              <article className="group relative flex flex-col h-full rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-xs hover:shadow-md transition-[border-color,box-shadow] duration-200 overflow-hidden">
+              <article className="group relative flex flex-col h-full rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-xs hover:shadow-md transition-[border-color,box-shadow] duration-200 overflow-hidden">
                 {/* Visual Preview Header */}
                 <a
                   href={project.liveUrl || project.githubUrl || "#"}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="relative h-56 sm:h-60 w-full bg-gradient-to-b from-slate-50 to-slate-100 border-b border-slate-200 flex items-center justify-center overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
+                  className="relative h-56 sm:h-60 w-full bg-gradient-to-b from-slate-50 to-slate-100 border-b border-slate-200 flex items-center justify-center overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
                   aria-label={`Open live preview for ${project.title}`}
                 >
                   <ProjectVisualPreview type={project.type} />
@@ -234,7 +234,7 @@ export default function FeaturedWork() {
                 {/* Card Content Area */}
                 <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3 text-left bg-white">
                   <div className="space-y-1.5">
-                    <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
+                    <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-[#10b981] transition-colors">
                       {project.title}
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-2">
@@ -248,7 +248,7 @@ export default function FeaturedWork() {
                       href={project.liveUrl || project.githubUrl || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs transition-[background-color,box-shadow] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
+                      className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-[background-color,box-shadow] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
                     >
                       <span>{project.liveUrl ? "Live Preview" : "View Code"}</span>
                       <span aria-hidden="true">↗</span>
@@ -268,7 +268,7 @@ export default function FeaturedWork() {
         >
           <Link
             href="/builds"
-            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#0066ff] hover:text-[#0066ff] shadow-xs hover:shadow-sm transition-[border-color,color,box-shadow,transform] active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff]"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-sm font-bold text-slate-800 bg-white border border-slate-300 hover:border-[#10b981] hover:text-[#10b981] shadow-xs hover:shadow-sm transition-[border-color,color,box-shadow,transform] active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
           >
             <span>Browse Complete Project Directory ({TOTAL_PROJECTS_COUNT})</span>
             <span aria-hidden="true">→</span>

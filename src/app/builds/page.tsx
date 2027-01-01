@@ -122,17 +122,17 @@ function OurWorkContent() {
 
       <main id="main-content" className="flex-1 bg-white">
         {/* 1. Full-Width Top Banner */}
-        <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-6 sm:px-8 lg:px-12 bg-[#f0f6fe]/60 bg-tech-grid border-b border-slate-200/80 overflow-hidden">
+        <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/60 bg-tech-grid border-b border-slate-200/80 overflow-hidden">
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-center gap-8">
             <div className="lg:col-span-7 space-y-3.5 text-left">
-              <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+              <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
                 <span>DHINESHBUILDS • BUILDS</span>
               </div>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#09172c] tracking-tight leading-[1.08]">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0f172a] tracking-tight leading-[1.08]">
                 Real Problems.
-                <span className="block text-[#0066ff]">Engineered Solutions.</span>
+                <span className="block text-[#10b981]">Engineered Solutions.</span>
               </h1>
 
               <p className="text-sm sm:text-base text-slate-600 max-w-xl leading-relaxed">
@@ -140,7 +140,7 @@ function OurWorkContent() {
               </p>
             </div>
 
-            <div className="lg:col-span-5 relative h-48 sm:h-56 lg:h-60 rounded-2xl overflow-hidden border border-[#dbeafe] bg-[#f0f6fe] shadow-xs">
+            <div className="lg:col-span-5 relative h-48 sm:h-56 lg:h-60 rounded-2xl overflow-hidden border border-[#dbeafe] bg-[#ecfdf5] shadow-xs">
               <Image
                 src="/projects/our-work-laptop.jpg"
                 alt="DhineshBuilds software engineering 3D laptop showcase"
@@ -172,8 +172,8 @@ function OurWorkContent() {
                       onClick={() => handleCategorySelect(tab.key)}
                       className={`inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
                         isActive
-                          ? "bg-[#0066ff] text-white border-[#0066ff] shadow-xs"
-                          : "bg-white text-slate-700 border-slate-200 hover:border-[#0066ff] hover:text-[#0066ff]"
+                          ? "bg-[#10b981] text-white border-[#10b981] shadow-xs"
+                          : "bg-white text-slate-700 border-slate-200 hover:border-[#10b981] hover:text-[#10b981]"
                       }`}
                     >
                       <span>{tab.label}</span>
@@ -192,7 +192,7 @@ function OurWorkContent() {
               {/* Row 2: Results Count + Work-Type Segmented Toggle */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <p className="text-xs sm:text-sm font-medium text-slate-500">
-                  Showing <span className="font-bold text-[#09172c]">{visibleProjects.length}</span>{" "}
+                  Showing <span className="font-bold text-[#0f172a]">{visibleProjects.length}</span>{" "}
                   {visibleProjects.length === 1 ? "build" : "builds"}
                 </p>
 
@@ -202,8 +202,8 @@ function OurWorkContent() {
                     onClick={() => setWorkType("all")}
                     className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                       workType === "all"
-                        ? "bg-[#09172c] text-white shadow-2xs"
-                        : "text-slate-600 hover:text-[#09172c]"
+                        ? "bg-[#0f172a] text-white shadow-2xs"
+                        : "text-slate-600 hover:text-[#0f172a]"
                     }`}
                   >
                     <span>All Work</span>
@@ -221,8 +221,8 @@ function OurWorkContent() {
                     onClick={() => setWorkType("client")}
                     className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                       workType === "client"
-                        ? "bg-white text-[#09172c] shadow-2xs border border-slate-200"
-                        : "text-slate-600 hover:text-[#09172c]"
+                        ? "bg-white text-[#0f172a] shadow-2xs border border-slate-200"
+                        : "text-slate-600 hover:text-[#0f172a]"
                     }`}
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
@@ -235,11 +235,11 @@ function OurWorkContent() {
                     onClick={() => setWorkType("demo")}
                     className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                       workType === "demo"
-                        ? "bg-white text-[#09172c] shadow-2xs border border-slate-200"
-                        : "text-slate-600 hover:text-[#09172c]"
+                        ? "bg-white text-[#0f172a] shadow-2xs border border-slate-200"
+                        : "text-slate-600 hover:text-[#0f172a]"
                     }`}
                   >
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
                     <span>Demos &amp; Prototypes</span>
                     <span className="text-[10px] font-mono text-slate-400">{demoCount}</span>
                   </button>
@@ -250,7 +250,7 @@ function OurWorkContent() {
             {/* Single-Column Wide Showcase Cards */}
             {visibleProjects.length === 0 ? (
               <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-8 sm:p-10 text-center space-y-3">
-                <p className="text-sm sm:text-base font-bold text-[#09172c]">
+                <p className="text-sm sm:text-base font-bold text-[#0f172a]">
                   No builds match this filter combination.
                 </p>
                 <p className="text-xs sm:text-sm text-slate-500">
@@ -259,7 +259,7 @@ function OurWorkContent() {
                 <button
                   type="button"
                   onClick={handleResetFilters}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] transition-colors cursor-pointer"
                 >
                   Reset Filters
                 </button>
@@ -292,7 +292,7 @@ function OurWorkContent() {
                 return (
                   <article
                     key={project.slug}
-                    className="group rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-2xs hover:shadow-md transition-all duration-200 p-4 sm:p-6 flex flex-col lg:flex-row gap-5 sm:gap-7 items-stretch"
+                    className="group rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md transition-all duration-200 p-4 sm:p-6 flex flex-col lg:flex-row gap-5 sm:gap-7 items-stretch"
                   >
                     {/* Left Uncropped 16:10 Image Frame */}
                     {isVideoProject ? (
@@ -300,7 +300,7 @@ function OurWorkContent() {
                         type="button"
                         onClick={() => setActiveVideoProject(project)}
                         aria-label={`Watch ${project.title}`}
-                        className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-[#f0f6fe] border border-[#e0ecfb] overflow-hidden cursor-pointer text-left"
+                        className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden cursor-pointer text-left"
                       >
                         <Image
                           src={project.thumbnail || "/profile.webp"}
@@ -309,8 +309,8 @@ function OurWorkContent() {
                           className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                           sizes="(max-width: 1024px) 100vw, 480px"
                         />
-                        <span className="absolute inset-0 flex items-center justify-center bg-[#09172c]/15 group-hover:bg-[#09172c]/25 transition-colors">
-                          <span className="w-12 h-12 rounded-full bg-[#09172c]/85 text-white flex items-center justify-center shadow-lg border border-white/25 group-hover:scale-105 transition-transform">
+                        <span className="absolute inset-0 flex items-center justify-center bg-[#0f172a]/15 group-hover:bg-[#0f172a]/25 transition-colors">
+                          <span className="w-12 h-12 rounded-full bg-[#0f172a]/85 text-white flex items-center justify-center shadow-lg border border-white/25 group-hover:scale-105 transition-transform">
                             <svg className="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
                               <path d="M8 5v14l11-7z" />
                             </svg>
@@ -322,7 +322,7 @@ function OurWorkContent() {
                         href={previewUrl}
                         target={isExternal ? "_blank" : undefined}
                         rel={isExternal ? "noopener noreferrer" : undefined}
-                        className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-[#f0f6fe] border border-[#e0ecfb] overflow-hidden"
+                        className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden"
                       >
                         <Image
                           src={project.thumbnail || "/profile.webp"}
@@ -338,7 +338,7 @@ function OurWorkContent() {
                     <div className="flex-1 flex flex-col justify-between space-y-4 text-left min-w-0 py-1">
                       <div className="space-y-2">
                         <div className="flex flex-wrap items-center gap-2">
-                          <span className="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-[#edf4fd] text-[#0066ff] border border-[#cde0f8]">
+                          <span className="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-[#ecfdf5] text-[#10b981] border border-[#a7f3d0]">
                             {project.subcategoryTitle}
                           </span>
                           <span
@@ -357,7 +357,7 @@ function OurWorkContent() {
                           </span>
                         </div>
 
-                        <h2 className="text-xl sm:text-2xl font-bold text-[#09172c] tracking-tight leading-snug group-hover:text-[#0066ff] transition-colors">
+                        <h2 className="text-xl sm:text-2xl font-bold text-[#0f172a] tracking-tight leading-snug group-hover:text-[#10b981] transition-colors">
                           {project.title}
                         </h2>
 
@@ -370,7 +370,7 @@ function OurWorkContent() {
                       <ul className="space-y-1.5 text-xs sm:text-sm text-slate-700 font-medium">
                         {highlights.map((feat) => (
                           <li key={feat.title} className="flex items-start gap-2">
-                            <span className="text-[#0066ff] font-bold shrink-0 mt-0.5">✓</span>
+                            <span className="text-[#10b981] font-bold shrink-0 mt-0.5">✓</span>
                             <span>{feat.title}</span>
                           </li>
                         ))}
@@ -381,7 +381,7 @@ function OurWorkContent() {
                           <button
                             type="button"
                             onClick={() => setActiveVideoProject(project)}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs transition-colors cursor-pointer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors cursor-pointer"
                           >
                             <span>{actionLabel}</span>
                             <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -393,7 +393,7 @@ function OurWorkContent() {
                             href={previewUrl}
                             target={isExternal ? "_blank" : undefined}
                             rel={isExternal ? "noopener noreferrer" : undefined}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs transition-colors"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors"
                           >
                             <span>{actionLabel}</span>
                             <span aria-hidden="true">↗</span>
@@ -408,15 +408,15 @@ function OurWorkContent() {
             )}
 
             {/* Bottom CTA Banner */}
-            <section className="rounded-2xl bg-gradient-to-r from-[#f0f6fe] to-[#e6f0fd] border border-[#cde0f8] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <section className="rounded-2xl bg-gradient-to-r from-[#ecfdf5] to-[#e6f0fd] border border-[#a7f3d0] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-start sm:items-center gap-4">
-                <div className="w-11 h-11 rounded-xl bg-white border border-[#cde0f8] flex items-center justify-center text-[#0066ff] shrink-0 shadow-2xs">
+                <div className="w-11 h-11 rounded-xl bg-white border border-[#a7f3d0] flex items-center justify-center text-[#10b981] shrink-0 shadow-2xs">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
                 <div className="space-y-1">
-                  <h2 className="text-lg sm:text-xl font-bold text-[#09172c]">
+                  <h2 className="text-lg sm:text-xl font-bold text-[#0f172a]">
                     Have a business problem to solve?
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-600">
@@ -427,7 +427,7 @@ function OurWorkContent() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#09172c] hover:bg-[#0066ff] shadow-xs transition-colors shrink-0"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0f172a] hover:bg-[#10b981] shadow-xs transition-colors shrink-0"
               >
                 <span>Discuss Your Project</span>
                 <span aria-hidden="true">→</span>

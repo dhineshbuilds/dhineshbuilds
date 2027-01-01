@@ -126,7 +126,7 @@ export default function ContactCTA({
 
           <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-slate-900 tracking-tight leading-[1.1]">
             {headingPrefix}{" "}
-            <span className="bg-gradient-to-r from-[#0070f3] to-[#00c2ff] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#059669] to-[#34d399] bg-clip-text text-transparent">
               {headingHighlight}
             </span>
           </h2>
@@ -145,10 +145,10 @@ export default function ContactCTA({
           {/* LEFT COLUMN: Send a Message Form (7 cols)                               */}
           {/* ----------------------------------------------------------------------- */}
           <div className="lg:col-span-7">
-            <div className="rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-6 sm:p-8 shadow-[0_8px_30px_rgba(0,112,243,0.06)]">
+            <div className="rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-6 sm:p-8 shadow-[0_8px_30px_rgba(5,150,105,0.06)]">
               {/* Form Header */}
               <div className="flex items-center gap-3 pb-5 border-b border-[#e2ecf8] mb-5">
-                <div className="w-10 h-10 rounded-xl bg-[#0070f3]/10 text-[#0070f3] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#059669]/10 text-[#059669] flex items-center justify-center shrink-0">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.9} d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
                   </svg>
@@ -168,7 +168,7 @@ export default function ContactCTA({
                 {/* Name */}
                 <div className="space-y-1">
                   <label htmlFor="cta-name" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Your Name <span className="text-[#0070f3]">*</span>
+                    Your Name <span className="text-[#059669]">*</span>
                   </label>
                   <input
                     id="cta-name"
@@ -178,14 +178,14 @@ export default function ContactCTA({
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="John Doe"
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs"
+                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
                   />
                 </div>
 
                 {/* Email */}
                 <div className="space-y-1">
                   <label htmlFor="cta-email" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Email Address <span className="text-[#0070f3]">*</span>
+                    Email Address <span className="text-[#059669]">*</span>
                   </label>
                   <input
                     id="cta-email"
@@ -195,7 +195,7 @@ export default function ContactCTA({
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="john@example.com"
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs"
+                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
                   />
                 </div>
 
@@ -211,14 +211,14 @@ export default function ContactCTA({
                     value={formData.subject}
                     onChange={handleChange}
                     placeholder="Mobile App / Web Platform / AI Video Ad Commission"
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs"
+                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
                   />
                 </div>
 
                 {/* Message */}
                 <div className="space-y-1">
                   <label htmlFor="cta-message" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Message <span className="text-[#0070f3]">*</span>
+                    Message <span className="text-[#059669]">*</span>
                   </label>
                   <textarea
                     id="cta-message"
@@ -228,7 +228,7 @@ export default function ContactCTA({
                     value={formData.message}
                     onChange={handleChange}
                     placeholder="Tell me about your project, mobile app, AI video ad, timeline, or requirements..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs resize-y"
+                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs resize-y"
                   />
                 </div>
 
@@ -237,7 +237,7 @@ export default function ContactCTA({
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className={`w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#0070f3] to-[#00c2ff] text-white font-bold text-sm shadow-[0_8px_25px_rgba(0,112,243,0.25)] hover:shadow-[0_12px_32px_rgba(0,112,243,0.35)] transition-all cursor-pointer group ${
+                    className={`w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#059669] to-[#34d399] text-white font-bold text-sm shadow-[0_8px_25px_rgba(5,150,105,0.25)] hover:shadow-[0_12px_32px_rgba(5,150,105,0.35)] transition-all cursor-pointer group ${
                       isSubmitting
                         ? "opacity-75 cursor-not-allowed pointer-events-none"
                         : "hover:scale-[1.01] active:scale-[0.99]"
@@ -323,7 +323,7 @@ export default function ContactCTA({
             
             {/* Header */}
             <div className="flex items-center gap-3 pb-1 px-1">
-              <div className="w-10 h-10 rounded-xl bg-[#0070f3]/10 text-[#0070f3] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#059669]/10 text-[#059669] flex items-center justify-center shrink-0">
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <rect x="3" y="4" width="18" height="16" rx="3" strokeWidth={1.9} />
                   <circle cx="9" cy="10" r="2.5" strokeWidth={1.9} />
@@ -341,9 +341,9 @@ export default function ContactCTA({
             </div>
 
             {/* CARD 1: Email */}
-            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#0070f3] hover:shadow-[0_6px_20px_rgba(0,112,243,0.08)] transition-all text-left">
+            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
               <div className="flex items-start gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#0070f3] flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:bg-[#0070f3] group-hover:text-white transition-all">
+                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
@@ -355,7 +355,7 @@ export default function ContactCTA({
                   </span>
                   <a
                     href={`mailto:${emailAddress}`}
-                    className="text-xs sm:text-sm font-bold text-slate-900 hover:text-[#0070f3] transition-colors block truncate"
+                    className="text-xs sm:text-sm font-bold text-slate-900 hover:text-[#059669] transition-colors block truncate"
                   >
                     {emailAddress}
                   </a>
@@ -363,7 +363,7 @@ export default function ContactCTA({
                   <div className="pt-2 flex flex-wrap items-center gap-2">
                     <a
                       href={`mailto:${emailAddress}`}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#0070f3] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-95"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#059669] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-95"
                     >
                       <span>Send Email</span>
                       <span className="text-[10px] opacity-80">↗</span>
@@ -375,7 +375,7 @@ export default function ContactCTA({
                       className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
                         copiedEmail
                           ? "bg-emerald-50 text-emerald-700 border border-emerald-300"
-                          : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#0070f3] hover:border-[#0070f3]"
+                          : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#059669] hover:border-[#059669]"
                       }`}
                     >
                       {copiedEmail ? "Copied!" : "Copy Address"}
@@ -386,9 +386,9 @@ export default function ContactCTA({
             </div>
 
             {/* CARD 2: Phone & WhatsApp */}
-            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#0070f3] hover:shadow-[0_6px_20px_rgba(0,112,243,0.08)] transition-all text-left">
+            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
               <div className="flex items-start gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#0070f3] flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:bg-[#0070f3] group-hover:text-white transition-all">
+                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
@@ -419,7 +419,7 @@ export default function ContactCTA({
                       className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
                         copiedPhone
                           ? "bg-emerald-50 text-emerald-700 border border-emerald-300"
-                          : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#0070f3] hover:border-[#0070f3]"
+                          : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#059669] hover:border-[#059669]"
                       }`}
                     >
                       {copiedPhone ? "Copied!" : "Copy Number"}

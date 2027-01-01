@@ -11,21 +11,22 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative bg-[#09172c] border-t border-slate-800/80 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 text-slate-300">
+    <footer className="relative bg-[#0f172a] border-t border-slate-800/80 py-10 sm:py-12 px-6 sm:px-8 lg:px-12 text-slate-300">
       <div className="max-w-6xl mx-auto space-y-8 sm:space-y-10">
         {/* 4-COLUMN SITEMAP GRID */}
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* Column 1: Brand & Bio */}
           <div className="col-span-2 md:col-span-4 lg:col-span-3 space-y-3.5">
             <div className="flex items-center gap-2.5">
-              <div className="flex items-center justify-center px-2.5 h-8 rounded-xl bg-white/10 border border-white/15">
-                <span className="font-black text-white text-sm tracking-tight font-sans">
-                  D
-                </span>
-                <span className="w-1.5 h-1.5 ml-1 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] animate-pulse" />
-              </div>
-              <span className="font-extrabold text-white tracking-tight text-lg">
-                DhineshBuilds™
+              <img
+                src="/brand/dhineshbuilds-icon.svg"
+                alt="dhineshbuilds logo"
+                width={32}
+                height={32}
+                className="w-8 h-8 rounded-lg shrink-0"
+              />
+              <span className="font-heading font-extrabold text-[#f8fafc] tracking-tight text-lg leading-none">
+                dhinesh<span className="text-[#10b981]">builds</span><sup className="text-[10px] font-semibold text-slate-400 ml-0.5">™</sup>
               </span>
             </div>
 
@@ -48,7 +49,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   Home
                 </Link>
@@ -56,7 +57,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   Services
                 </Link>
@@ -64,7 +65,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/builds"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   Builds
                 </Link>
@@ -72,7 +73,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/products"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   Products
                 </Link>
@@ -80,7 +81,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs font-semibold text-white"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs font-semibold text-white"
                 >
                   Get a Quote →
                 </Link>
@@ -97,7 +98,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/builds?category=mobile"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   Mobile Apps
                 </Link>
@@ -105,7 +106,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/builds?category=websites"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   Web Platforms
                 </Link>
@@ -113,7 +114,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/builds?category=business"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   POS &amp; Billing
                 </Link>
@@ -121,7 +122,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/builds?category=ai-videos"
-                  className="hover:text-[#00c2ff] transition-colors focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   AI Video Ads
                 </Link>
@@ -140,7 +141,7 @@ export default function Footer() {
                   href="https://github.com/dhineshbuilds"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>GitHub (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -151,7 +152,7 @@ export default function Footer() {
                   href="https://www.linkedin.com/in/dhineshbuilds/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>LinkedIn (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -162,7 +163,7 @@ export default function Footer() {
                   href="https://www.instagram.com/dhinesh.builds/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>Instagram (@dhinesh.builds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -173,7 +174,7 @@ export default function Footer() {
                   href="https://www.facebook.com/dhinesh.builds/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>Facebook (@dhinesh.builds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -184,7 +185,7 @@ export default function Footer() {
                   href="https://wa.me/919025873422"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>WhatsApp Direct</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -195,7 +196,7 @@ export default function Footer() {
                   href="https://whatsapp.com/channel/0029VbEhCplJkK7AZnzByg3c"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>WhatsApp Channel</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -206,7 +207,7 @@ export default function Footer() {
                   href="https://www.youtube.com/@Dhineshbuilds"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>YouTube (@Dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -217,7 +218,7 @@ export default function Footer() {
                   href="https://x.com/dhineshbuilds"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>X (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -228,7 +229,7 @@ export default function Footer() {
                   href="https://substack.com/@dhineshbuilds"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>Substack (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -239,7 +240,7 @@ export default function Footer() {
                   href="https://www.reddit.com/user/dhineshbuilds/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>Reddit (u/dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -250,7 +251,7 @@ export default function Footer() {
                   href="https://t.me/dhineshbuilds"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   <span>Telegram (@dhineshbuilds)</span>
                   <span className="text-[10px] text-slate-500" aria-hidden="true">↗</span>
@@ -259,7 +260,7 @@ export default function Footer() {
               <li>
                 <a
                   href="mailto:dhineshbuilder@gmail.com"
-                  className="hover:text-[#00c2ff] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#00c2ff] rounded-xs truncate max-w-full"
+                  className="hover:text-[#34d399] transition-colors inline-flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs truncate max-w-full"
                 >
                   <span>dhineshbuilder@gmail.com</span>
                 </a>
@@ -281,7 +282,7 @@ export default function Footer() {
               type="button"
               onClick={scrollToTop}
               aria-label="Scroll back to top of page"
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-200 bg-white/5 border border-white/15 hover:bg-[#0066ff] hover:border-[#0066ff] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00c2ff] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-200 bg-white/5 border border-white/15 hover:bg-[#10b981] hover:border-[#10b981] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#34d399] transition-colors cursor-pointer"
             >
               <span>Back to top</span>
               <span className="text-xs" aria-hidden="true">↑</span>

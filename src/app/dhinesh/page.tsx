@@ -122,7 +122,7 @@ const TOOL_ICONS: Record<string, React.ReactNode> = {
     </svg>
   ),
   Codex: (
-    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="#09172c" strokeWidth="1.75" aria-hidden="true">
+    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="#0f172a" strokeWidth="1.75" aria-hidden="true">
       <path strokeLinecap="round" strokeLinejoin="round" d="M12 3a4.5 4.5 0 00-3.9 2.25L4.5 11.5a4.5 4.5 0 002.25 6.15M12 3a4.5 4.5 0 013.9 2.25l3.6 6.25a4.5 4.5 0 01-2.25 6.15M8.1 5.25L15.9 9.75M15.9 5.25L8.1 9.75M12 21a4.5 4.5 0 003.9-2.25l3.6-6.25M12 21a4.5 4.5 0 01-3.9-2.25L4.5 12.5M8.1 18.75l7.8-4.5M15.9 18.75l-7.8-4.5" />
     </svg>
   ),
@@ -380,7 +380,7 @@ const COURSE_CREDENTIALS = [
 export default function DhineshPortfolioPage() {
   const workProjects = WORK_SLUGS.map((slug) => PROJECTS_DATA[slug]).filter(Boolean);
   return (
-    <div className="min-h-screen bg-white text-[#09172c] selection:bg-[#0066ff]/20 selection:text-slate-900">
+    <div className="min-h-screen bg-white text-[#0f172a] selection:bg-[#10b981]/20 selection:text-slate-900">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(dhineshJsonLd) }}
@@ -402,11 +402,11 @@ export default function DhineshPortfolioPage() {
                   <div className="space-y-2">
                     <h1
                       id="dhinesh-hero-heading"
-                      className="text-4xl sm:text-5xl lg:text-[56px] font-black tracking-tight text-[#09172c] leading-[1.06]"
+                      className="text-4xl sm:text-5xl lg:text-[56px] font-black tracking-tight text-[#0f172a] leading-[1.06]"
                     >
                       Dhinesh V
                     </h1>
-                    <p className="text-lg sm:text-xl font-bold text-[#0066ff]">
+                    <p className="text-lg sm:text-xl font-bold text-[#10b981]">
                       Website &amp; Mobile Engineer &bull; AI Video Creator
                     </p>
                   </div>
@@ -416,10 +416,10 @@ export default function DhineshPortfolioPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3.5 text-sm sm:text-base">
                     {PROFILE_DETAILS.map((item) => (
                       <div key={item.label} className="flex items-center gap-2 min-w-0">
-                        <span className="text-[#0066ff] font-bold shrink-0" aria-hidden="true">
+                        <span className="text-[#10b981] font-bold shrink-0" aria-hidden="true">
                           &rsaquo;
                         </span>
-                        <span className="font-bold text-[#09172c] shrink-0">
+                        <span className="font-bold text-[#0f172a] shrink-0">
                           {item.label}:
                         </span>
                         {item.href ? (
@@ -427,7 +427,7 @@ export default function DhineshPortfolioPage() {
                             href={item.href}
                             target={item.href.startsWith("http") ? "_blank" : undefined}
                             rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                            className="text-slate-600 hover:text-[#0066ff] truncate transition-colors"
+                            className="text-slate-600 hover:text-[#10b981] truncate transition-colors"
                           >
                             {item.value}
                           </a>
@@ -450,7 +450,7 @@ export default function DhineshPortfolioPage() {
                   <div className="grid grid-cols-3 gap-6 sm:gap-10 max-w-lg pt-3">
                     {HERO_FACTS.map((fact) => (
                       <div key={fact.label}>
-                        <p className="text-3xl sm:text-4xl font-black text-[#0066ff] tracking-tight leading-none">
+                        <p className="text-3xl sm:text-4xl font-black text-[#10b981] tracking-tight leading-none">
                           <CountUpNumber target={fact.value} />
                         </p>
                         <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1.5 whitespace-nowrap">
@@ -492,12 +492,12 @@ export default function DhineshPortfolioPage() {
           <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
             <FadeUp delay={0} duration={600} yOffset={16}>
               <div className="space-y-2">
-                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#10b981]">
                   Skills
                 </p>
                 <h2
                   id="skills-heading"
-                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#0f172a]"
                 >
                   What I Build With
                 </h2>
@@ -507,12 +507,12 @@ export default function DhineshPortfolioPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {SKILL_PILLARS.map((pillar, idx) => (
                 <FadeUp key={pillar.title} delay={idx * 90} duration={600} yOffset={20} className="h-full">
-                  <div className="h-full rounded-2xl border border-slate-200 bg-[#f8fafc] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-2xs hover:border-[#0066ff]/50 hover:-translate-y-0.5 transition-all duration-300">
+                  <div className="h-full rounded-2xl border border-slate-200 bg-[#f8fafc] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-2xs hover:border-[#10b981]/50 hover:-translate-y-0.5 transition-all duration-300">
                   <div className="space-y-2.5">
-                    <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#0066ff]">
+                    <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#10b981]">
                       {pillar.eyebrow}
                     </p>
-                    <h3 className="text-xl sm:text-2xl font-extrabold text-[#09172c]">
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-[#0f172a]">
                       {pillar.title}
                     </h3>
                     <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -524,7 +524,7 @@ export default function DhineshPortfolioPage() {
                     {pillar.tools.map((tool) => (
                       <span
                         key={tool}
-                        className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#09172c]"
+                        className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#0f172a]"
                       >
                         {TOOL_ICONS[tool]}
                         <span>{tool}</span>
@@ -547,12 +547,12 @@ export default function DhineshPortfolioPage() {
           <div className="max-w-6xl mx-auto space-y-8">
             <FadeUp delay={0} duration={600} yOffset={16}>
               <div className="space-y-2 md:text-center">
-                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#10b981]">
                   Journey
                 </p>
                 <h2
                   id="journey-heading"
-                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#0f172a]"
                 >
                   My Path So Far
                 </h2>
@@ -573,13 +573,13 @@ export default function DhineshPortfolioPage() {
                     {/* Center Timeline Node (Desktop) */}
                     <span
                       aria-hidden="true"
-                      className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#0066ff] ring-4 ring-white shadow-xs z-10 group-hover:scale-125 transition-transform duration-300"
+                      className="hidden md:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#10b981] ring-4 ring-white shadow-xs z-10 group-hover:scale-125 transition-transform duration-300"
                     />
 
                     {/* Left Side: Visual Card or Photo */}
                     <div className="md:pr-4">
                       {item.image ? (
-                        <div className="max-w-md md:ml-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-2xs group-hover:border-[#0066ff]/40 transition-colors duration-300">
+                        <div className="max-w-md md:ml-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-2xs group-hover:border-[#10b981]/40 transition-colors duration-300">
                           <div className="relative h-56 sm:h-64 w-full rounded-xl overflow-hidden bg-slate-100">
                             <Image
                               src={item.image}
@@ -592,8 +592,8 @@ export default function DhineshPortfolioPage() {
                           </div>
                         </div>
                       ) : (
-                        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs flex items-center gap-5 group-hover:border-[#0066ff]/40 transition-colors duration-300">
-                        <div className="w-14 h-14 shrink-0 rounded-2xl bg-[#f0f6fe] border border-[#dce8f8] text-[#0066ff] flex items-center justify-center">
+                        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs flex items-center gap-5 group-hover:border-[#10b981]/40 transition-colors duration-300">
+                        <div className="w-14 h-14 shrink-0 rounded-2xl bg-[#ecfdf5] border border-[#dce8f8] text-[#10b981] flex items-center justify-center">
                           {item.iconType === "work" ? (
                             <svg
                               className="w-7 h-7"
@@ -632,10 +632,10 @@ export default function DhineshPortfolioPage() {
                           )}
                         </div>
                         <div className="space-y-1 min-w-0">
-                          <span className="inline-block font-mono text-xs font-bold uppercase tracking-wider text-[#0066ff]">
+                          <span className="inline-block font-mono text-xs font-bold uppercase tracking-wider text-[#10b981]">
                             {item.badge}
                           </span>
-                          <p className="text-2xl sm:text-3xl font-black text-[#09172c] tracking-tight leading-none">
+                          <p className="text-2xl sm:text-3xl font-black text-[#0f172a] tracking-tight leading-none">
                             {item.year}
                           </p>
                           <p className="text-xs sm:text-sm font-medium text-slate-500">
@@ -648,10 +648,10 @@ export default function DhineshPortfolioPage() {
 
                   {/* Right Side: Text & Details */}
                   <div className="md:pl-4 space-y-2">
-                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0066ff]">
+                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#10b981]">
                       {item.year}
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-extrabold text-[#09172c] leading-snug">
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-[#0f172a] leading-snug">
                       {item.title}
                     </h3>
                     <p className="text-sm sm:text-base font-bold text-slate-700">
@@ -681,12 +681,12 @@ export default function DhineshPortfolioPage() {
             <FadeUp delay={0} duration={600} yOffset={16}>
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div className="space-y-1.5">
-                  <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                  <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#10b981]">
                     Work
                   </p>
                   <h2
                     id="work-heading"
-                    className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                    className="text-3xl sm:text-4xl font-black tracking-tight text-[#0f172a]"
                   >
                     Selected Builds
                   </h2>
@@ -694,7 +694,7 @@ export default function DhineshPortfolioPage() {
 
                 <Link
                   href="/builds"
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0066ff] hover:text-[#0052cc] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#10b981] hover:text-[#059669] transition-colors"
                 >
                   <span>View all {TOTAL_PROJECTS_COUNT} builds</span>
                   <span aria-hidden="true">→</span>
@@ -715,12 +715,12 @@ export default function DhineshPortfolioPage() {
           <div className="max-w-6xl mx-auto space-y-8">
             <FadeUp delay={0} duration={600} yOffset={16}>
               <div className="space-y-1.5">
-                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#0066ff]">
+                <p className="font-mono text-xs sm:text-sm font-bold tracking-wider uppercase text-[#10b981]">
                   Certificates
                 </p>
                 <h2
                   id="certificates-heading"
-                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#09172c]"
+                  className="text-3xl sm:text-4xl font-black tracking-tight text-[#0f172a]"
                 >
                   Course Certificates
                 </h2>
@@ -730,7 +730,7 @@ export default function DhineshPortfolioPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {COURSE_CREDENTIALS.map((cert, idx) => (
                 <FadeUp key={cert.credentialId} delay={idx * 100} duration={600} yOffset={20} className="h-full">
-                  <article className="h-full rounded-2xl border border-slate-200 bg-white p-5 flex flex-col sm:flex-row items-center gap-5 shadow-2xs hover:border-[#0066ff]/50 hover:-translate-y-0.5 transition-all duration-300">
+                  <article className="h-full rounded-2xl border border-slate-200 bg-white p-5 flex flex-col sm:flex-row items-center gap-5 shadow-2xs hover:border-[#10b981]/50 hover:-translate-y-0.5 transition-all duration-300">
                   <div className="relative w-full sm:w-40 aspect-4/3 shrink-0 rounded-xl overflow-hidden border border-slate-200 bg-[#f8fafc]">
                     <Image
                       src={cert.image}
@@ -742,10 +742,10 @@ export default function DhineshPortfolioPage() {
                   </div>
 
                   <div className="min-w-0 w-full space-y-1.5 text-left">
-                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#0066ff]">
+                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#10b981]">
                       {cert.issuer}
                     </span>
-                    <h3 className="text-lg font-extrabold text-[#09172c] leading-snug">
+                    <h3 className="text-lg font-extrabold text-[#0f172a] leading-snug">
                       {cert.title}
                     </h3>
                     <p className="text-xs sm:text-sm font-medium text-slate-600">
@@ -774,7 +774,7 @@ export default function DhineshPortfolioPage() {
           <p>&copy; 2026 Dhinesh V</p>
           <Link
             href="/"
-            className="font-semibold text-[#0066ff] hover:text-[#0052cc] transition-colors"
+            className="font-semibold text-[#10b981] hover:text-[#059669] transition-colors"
           >
             ← DhineshBuilds Studio
           </Link>

@@ -61,11 +61,11 @@ export default function ServicesFAQ() {
       <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         {/* Centered Header */}
         <div className="max-w-2xl mx-auto space-y-2.5 text-center">
-          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] inline-flex items-center justify-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] inline-flex items-center justify-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>GOT QUESTIONS?</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#09172c] tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight leading-tight">
             Frequently Asked Questions
           </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -82,8 +82,8 @@ export default function ServicesFAQ() {
                 key={item.question}
                 className={`rounded-2xl border transition-all duration-200 ${
                   isOpen
-                    ? "bg-[#f8fbfe] border-[#0066ff]/50 shadow-xs"
-                    : "bg-white border-slate-200 hover:border-[#0066ff]/40"
+                    ? "bg-[#f8fbfe] border-[#10b981]/50 shadow-xs"
+                    : "bg-white border-slate-200 hover:border-[#10b981]/40"
                 }`}
               >
                 <button
@@ -94,7 +94,7 @@ export default function ServicesFAQ() {
                 >
                   <span
                     className={`text-sm sm:text-base font-bold transition-colors ${
-                      isOpen ? "text-[#0066ff]" : "text-[#09172c]"
+                      isOpen ? "text-[#10b981]" : "text-[#0f172a]"
                     }`}
                   >
                     {item.question}
@@ -103,7 +103,7 @@ export default function ServicesFAQ() {
                   <span
                     className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#0066ff] text-white rotate-180"
+                        ? "bg-[#10b981] text-white rotate-180"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >

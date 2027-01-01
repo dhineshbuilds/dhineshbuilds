@@ -97,7 +97,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[var(--background)] text-[var(--foreground)] selection:bg-[#00f2fe]/30 selection:text-slate-900">
+    <div className="relative min-h-screen bg-[var(--background)] text-[var(--foreground)] selection:bg-[#34d399]/30 selection:text-slate-900">
       {/* Navigation Bar */}
       <Navbar />
 
@@ -115,7 +115,7 @@ export default function ContactPage() {
             <FadeUp delay={0} duration={600}>
               <h1 className="text-4xl sm:text-5xl lg:text-[58px] font-black text-slate-900 tracking-tight leading-[1.08]">
                 Work With{" "}
-                <span className="bg-gradient-to-r from-[#0070f3] to-[#00c2ff] bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-[#059669] to-[#34d399] bg-clip-text text-transparent">
                   Me
                 </span>
               </h1>
@@ -135,10 +135,10 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-start">
             {/* LEFT COLUMN (7 cols): Send a Message Form */}
             <FadeUp delay={100} duration={700} className="lg:col-span-7">
-              <div className="rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-6 sm:p-8 shadow-[0_8px_30px_rgba(0,112,243,0.06)]">
+              <div className="rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-6 sm:p-8 shadow-[0_8px_30px_rgba(5,150,105,0.06)]">
                 {/* Form Header */}
                 <div className="flex items-center gap-3 pb-6 border-b border-[#e2ecf8] mb-6">
-                  <div className="w-10 h-10 rounded-xl bg-[#0070f3]/10 text-[#0070f3] flex items-center justify-center flex-shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#059669]/10 text-[#059669] flex items-center justify-center flex-shrink-0">
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.9} d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
                     </svg>
@@ -158,7 +158,7 @@ export default function ContactPage() {
                   {/* Name Input */}
                   <div className="space-y-1.5">
                     <label htmlFor="name" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                      Your Name <span className="text-[#0070f3]">*</span>
+                      Your Name <span className="text-[#059669]">*</span>
                     </label>
                     <input
                       id="name"
@@ -168,14 +168,14 @@ export default function ContactPage() {
                       value={formData.name}
                       onChange={handleChange}
                       placeholder="John Doe"
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs"
+                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
                     />
                   </div>
 
                   {/* Email Input */}
                   <div className="space-y-1.5">
                     <label htmlFor="email" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                      Email Address <span className="text-[#0070f3]">*</span>
+                      Email Address <span className="text-[#059669]">*</span>
                     </label>
                     <input
                       id="email"
@@ -185,7 +185,7 @@ export default function ContactPage() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="john@example.com"
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs"
+                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
                     />
                   </div>
 
@@ -201,14 +201,14 @@ export default function ContactPage() {
                       value={formData.subject}
                       onChange={handleChange}
                       placeholder="Mobile App / Web Platform / AI Video Ad Commission"
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs"
+                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
                     />
                   </div>
 
                   {/* Message Textarea */}
                   <div className="space-y-1.5">
                     <label htmlFor="message" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                      Message <span className="text-[#0070f3]">*</span>
+                      Message <span className="text-[#059669]">*</span>
                     </label>
                     <textarea
                       id="message"
@@ -218,7 +218,7 @@ export default function ContactPage() {
                       value={formData.message}
                       onChange={handleChange}
                       placeholder="Tell me about your project, mobile app, AI video ad, timeline, or requirements..."
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#0070f3] focus:ring-2 focus:ring-[#0070f3]/20 transition-all shadow-2xs resize-y"
+                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs resize-y"
                     />
                   </div>
 
@@ -227,7 +227,7 @@ export default function ContactPage() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className={`w-full inline-flex items-center justify-center gap-2 px-8 py-3.5 sm:py-4 rounded-xl bg-gradient-to-r from-[#0070f3] to-[#00c2ff] text-white font-bold text-sm sm:text-base shadow-[0_10px_30px_rgba(0,112,243,0.3)] hover:shadow-[0_14px_40px_rgba(0,112,243,0.45)] transition-all cursor-pointer group ${
+                      className={`w-full inline-flex items-center justify-center gap-2 px-8 py-3.5 sm:py-4 rounded-xl bg-gradient-to-r from-[#059669] to-[#34d399] text-white font-bold text-sm sm:text-base shadow-[0_10px_30px_rgba(5,150,105,0.3)] hover:shadow-[0_14px_40px_rgba(5,150,105,0.45)] transition-all cursor-pointer group ${
                         isSubmitting
                           ? "opacity-75 cursor-not-allowed pointer-events-none"
                           : "hover:scale-[1.01] active:scale-[0.99]"
@@ -309,7 +309,7 @@ export default function ContactPage() {
             <FadeUp delay={160} duration={700} className="lg:col-span-5 space-y-5">
               {/* Header Title */}
               <div className="flex items-center gap-3 pb-2 px-1">
-                <div className="w-10 h-10 rounded-xl bg-[#0070f3]/10 text-[#0070f3] flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#059669]/10 text-[#059669] flex items-center justify-center flex-shrink-0">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <rect x="3" y="4" width="18" height="16" rx="3" strokeWidth={1.9} />
                     <circle cx="9" cy="10" r="2.5" strokeWidth={1.9} />
@@ -327,9 +327,9 @@ export default function ContactPage() {
               </div>
 
               {/* CARD 1: Email */}
-              <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 sm:p-6 hover:border-[#0070f3] hover:shadow-[0_6px_20px_rgba(0,112,243,0.08)] transition-all text-left">
+              <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 sm:p-6 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#0070f3] flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-[#0070f3] group-hover:text-white transition-all">
+                  <div className="w-12 h-12 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
@@ -341,7 +341,7 @@ export default function ContactPage() {
                     </span>
                     <a
                       href={`mailto:${emailAddress}`}
-                      className="text-sm sm:text-base font-bold text-slate-900 hover:text-[#0070f3] transition-colors block truncate"
+                      className="text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors block truncate"
                     >
                       {emailAddress}
                     </a>
@@ -349,7 +349,7 @@ export default function ContactPage() {
                     <div className="pt-2 flex flex-wrap items-center gap-2">
                       <a
                         href={`mailto:${emailAddress}`}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#0070f3] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-95"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#059669] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-95"
                       >
                         <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -364,7 +364,7 @@ export default function ContactPage() {
                         className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
                           copiedEmail
                             ? "bg-emerald-50 text-emerald-700 border border-emerald-300"
-                            : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#0070f3] hover:border-[#0070f3]"
+                            : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#059669] hover:border-[#059669]"
                         }`}
                       >
                         {copiedEmail ? (
@@ -376,7 +376,7 @@ export default function ContactPage() {
                           </>
                         ) : (
                           <>
-                            <svg className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#0070f3]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <svg className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#059669]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                             </svg>
                             <span>Copy Address</span>
@@ -389,9 +389,9 @@ export default function ContactPage() {
               </div>
 
               {/* CARD 2: Phone & WhatsApp */}
-              <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 sm:p-6 hover:border-[#0070f3] hover:shadow-[0_6px_20px_rgba(0,112,243,0.08)] transition-all text-left">
+              <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 sm:p-6 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#0070f3] flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-[#0070f3] group-hover:text-white transition-all">
+                  <div className="w-12 h-12 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                     </svg>
@@ -403,7 +403,7 @@ export default function ContactPage() {
                     </span>
                     <a
                       href={`tel:${phoneClean}`}
-                      className="text-sm sm:text-base font-bold text-slate-900 hover:text-[#0070f3] transition-colors block"
+                      className="text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors block"
                     >
                       {phoneNumber}
                     </a>
@@ -428,7 +428,7 @@ export default function ContactPage() {
                         className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
                           copiedPhone
                             ? "bg-emerald-50 text-emerald-700 border border-emerald-300"
-                            : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#0070f3] hover:border-[#0070f3]"
+                            : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#059669] hover:border-[#059669]"
                         }`}
                       >
                         {copiedPhone ? (
@@ -440,7 +440,7 @@ export default function ContactPage() {
                           </>
                         ) : (
                           <>
-                            <svg className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#0070f3]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <svg className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#059669]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                             </svg>
                             <span>Copy Number</span>
@@ -453,9 +453,9 @@ export default function ContactPage() {
               </div>
 
               {/* CARD 3: Location */}
-              <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 sm:p-6 hover:border-[#0070f3] hover:shadow-[0_6px_20px_rgba(0,112,243,0.08)] transition-all text-left">
+              <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 sm:p-6 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#0070f3] flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-[#0070f3] group-hover:text-white transition-all">
+                  <div className="w-12 h-12 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center flex-shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
                     <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />

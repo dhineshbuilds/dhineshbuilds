@@ -72,30 +72,30 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 w-full transition-transform duration-300 ease-in-out bg-white/95 backdrop-blur-md border-b border-[#e0ecfb] ${
+        className={`fixed top-0 left-0 right-0 z-40 w-full transition-transform duration-300 ease-in-out bg-white/95 backdrop-blur-md border-b border-[#d1fae5] ${
           visible ? "translate-y-0" : "-translate-y-full shadow-none"
         } ${scrolled ? "shadow-sm" : "shadow-2xs"}`}
       >
         {/* Top Scrolling Ticker Bar */}
-        <div className="marquee-wrapper w-full h-8 bg-[#0066ff] text-white overflow-hidden flex items-center border-b border-[#0052cc]">
+        <div className="marquee-wrapper w-full h-8 bg-[#10b981] text-white overflow-hidden flex items-center border-b border-[#059669]">
           <div className="animate-marquee flex items-center text-[11px] sm:text-xs font-medium tracking-wide whitespace-nowrap">
             {[0, 1].map((dup) => (
               <div key={dup} className="flex items-center gap-6 pr-6" aria-hidden={dup === 1}>
                 <span>Custom Software &amp; Cloud POS Solutions</span>
-                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span className="text-emerald-200" aria-hidden="true">•</span>
                 <span>Web &amp; Mobile Application Development</span>
-                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span className="text-emerald-200" aria-hidden="true">•</span>
                 <span>AI &amp; Business Workflow Automation</span>
-                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span className="text-emerald-200" aria-hidden="true">•</span>
                 <span>Commercial AI Video Ads &amp; Brand Reels</span>
-                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span className="text-emerald-200" aria-hidden="true">•</span>
                 <Link
                   href="/contact"
-                  className="font-semibold hover:text-blue-100 transition-colors"
+                  className="font-semibold hover:text-emerald-100 transition-colors"
                 >
                   Start a Project with DhineshBuilds →
                 </Link>
-                <span className="text-blue-200" aria-hidden="true">•</span>
+                <span className="text-emerald-200" aria-hidden="true">•</span>
               </div>
             ))}
           </div>
@@ -107,18 +107,19 @@ export default function Navbar() {
           <Link
             href="/"
             onClick={() => setIsOpen(false)}
-            className="group flex items-center gap-2 sm:gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066ff] rounded-lg"
-            aria-label="DhineshBuilds - Back to home"
+            className="group flex items-center gap-2 sm:gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981] rounded-lg"
+            aria-label="dhineshbuilds - Back to home"
           >
-            <div className="relative flex items-center justify-center px-2 sm:px-2.5 h-8 rounded-xl bg-[#edf4fd] border border-[#cde0f8] shadow-2xs group-hover:scale-105 group-hover:shadow-[0_0_16px_rgba(0,242,254,0.35)] group-hover:border-[#0070f3]/40 transition-all duration-300">
-              <span className="font-black text-slate-900 text-sm tracking-tight font-sans">
-                D
-              </span>
-              <span className="w-1.5 h-1.5 ml-1 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] animate-pulse" />
-            </div>
+            <img
+              src="/brand/dhineshbuilds-icon-dark.svg"
+              alt="dhineshbuilds logo"
+              width={34}
+              height={34}
+              className="w-8 h-8 sm:w-[34px] sm:h-[34px] rounded-lg shadow-2xs ring-1 ring-slate-900/10 group-hover:scale-105 transition-transform duration-300 shrink-0"
+            />
 
-            <span className="text-base sm:text-lg xl:text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-[#0070f3] transition-colors">
-              DhineshBuilds
+            <span className="font-heading text-base sm:text-lg xl:text-xl font-extrabold tracking-tight text-[#0f172a] leading-none">
+              dhinesh<span className="text-[#10b981]">builds</span><sup className="text-[10px] font-semibold text-slate-400 ml-0.5">™</sup>
             </span>
           </Link>
 
@@ -134,12 +135,12 @@ export default function Navbar() {
                   key={item.name}
                   href={item.href}
                   className={`relative h-9 inline-flex items-center text-xs xl:text-[13px] font-semibold whitespace-nowrap transition-colors duration-200 ${
-                    isActive ? "text-[#0070f3]" : "text-slate-600 hover:text-slate-950"
+                    isActive ? "text-[#059669]" : "text-slate-600 hover:text-slate-950"
                   }`}
                 >
                   {item.name}
                   {isActive && (
-                    <span className="absolute bottom-0 left-0 right-0 h-[2px] rounded-full bg-gradient-to-r from-[#0070f3] to-[#00c2ff]" />
+                    <span className="absolute bottom-0 left-0 right-0 h-[2px] rounded-full bg-gradient-to-r from-[#059669] to-[#34d399]" />
                   )}
                 </Link>
               );
@@ -150,7 +151,7 @@ export default function Navbar() {
           <div className="hidden lg:flex items-center shrink-0">
             <Link
               href="/contact"
-              className="inline-flex items-center gap-1.5 px-3 xl:px-4 py-1.5 xl:py-2 rounded-xl text-xs xl:text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs hover:shadow transition-all active:scale-[0.98] whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-3 xl:px-4 py-1.5 xl:py-2 rounded-xl text-xs xl:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs hover:shadow transition-all active:scale-[0.98] whitespace-nowrap"
             >
               <span>Get a Quote</span>
               <span aria-hidden="true">→</span>
@@ -161,7 +162,7 @@ export default function Navbar() {
           <div className="lg:hidden flex items-center gap-2 shrink-0">
             <Link
               href="/contact"
-              className="hidden sm:inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] transition-colors whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-[#10b981] hover:bg-[#059669] transition-colors whitespace-nowrap"
             >
               <span>Get a Quote</span>
               <span aria-hidden="true">→</span>
@@ -169,7 +170,7 @@ export default function Navbar() {
 
             <button
               type="button"
-              className="relative p-2 text-slate-700 hover:text-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0070f3] rounded-lg"
+              className="relative p-2 text-slate-700 hover:text-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#059669] rounded-lg"
               onClick={() => setIsOpen(!isOpen)}
               aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={isOpen}
@@ -209,29 +210,34 @@ export default function Navbar() {
         />
 
         <aside
-          className={`absolute top-0 right-0 bottom-0 w-80 max-w-[85vw] bg-white border-l border-[#e0ecfb] shadow-2xl p-6 flex flex-col justify-between transition-transform duration-300 ease-out overflow-y-auto ${
+          className={`absolute top-0 right-0 bottom-0 w-80 max-w-[85vw] bg-white border-l border-[#d1fae5] shadow-2xl p-6 flex flex-col justify-between transition-transform duration-300 ease-out overflow-y-auto ${
             isOpen ? "translate-x-0" : "translate-x-full"
           }`}
         >
           <div>
             {/* Drawer Header */}
-            <div className="flex items-center justify-between pb-5 border-b border-[#eef5fd]">
+            <div className="flex items-center justify-between pb-5 border-b border-[#ecfdf5]">
               <Link
                 href="/"
                 onClick={() => setIsOpen(false)}
                 className="flex items-center gap-2"
               >
-                <div className="flex items-center justify-center px-2 h-7 rounded-lg bg-[#edf4fd] border border-[#cde0f8]">
-                  <span className="font-black text-slate-900 text-xs">D</span>
-                  <span className="w-1.5 h-1.5 ml-1 rounded-full bg-[#00f2fe]" />
-                </div>
-                <span className="font-extrabold text-slate-900 text-base">DhineshBuilds</span>
+                <img
+                  src="/brand/dhineshbuilds-icon-dark.svg"
+                  alt="dhineshbuilds logo"
+                  width={28}
+                  height={28}
+                  className="w-7 h-7 rounded-md shrink-0"
+                />
+                <span className="font-heading font-extrabold text-[#0f172a] text-base leading-none">
+                  dhinesh<span className="text-[#10b981]">builds</span><sup className="text-[9px] font-semibold text-slate-400 ml-0.5">™</sup>
+                </span>
               </Link>
 
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
-                className="w-9 h-9 flex items-center justify-center text-slate-500 hover:text-slate-900 rounded-xl bg-slate-100 hover:bg-[#f0f6fe] border border-slate-200/80 transition-colors cursor-pointer"
+                className="w-9 h-9 flex items-center justify-center text-slate-500 hover:text-slate-900 rounded-xl bg-slate-100 hover:bg-[#ecfdf5] border border-slate-200/80 transition-colors cursor-pointer"
                 aria-label="Close menu"
               >
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.2}>
@@ -251,14 +257,14 @@ export default function Navbar() {
                     onClick={() => setIsOpen(false)}
                     className={`group flex items-center justify-between py-3.5 px-2 text-base font-semibold transition-colors ${
                       isActive
-                        ? "text-[#0066ff]"
-                        : "text-slate-700 hover:text-[#0066ff]"
+                        ? "text-[#10b981]"
+                        : "text-slate-700 hover:text-[#10b981]"
                     }`}
                   >
                     <span>{item.name}</span>
                     <svg
                       className={`w-4 h-4 transition-transform group-hover:translate-x-0.5 ${
-                        isActive ? "text-[#0066ff]" : "text-slate-300 group-hover:text-[#0066ff]"
+                        isActive ? "text-[#10b981]" : "text-slate-300 group-hover:text-[#10b981]"
                       }`}
                       fill="none"
                       viewBox="0 0 24 24"
@@ -280,7 +286,7 @@ export default function Navbar() {
               <a
                 href="tel:+919025873422"
                 aria-label="Call DhineshBuilds"
-                className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#0066ff] hover:text-[#0066ff] hover:bg-[#f0f6fe] text-xs font-bold whitespace-nowrap transition-colors"
+                className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#10b981] hover:text-[#10b981] hover:bg-[#ecfdf5] text-xs font-bold whitespace-nowrap transition-colors"
               >
                 <svg className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -304,7 +310,7 @@ export default function Navbar() {
               <a
                 href="mailto:dhineshbuilder@gmail.com"
                 aria-label="Mail DhineshBuilds"
-                className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#0066ff] hover:text-[#0066ff] hover:bg-[#f0f6fe] text-xs font-bold whitespace-nowrap transition-colors"
+                className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:border-[#10b981] hover:text-[#10b981] hover:bg-[#ecfdf5] text-xs font-bold whitespace-nowrap transition-colors"
               >
                 <svg className="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -316,7 +322,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={() => setIsOpen(false)}
-              className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-sm transition-colors"
+              className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-sm transition-colors"
             >
               <span>Get a Quote</span>
               <span aria-hidden="true">→</span>

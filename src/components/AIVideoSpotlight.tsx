@@ -76,8 +76,8 @@ export default function AIVideoSpotlight() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-2">
           <FadeUp delay={0} duration={600}>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-bold tracking-wider uppercase text-[#0070f3] bg-blue-50 border border-blue-200 shadow-2xs">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#0070f3] animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-bold tracking-wider uppercase text-[#059669] bg-blue-50 border border-blue-200 shadow-2xs">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#059669] animate-pulse" />
               <span>STRATEGY 360 AGENCY • COMMERCIAL AI VIDEO ADS</span>
             </div>
 
@@ -104,13 +104,13 @@ export default function AIVideoSpotlight() {
               duration={700}
               className="h-full"
             >
-              <div className="group flex flex-col h-full rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-2xs hover:shadow-md overflow-hidden transition-all duration-200">
+              <div className="group flex flex-col h-full rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md overflow-hidden transition-all duration-200">
                 {/* Clean Thumbnail + Play Trigger */}
                 <button
                   type="button"
                   onClick={() => openPreview(ad.slug)}
                   aria-label={`Watch ${ad.title}`}
-                  className="relative w-full aspect-[4/3] bg-[#f0f6fe] border-b border-slate-100 overflow-hidden cursor-pointer"
+                  className="relative w-full aspect-[4/3] bg-[#ecfdf5] border-b border-slate-100 overflow-hidden cursor-pointer"
                 >
                   <Image
                     src={ad.posterSrc}
@@ -119,8 +119,8 @@ export default function AIVideoSpotlight() {
                     className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500 ease-out"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
-                  <span className="absolute inset-0 flex items-center justify-center bg-[#09172c]/15 group-hover:bg-[#09172c]/25 transition-colors">
-                    <span className="w-11 h-11 rounded-full bg-[#09172c]/85 text-white flex items-center justify-center shadow-lg border border-white/25 group-hover:scale-105 transition-transform">
+                  <span className="absolute inset-0 flex items-center justify-center bg-[#0f172a]/15 group-hover:bg-[#0f172a]/25 transition-colors">
+                    <span className="w-11 h-11 rounded-full bg-[#0f172a]/85 text-white flex items-center justify-center shadow-lg border border-white/25 group-hover:scale-105 transition-transform">
                       <svg
                         className="w-4 h-4 translate-x-0.5"
                         fill="currentColor"
@@ -136,7 +136,7 @@ export default function AIVideoSpotlight() {
                 <div className="p-3.5 sm:p-4 flex-1 flex flex-col justify-between space-y-3">
                   <div className="space-y-1 text-left">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-bold tracking-wider uppercase bg-blue-50 text-[#0070f3] border border-blue-200 whitespace-nowrap">
+                      <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-bold tracking-wider uppercase bg-blue-50 text-[#059669] border border-blue-200 whitespace-nowrap">
                         {ad.category}
                       </span>
                       <span className="text-[11px] text-slate-400 font-medium truncate">
@@ -155,7 +155,7 @@ export default function AIVideoSpotlight() {
                   <button
                     type="button"
                     onClick={() => openPreview(ad.slug)}
-                    className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-white bg-[#0066ff] hover:bg-[#0052cc] shadow-xs transition-colors cursor-pointer"
+                    className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors cursor-pointer"
                   >
                     <span>Watch Video</span>
                     <svg
@@ -175,7 +175,7 @@ export default function AIVideoSpotlight() {
 
         {/* Bottom Banner Callout */}
         <FadeUp delay={240} duration={700}>
-          <div className="rounded-2xl border border-[#cde0f8] bg-white p-4 sm:p-5 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <div className="rounded-2xl border border-[#a7f3d0] bg-white p-4 sm:p-5 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
             <div className="space-y-0.5">
               <h4 className="text-xs sm:text-sm font-bold text-slate-900">
                 Need a High-Converting AI Video Commercial for Your Product?
@@ -195,7 +195,7 @@ export default function AIVideoSpotlight() {
               </Link>
               <Link
                 href="/contact"
-                className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#0070f3] hover:bg-[#005bb5] shadow-xs transition-colors"
+                className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#059669] hover:bg-[#005bb5] shadow-xs transition-colors"
               >
                 Commission an Ad →
               </Link>

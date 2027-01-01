@@ -93,7 +93,7 @@ export default function DeliveryProcess() {
   return (
     <section
       ref={sectionRef}
-      className="py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-[#f0f6fe]/50 bg-tech-grid border-t border-slate-200/80 overflow-hidden"
+      className="py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/50 bg-tech-grid border-t border-slate-200/80 overflow-hidden"
     >
       <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         {/* Left-Aligned Header */}
@@ -102,11 +102,11 @@ export default function DeliveryProcess() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>PROVEN DELIVERY PROCESS</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#09172c] tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight leading-tight">
             How We Deliver Your Projects
           </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
@@ -136,8 +136,8 @@ export default function DeliveryProcess() {
                   onMouseEnter={() => setActiveStep(idx)}
                   className={`group w-full p-5 rounded-2xl bg-white border transition-all duration-300 flex flex-col gap-4 ${
                     isActive
-                      ? "border-[#0066ff] -translate-y-1 shadow-[0_12px_30px_rgba(0,102,255,0.14)]"
-                      : "border-[#dbeafe] hover:border-[#0066ff] shadow-2xs hover:-translate-y-1 hover:shadow-[0_10px_24px_rgba(0,102,255,0.1)]"
+                      ? "border-[#10b981] -translate-y-1 shadow-[0_12px_30px_rgba(16,185,129,0.14)]"
+                      : "border-[#dbeafe] hover:border-[#10b981] shadow-2xs hover:-translate-y-1 hover:shadow-[0_10px_24px_rgba(16,185,129,0.1)]"
                   }`}
                 >
                   {/* Vector Icon Badge & Indicator */}
@@ -145,15 +145,15 @@ export default function DeliveryProcess() {
                     <div
                       className={`w-10 h-10 rounded-xl flex items-center justify-center border transition-colors duration-300 ${
                         isActive
-                          ? "bg-[#0066ff] text-white border-[#0066ff]"
-                          : "bg-[#edf4fd] text-[#0066ff] border-[#cde0f8] group-hover:bg-[#0066ff] group-hover:text-white group-hover:border-[#0066ff]"
+                          ? "bg-[#10b981] text-white border-[#10b981]"
+                          : "bg-[#ecfdf5] text-[#10b981] border-[#a7f3d0] group-hover:bg-[#10b981] group-hover:text-white group-hover:border-[#10b981]"
                       }`}
                     >
                       {item.icon("w-5 h-5")}
                     </div>
                     <span
                       className={`w-2 h-2 rounded-full transition-colors duration-300 ${
-                        isActive ? "bg-[#0066ff] animate-pulse" : "bg-[#00c2ff]/60"
+                        isActive ? "bg-[#10b981] animate-pulse" : "bg-[#34d399]/60"
                       }`}
                     />
                   </div>
@@ -163,8 +163,8 @@ export default function DeliveryProcess() {
                     <h3
                       className={`text-sm sm:text-base font-bold tracking-tight transition-colors ${
                         isActive
-                          ? "text-[#0066ff]"
-                          : "text-[#09172c] group-hover:text-[#0066ff]"
+                          ? "text-[#10b981]"
+                          : "text-[#0f172a] group-hover:text-[#10b981]"
                       }`}
                     >
                       {item.title}
@@ -179,12 +179,12 @@ export default function DeliveryProcess() {
                 {hasNext && (
                   <div
                     aria-hidden="true"
-                    className="hidden lg:flex absolute -right-3.5 top-1/2 -translate-y-1/2 z-20 items-center justify-center w-5 h-5 rounded-full bg-white border border-[#cde0f8] shadow-xs pointer-events-none"
+                    className="hidden lg:flex absolute -right-3.5 top-1/2 -translate-y-1/2 z-20 items-center justify-center w-5 h-5 rounded-full bg-white border border-[#a7f3d0] shadow-xs pointer-events-none"
                   >
                     <svg
                       className={`w-3 h-3 transition-transform duration-300 ${
                         isActive
-                          ? "text-[#0066ff] translate-x-0.5 scale-110"
+                          ? "text-[#10b981] translate-x-0.5 scale-110"
                           : "text-slate-400"
                       }`}
                       fill="none"

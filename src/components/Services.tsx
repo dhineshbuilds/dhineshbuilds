@@ -113,8 +113,8 @@ export default function Services() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>CORE CAPABILITIES</span>
           </div>
 
@@ -133,13 +133,13 @@ export default function Services() {
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
-              <div className="group h-full p-4 sm:p-5 rounded-xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-2xs hover:shadow-sm transition-[border-color,box-shadow] duration-200 flex flex-col gap-3">
-                <div className="w-9 h-9 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#0066ff] group-hover:bg-[#0066ff] group-hover:text-white transition-[background-color,color] duration-200">
+              <div className="group h-full p-4 sm:p-5 rounded-xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-sm transition-[border-color,box-shadow] duration-200 flex flex-col gap-3">
+                <div className="w-9 h-9 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-[#10b981] group-hover:bg-[#10b981] group-hover:text-white transition-[background-color,color] duration-200">
                   {service.icon("w-4.5 h-4.5")}
                 </div>
 
                 <div className="space-y-1">
-                  <h3 className="text-base font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
+                  <h3 className="text-base font-bold text-slate-900 tracking-tight group-hover:text-[#10b981] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">

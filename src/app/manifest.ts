@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
       "Custom web platforms, Google Play Store Flutter mobile apps, offline-first POS systems, and commercial AI video ads by Dhinesh V.",
     start_url: "/",
     display: "standalone",
-    background_color: "#f8fafc",
-    theme_color: "#0066ff",
+    background_color: "#0f172a",
+    theme_color: "#10b981",
     icons: [
       {
         src: "/icon.svg",

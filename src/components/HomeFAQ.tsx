@@ -46,13 +46,13 @@ export default function HomeFAQ() {
       <div className="max-w-5xl mx-auto space-y-7">
         {/* Header */}
         <div className="space-y-2 text-left">
-          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>Frequently Asked Questions</span>
           </div>
           <h2
             id="home-faq-heading"
-            className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#09172c] tracking-tight"
+            className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#0f172a] tracking-tight"
           >
             Clear Answers Before We Start.
           </h2>
@@ -69,7 +69,7 @@ export default function HomeFAQ() {
                 key={item.question}
                 className={`rounded-2xl border transition-colors ${
                   isOpen
-                    ? "bg-[#f8fbff] border-[#0066ff]/40 shadow-2xs"
+                    ? "bg-[#f8fbff] border-[#10b981]/40 shadow-2xs"
                     : "bg-white border-slate-200 hover:border-slate-300"
                 }`}
               >
@@ -80,14 +80,14 @@ export default function HomeFAQ() {
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="w-full px-5 sm:px-6 py-4 sm:py-4.5 flex items-center justify-between gap-4 text-left cursor-pointer"
                 >
-                  <span className="text-sm sm:text-base font-bold text-[#09172c]">
+                  <span className="text-sm sm:text-base font-bold text-[#0f172a]">
                     {item.question}
                   </span>
                   <span
                     aria-hidden="true"
                     className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#0066ff] text-white rotate-180"
+                        ? "bg-[#10b981] text-white rotate-180"
                         : "bg-slate-100 text-slate-600 rotate-0"
                     }`}
                   >

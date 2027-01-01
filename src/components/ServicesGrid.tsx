@@ -64,8 +64,8 @@ export default function ServicesGrid() {
       <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         {/* Section Header */}
         <div className="max-w-2xl space-y-2.5 text-left">
-          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#0066ff] flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0066ff]" />
+          <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981]" />
             <span>WHAT WE DELIVER</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
@@ -81,10 +81,10 @@ export default function ServicesGrid() {
           {serviceCards.map((service) => (
             <div
               key={service.title}
-              className="group p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-4"
+              className="group p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-4"
             >
               {/* Top Realistic Image */}
-              <div className="relative w-full h-44 rounded-xl bg-[#f0f6fe] border border-[#e0ecfb] overflow-hidden">
+              <div className="relative w-full h-44 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden">
                 <Image
                   src={service.image}
                   alt={service.alt}
@@ -97,7 +97,7 @@ export default function ServicesGrid() {
               {/* Card Body: Title, Description, Tech Pills */}
               <div className="flex-1 flex flex-col justify-between space-y-4 px-0.5">
                 <div className="space-y-2">
-                  <h3 className="text-lg font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
+                  <h3 className="text-lg font-bold text-slate-900 tracking-tight group-hover:text-[#10b981] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -119,7 +119,7 @@ export default function ServicesGrid() {
 
                   <Link
                     href="/contact"
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase text-slate-800 bg-slate-100/90 group-hover:bg-[#09172c] group-hover:text-white transition-colors"
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase text-slate-800 bg-slate-100/90 group-hover:bg-[#0f172a] group-hover:text-white transition-colors"
                   >
                     <span>{service.ctaLabel}</span>
                     <span aria-hidden="true">→</span>
@@ -131,9 +131,9 @@ export default function ServicesGrid() {
         </div>
 
         {/* 7th Service: Maintenance & Support Full-Width Horizontal Card */}
-        <div className="group p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#0066ff] shadow-2xs hover:shadow-md transition-all duration-200 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center">
+        <div className="group p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md transition-all duration-200 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center">
           {/* Left Realistic Image */}
-          <div className="lg:col-span-4 relative w-full h-44 rounded-xl bg-[#f0f6fe] border border-[#e0ecfb] overflow-hidden">
+          <div className="lg:col-span-4 relative w-full h-44 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden">
             <Image
               src="/services/maintenance.jpg"
               alt="System security, uptime monitoring, and cloud backup support mockup"
@@ -146,7 +146,7 @@ export default function ServicesGrid() {
           {/* Right Content & CTA */}
           <div className="lg:col-span-8 flex flex-col justify-between space-y-4 px-0.5">
             <div className="space-y-2">
-              <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-[#0066ff] transition-colors">
+              <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight group-hover:text-[#10b981] transition-colors">
                 Maintenance &amp; Support
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-2xl">
@@ -168,7 +168,7 @@ export default function ServicesGrid() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase text-slate-800 bg-slate-100/90 group-hover:bg-[#09172c] group-hover:text-white transition-colors shrink-0"
+                className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase text-slate-800 bg-slate-100/90 group-hover:bg-[#0f172a] group-hover:text-white transition-colors shrink-0"
               >
                 <span>INQUIRE SUPPORT</span>
                 <span aria-hidden="true">→</span>
