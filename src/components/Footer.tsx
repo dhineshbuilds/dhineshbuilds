@@ -25,7 +25,7 @@ export default function Footer() {
                 <span className="w-1.5 h-1.5 ml-1 rounded-full bg-[#00f2fe] shadow-[0_0_8px_#00f2fe] animate-pulse" />
               </div>
               <span className="font-extrabold text-white tracking-tight text-lg">
-                DhineshBuilds
+                DhineshBuilds™
               </span>
             </div>
 
@@ -271,7 +271,7 @@ export default function Footer() {
         {/* BOTTOM METADATA BAR */}
         <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-center sm:text-left">
-            <span>© 2026 DhineshBuilds. All rights reserved.</span>
+            <span>© 2026–2027 DhineshBuilds™. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-600" aria-hidden="true">•</span>
             <span>Tamil Nadu, India • IST (UTC+5:30)</span>
           </div>
