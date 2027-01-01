@@ -14,7 +14,6 @@ const navItems: NavLinkItem[] = [
   { name: "Services", href: "/services", matchPrefixes: ["/services"] },
   { name: "Builds", href: "/builds", matchPrefixes: ["/builds", "/our-work", "/projects", "/work"] },
   { name: "Products", href: "/products", matchPrefixes: ["/products"] },
-  { name: "Academy", href: "/academy", matchPrefixes: ["/academy"] },
 ];
 
 export default function Navbar() {
