@@ -248,7 +248,7 @@ export default function FeaturedWork() {
                       href={project.liveUrl || project.githubUrl || "#"}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-[background-color,box-shadow] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
+                      className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 shadow-xs transition-[background-color,box-shadow] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
                     >
                       <span>{project.liveUrl ? "Live Preview" : "View Code"}</span>
                       <span aria-hidden="true">↗</span>

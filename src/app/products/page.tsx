@@ -27,7 +27,7 @@ const FEATURED_PRODUCTS = [
     primaryLabel: "Open NeshCRM",
     primaryHref: "https://neshcrm.dhineshbuilds.com/",
     secondaryLabel: "Custom Setup",
-    secondaryHref: "/contact",
+    secondaryHref: "/#contact",
   },
   {
     id: "neshdm",
@@ -46,7 +46,7 @@ const FEATURED_PRODUCTS = [
     primaryLabel: "Open NeshDM",
     primaryHref: "https://neshdm.vercel.app/",
     secondaryLabel: "Custom Setup",
-    secondaryHref: "/contact",
+    secondaryHref: "/#contact",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function ProductsPage() {
 
       <main
         id="main-content"
-        className="flex-1 pt-32 pb-20 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/50 bg-tech-grid"
+        className="flex-1 pt-32 pb-20 px-6 sm:px-8 lg:px-12 bg-[#f8fafc] bg-tech-grid"
       >
         <div className="max-w-5xl mx-auto space-y-10">
           {/* Page Header */}
@@ -129,7 +129,7 @@ export default function ProductsPage() {
                       href={product.primaryHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors"
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 shadow-xs transition-colors"
                     >
                       <span>{product.primaryLabel}</span>
                       <span aria-hidden="true">↗</span>

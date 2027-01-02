@@ -12,25 +12,25 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
+    absolute: "Dhinesh V — Website & Mobile Application Engineer",
   },
   description:
-    "Personal portfolio of Dhinesh V — Website & Mobile Engineer and AI Video Creator from India. 15 shipped builds, 11 client & agency projects, 2 Google Play Store apps, hackathon winner, and verified Python & Web certifications.",
+    "Personal portfolio of Dhinesh V — Website & Mobile Application Engineer from India. Production web platforms, Flutter apps, Google Play & App Store launches, hackathon winner, and verified Python & Web certifications.",
   alternates: {
     canonical: `${SITE_URL}/dhinesh`,
   },
   openGraph: {
-    title: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
+    title: "Dhinesh V — Website & Mobile Application Engineer",
     description:
-      "15 shipped builds, 2 Google Play Store apps, hackathon awards, and AI-native engineering portfolio of Dhinesh V.",
+      "Production web platforms, Google Play & App Store launches, hackathon awards, and software engineering portfolio of Dhinesh V.",
     url: `${SITE_URL}/dhinesh`,
     images: ["/profile.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dhinesh V — Website & Mobile Engineer • AI Video Creator",
+    title: "Dhinesh V — Website & Mobile Application Engineer",
     description:
-      "Personal portfolio of Dhinesh V: Website & Mobile Engineer, AI Video Creator, and Hackathon Winner.",
+      "Personal portfolio of Dhinesh V: Website & Mobile Application Engineer and Hackathon Winner.",
     images: ["/profile.webp"],
   },
   icons: {
@@ -49,7 +49,7 @@ const dhineshJsonLd = {
     name: "Dhinesh V",
     url: `${SITE_URL}/dhinesh`,
     image: `${SITE_URL}/profile.webp`,
-    jobTitle: "Website & Mobile Engineer • AI Video Creator",
+    jobTitle: "Website & Mobile Application Engineer",
     email: "mailto:dhineshbuilder@gmail.com",
     telephone: "+919025873422",
     nationality: "India",
@@ -83,8 +83,6 @@ const dhineshJsonLd = {
       "Codex",
       "Python",
       "Java",
-      "Google Vids",
-      "Veo",
       "Next.js",
       "Flutter",
       "POS Systems",
@@ -95,10 +93,10 @@ const dhineshJsonLd = {
 const PROFILE_DETAILS = [
   { label: "Birthday", value: "01 September 2005" },
   { label: "Website", value: "dhineshbuilds.com", href: "https://www.dhineshbuilds.com" },
-  { label: "Place", value: "India" },
+  { label: "Place", value: "Erode, Tamil Nadu – 638009" },
   { label: "Phone", value: "+91 90258 73422", href: "tel:+919025873422" },
   { label: "Email", value: "dhineshbuilder@gmail.com", href: "mailto:dhineshbuilder@gmail.com" },
-  { label: "Focus", value: "Web, Mobile, POS & AI Video" },
+  { label: "Focus", value: "Web, Mobile & POS Software" },
 ];
 
 const HERO_FACTS = [
@@ -139,17 +137,6 @@ const TOOL_ICONS: Record<string, React.ReactNode> = {
       <path d="M17.2 19.6c-3.5.9-7.8.8-10.3-.2-1-.4.4-1.1 1.4-1.3-.9-.2-2.9.5-1.5 1.5 2.4 1.7 8.4 1.3 10.4 0zm.8-6.4c.8-.5 1.9-.2 1.9.7 0 1-1.1 1.8-2.4 2.1.4-.5.6-1.2.5-2.8z" fill="#5382A1" />
     </svg>
   ),
-  "Google Vids": (
-    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <rect x="4" y="3" width="16" height="18" rx="3" fill="#7B4DFF" />
-      <path d="M10 9.2v5.6l5-2.8-5-2.8z" fill="#ffffff" />
-    </svg>
-  ),
-  Veo: (
-    <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M12 2.5C12 7.7 7.7 12 2.5 12 7.7 12 12 16.3 12 21.5c0-5.2 4.3-9.5 9.5-9.5-5.2 0-9.5-4.3-9.5-9.5z" fill="#1A73E8" />
-    </svg>
-  ),
 };
 
 const SKILL_PILLARS = [
@@ -166,13 +153,6 @@ const SKILL_PILLARS = [
     description:
       "Object-oriented programming, data structures, problem-solving, and backend scripting foundations.",
     tools: ["Python", "Java"],
-  },
-  {
-    eyebrow: "AI Video",
-    title: "AI Ad Video Creation",
-    description:
-      "Scripting, directing, and producing commercial and performance marketing video ads for brands and agencies.",
-    tools: ["Google Vids", "Veo", "Claude"],
   },
 ];
 
@@ -192,11 +172,11 @@ const JOURNEY_ITEMS: JourneyItem[] = [
   {
     year: "Oct 2026 – Present",
     badge: "Remote • Chennai",
-    title: "Developer & AI Video Creator — Strategy 360",
+    title: "Software Developer — Strategy 360",
     institution: "Strategy 360 Agency",
     location: "Chennai (Remote)",
     summary:
-      "Working remotely for Strategy 360 clients — building dynamic websites, Flutter mobile apps, domain integration & deployment, Google Play Store app launches, and AI commercial video ads.",
+      "Working remotely for Strategy 360 clients — building dynamic websites, Flutter mobile apps, domain integration & deployment, and Google Play Store app launches.",
     iconType: "work",
   },
   {
@@ -357,7 +337,6 @@ const WORK_SLUGS = [
   "bubbleworks-pos",
   "appu-canteen-pos",
   "aletheia-compliance",
-  "strategy360-commercial-production-ad",
 ] as const;
 
 const COURSE_CREDENTIALS = [
@@ -407,7 +386,7 @@ export default function DhineshPortfolioPage() {
                       Dhinesh V
                     </h1>
                     <p className="text-lg sm:text-xl font-bold text-[#10b981]">
-                      Website &amp; Mobile Engineer &bull; AI Video Creator
+                      Website &amp; Mobile Application Engineer
                     </p>
                   </div>
                 </FadeUp>
@@ -441,7 +420,7 @@ export default function DhineshPortfolioPage() {
 
                 <FadeUp delay={140} duration={600} yOffset={16}>
                   <p className="text-base sm:text-[17px] text-slate-600 leading-relaxed max-w-2xl">
-                    I build production Next.js web platforms, Google Play Store Flutter mobile apps, offline-first POS billing systems, and commercial AI video ads for direct businesses in Erode and digital agencies in Chennai.
+                    I build production Next.js web platforms, Google Play Store Flutter mobile apps, and offline-first POS billing systems for direct businesses in Erode and digital agencies in Chennai.
                   </p>
                 </FadeUp>
 
@@ -469,7 +448,7 @@ export default function DhineshPortfolioPage() {
                     <div className="relative aspect-square w-full rounded-2xl overflow-hidden bg-slate-100">
                       <Image
                         src="/profile.webp"
-                        alt="Dhinesh V — Website & Mobile Engineer, AI Video Creator"
+                        alt="Dhinesh V — Website & Mobile Application Engineer"
                         fill
                         priority
                         className="object-cover object-center"

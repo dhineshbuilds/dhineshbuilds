@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  /* DhineshBuilds Brand Theme: Deep Navy (#0F172A), Emerald (#10B981) & Off-White (#F8FAFC) */
+  /* DhineshBuilds Clean Light Theme: Crisp #F8FAFC, Deep Navy #0F172A, Surgical Emerald #10B981 */
   --background: #f8fafc;
-  --background-alt: #ecfdf5;
+  --background-alt: #ffffff;
   --foreground: #0f172a;
   --muted: #475569;
   --surface: #ffffff;
   --surface-border: #e2e8f0;
   
-  /* Primary & Accent Tones */
+  /* Primary (Deep Navy) & Surgical Accent (Emerald) */
   --accent-cyan: #34d399;
   --accent-azure: #10b981;
   --accent-sapphire: #047857;
-  --primary: #10b981;
-  --primary-hover: #059669;
-  --primary-foreground: #ffffff;
-  --focus-ring: rgba(16, 185, 129, 0.4);
+  --primary: #0f172a;
+  --primary-hover: #1e293b;
+  --primary-foreground: #f8fafc;
+  --focus-ring: rgba(16, 185, 129, 0.35);
 }
 
 @theme inline {
@@ -97,12 +97,10 @@ video {
   outline-offset: 2px;
 }
 
-/* Subtle Engineering Grid Backdrop */
+/* Subtle Architectural Grid Backdrop */
 .bg-tech-grid {
-  background-size: 40px 40px;
-  background-image: 
-    linear-gradient(to right, rgba(16, 185, 129, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(16, 185, 129, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
 }
 
 /* Hero Section Keyframe Animations */

@@ -7,432 +7,147 @@ interface ContactCTAProps {
   headingHighlight?: string;
 }
 
+const PHONE_DISPLAY = "+91 90258 73422";
+const PHONE_RAW = "+919025873422";
+const WHATSAPP_URL = `https://wa.me/919025873422?text=${encodeURIComponent(
+  "Hi DhineshBuilds, I'd like to discuss a project."
+)}`;
+const EMAIL = "dhineshbuilder@gmail.com";
+
 export default function ContactCTA({
-  headingPrefix = "Get in",
-  headingHighlight = "Touch",
+  headingPrefix = "Let's Build",
+  headingHighlight = "Something Real.",
 }: ContactCTAProps) {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    subject: "",
-    message: "",
-  });
+  const [copied, setCopied] = useState<"phone" | "email" | null>(null);
 
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle");
-  const [errorMessage, setErrorMessage] = useState("");
-  const [copiedEmail, setCopiedEmail] = useState(false);
-  const [copiedPhone, setCopiedPhone] = useState(false);
-
-  const emailAddress = "dhineshbuilder@gmail.com";
-  const phoneNumber = "+91 90258 73422";
-  const phoneClean = "919025873422";
-
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-  ) => {
-    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
-  };
-
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText(emailAddress);
-    setCopiedEmail(true);
-    setTimeout(() => setCopiedEmail(false), 2200);
-  };
-
-  const handleCopyPhone = () => {
-    navigator.clipboard.writeText(phoneNumber);
-    setCopiedPhone(true);
-    setTimeout(() => setCopiedPhone(false), 2200);
-  };
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
-      return;
-    }
-
-    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
-
-    // Graceful fallback to mailto if key is not yet set in .env.local
-    if (!accessKey || accessKey.includes("your_web3forms_access_key")) {
-      const mailtoSubject = encodeURIComponent(
-        formData.subject || `Project Inquiry from ${formData.name}`
-      );
-      const mailtoBody = encodeURIComponent(
-        `Hi Dhinesh,\n\nName: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}\n`
-      );
-      window.location.href = `mailto:${emailAddress}?subject=${mailtoSubject}&body=${mailtoBody}`;
-      setSubmitStatus("success");
-      return;
-    }
-
-    setIsSubmitting(true);
-    setSubmitStatus("idle");
-    setErrorMessage("");
-
-    try {
-      const response = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          access_key: accessKey,
-          name: formData.name,
-          email: formData.email,
-          subject: formData.subject || `Portfolio Message from ${formData.name}`,
-          message: formData.message,
-          from_name: "Dhinesh Portfolio Contact Form",
-        }),
-      });
-
-      const data = await response.json();
-
-      if (data.success) {
-        setSubmitStatus("success");
-        setFormData({ name: "", email: "", subject: "", message: "" });
-      } else {
-        setSubmitStatus("error");
-        setErrorMessage(data.message || "Failed to send message. Please try again.");
-      }
-    } catch {
-      setSubmitStatus("error");
-      setErrorMessage("Network error. Please reach out via email directly.");
-    } finally {
-      setIsSubmitting(false);
-    }
+  const handleCopy = (type: "phone" | "email", value: string) => {
+    navigator.clipboard.writeText(value);
+    setCopied(type);
+    setTimeout(() => setCopied(null), 2000);
   };
 
   return (
     <section
       id="contact"
-      className="scroll-mt-16 relative py-8 sm:py-10 px-4 sm:px-6 lg:px-8 bg-white text-slate-900 border-t border-[#bfd8f6]/60"
+      className="scroll-mt-24 py-14 sm:py-20 px-6 sm:px-8 lg:px-12 bg-[#f8fafc] border-t border-slate-200/80"
     >
-      <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
-        
-        {/* ========================================================================= */}
-        {/* SECTION HEADER                                                            */}
-        {/* ========================================================================= */}
-        <div className="text-center max-w-2xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold text-slate-800 bg-[#f8fbfe] border border-[#bfd8f6] shadow-xs">
+      <div className="max-w-6xl mx-auto space-y-8">
+        {/* Compact Header */}
+        <div className="max-w-2xl space-y-3 text-left">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 shadow-2xs">
             <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#10b981] opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#10b981]" />
             </span>
-            <span>Available for New Projects &amp; Roles</span>
+            <span className="font-mono text-[11px] font-semibold tracking-wider uppercase text-slate-600">
+              Direct Contact • No Forms
+            </span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-black text-slate-900 tracking-tight leading-[1.1]">
+          <h2 className="font-heading text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight leading-tight">
             {headingPrefix}{" "}
-            <span className="bg-gradient-to-r from-[#059669] to-[#34d399] bg-clip-text text-transparent">
-              {headingHighlight}
-            </span>
+            <span className="text-[#10b981]">{headingHighlight}</span>
           </h2>
 
-          <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-            Have a project in mind, mobile app, realistic AI video commercial, or engineering role? Send a message below or reach out directly.
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Skip the forms — reach out directly on WhatsApp, phone, or email for
+            a fast reply from Erode, Tamil Nadu – 638009.
           </p>
         </div>
 
-        {/* ========================================================================= */}
-        {/* DUAL-COLUMN LAYOUT (Like the Contact Page)                                */}
-        {/* ========================================================================= */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
-          
-          {/* ----------------------------------------------------------------------- */}
-          {/* LEFT COLUMN: Send a Message Form (7 cols)                               */}
-          {/* ----------------------------------------------------------------------- */}
-          <div className="lg:col-span-7">
-            <div className="rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-6 sm:p-8 shadow-[0_8px_30px_rgba(5,150,105,0.06)]">
-              {/* Form Header */}
-              <div className="flex items-center gap-3 pb-5 border-b border-[#e2ecf8] mb-5">
-                <div className="w-10 h-10 rounded-xl bg-[#059669]/10 text-[#059669] flex items-center justify-center shrink-0">
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.9} d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
-                  </svg>
-                </div>
-                <div>
-                  <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
-                    Send a Message
-                  </h3>
-                  <p className="text-xs text-slate-500">
-                    I usually respond within 24 hours.
-                  </p>
-                </div>
-              </div>
-
-              {/* Form */}
-              <form onSubmit={handleSubmit} className="space-y-4 text-left">
-                {/* Name */}
-                <div className="space-y-1">
-                  <label htmlFor="cta-name" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Your Name <span className="text-[#059669]">*</span>
-                  </label>
-                  <input
-                    id="cta-name"
-                    name="name"
-                    type="text"
-                    required
-                    value={formData.name}
-                    onChange={handleChange}
-                    placeholder="John Doe"
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
-                  />
-                </div>
-
-                {/* Email */}
-                <div className="space-y-1">
-                  <label htmlFor="cta-email" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Email Address <span className="text-[#059669]">*</span>
-                  </label>
-                  <input
-                    id="cta-email"
-                    name="email"
-                    type="email"
-                    required
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder="john@example.com"
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
-                  />
-                </div>
-
-                {/* Subject */}
-                <div className="space-y-1">
-                  <label htmlFor="cta-subject" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Subject
-                  </label>
-                  <input
-                    id="cta-subject"
-                    name="subject"
-                    type="text"
-                    value={formData.subject}
-                    onChange={handleChange}
-                    placeholder="Mobile App / Web Platform / AI Video Ad Commission"
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs"
-                  />
-                </div>
-
-                {/* Message */}
-                <div className="space-y-1">
-                  <label htmlFor="cta-message" className="text-xs font-bold uppercase tracking-wider text-slate-600 block">
-                    Message <span className="text-[#059669]">*</span>
-                  </label>
-                  <textarea
-                    id="cta-message"
-                    name="message"
-                    required
-                    rows={4}
-                    value={formData.message}
-                    onChange={handleChange}
-                    placeholder="Tell me about your project, mobile app, AI video ad, timeline, or requirements..."
-                    className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#bfd8f6] text-slate-900 placeholder:text-slate-400 text-sm focus:outline-hidden focus:border-[#059669] focus:ring-2 focus:ring-[#059669]/20 transition-all shadow-2xs resize-y"
-                  />
-                </div>
-
-                {/* Submit Button */}
-                <div className="pt-2">
-                  <button
-                    type="submit"
-                    disabled={isSubmitting}
-                    className={`w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#059669] to-[#34d399] text-white font-bold text-sm shadow-[0_8px_25px_rgba(5,150,105,0.25)] hover:shadow-[0_12px_32px_rgba(5,150,105,0.35)] transition-all cursor-pointer group ${
-                      isSubmitting
-                        ? "opacity-75 cursor-not-allowed pointer-events-none"
-                        : "hover:scale-[1.01] active:scale-[0.99]"
-                    }`}
-                  >
-                    {isSubmitting ? (
-                      <>
-                        <svg className="w-4 h-4 animate-spin text-white" fill="none" viewBox="0 0 24 24">
-                          <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                          <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z" />
-                        </svg>
-                        <span>Sending Message...</span>
-                      </>
-                    ) : (
-                      <>
-                        <svg
-                          className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                          fill="none"
-                          viewBox="0 0 24 24"
-                          stroke="currentColor"
-                        >
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
-                        </svg>
-                        <span>Send Message</span>
-                      </>
-                    )}
-                  </button>
-                </div>
-
-                {/* Success Feedback */}
-                {submitStatus === "success" && (
-                  <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm flex items-start justify-between gap-3 animate-in fade-in">
-                    <div className="flex items-start gap-2.5">
-                      <svg className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
-                      </svg>
-                      <div>
-                        <p className="font-bold">Thank you! Your message was sent successfully.</p>
-                        <p className="text-xs text-emerald-700/90 pt-0.5">I will review your message and reply within 24 hours.</p>
-                      </div>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => setSubmitStatus("idle")}
-                      className="text-emerald-700 hover:text-emerald-900 font-bold p-1 cursor-pointer"
-                      title="Dismiss"
-                    >
-                      ✕
-                    </button>
-                  </div>
-                )}
-
-                {/* Error Feedback */}
-                {submitStatus === "error" && (
-                  <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs sm:text-sm flex items-start justify-between gap-3 animate-in fade-in">
-                    <div className="flex items-start gap-2.5">
-                      <svg className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                      </svg>
-                      <div>
-                        <p className="font-bold">Message could not be delivered.</p>
-                        <p className="text-xs text-rose-700/90 pt-0.5">{errorMessage || "Please email me directly."}</p>
-                      </div>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => setSubmitStatus("idle")}
-                      className="text-rose-700 hover:text-rose-900 font-bold p-1 cursor-pointer"
-                      title="Dismiss"
-                    >
-                      ✕
-                    </button>
-                  </div>
-                )}
-              </form>
-            </div>
-          </div>
-
-          {/* ----------------------------------------------------------------------- */}
-          {/* RIGHT COLUMN: Contact Information Cards (5 cols)                         */}
-          {/* ----------------------------------------------------------------------- */}
-          <div className="lg:col-span-5 space-y-4">
-            
-            {/* Header */}
-            <div className="flex items-center gap-3 pb-1 px-1">
-              <div className="w-10 h-10 rounded-xl bg-[#059669]/10 text-[#059669] flex items-center justify-center shrink-0">
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <rect x="3" y="4" width="18" height="16" rx="3" strokeWidth={1.9} />
-                  <circle cx="9" cy="10" r="2.5" strokeWidth={1.9} />
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.9} d="M15 9h2m-2 4h2M6 16.5c.8-1.5 2-2 3-2s2.2.5 3 2m3-2.5h2" />
+        {/* 3 Direct Redirect Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+          {/* WhatsApp Direct (Primary Highlight) */}
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group rounded-2xl bg-[#0f172a] text-[#f8fafc] border border-[#0f172a] hover:border-[#10b981] p-6 shadow-sm hover:shadow-lg transition-all duration-200 flex flex-col justify-between gap-6"
+          >
+            <div className="flex items-center justify-between">
+              <div className="w-11 h-11 rounded-xl bg-[#10b981] text-[#0f172a] flex items-center justify-center shrink-0">
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3-1.297-4.969-4.328-5.125-4.531-.141-.203-1.219-1.625-1.219-3.094s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375h.578c.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.109.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.875.891 2.203 1.047.313.156.531.234.609.359.078.125.078.734-.172 1.438z" />
                 </svg>
               </div>
-              <div>
-                <h3 className="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
-                  Contact Information
-                </h3>
-                <p className="text-xs text-slate-500">
-                  Direct reach-out channels
-                </p>
-              </div>
+              <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#34d399]">
+                Fastest ↗
+              </span>
             </div>
 
-            {/* CARD 1: Email */}
-            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
-              <div className="flex items-start gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                  </svg>
-                </div>
+            <div className="space-y-1">
+              <p className="text-xs font-mono uppercase tracking-wider text-slate-400">
+                WhatsApp Chat
+              </p>
+              <p className="font-heading text-lg sm:text-xl font-bold text-white">
+                {PHONE_DISPLAY}
+              </p>
+              <p className="text-xs text-slate-300 pt-1 group-hover:text-[#34d399] transition-colors">
+                Open WhatsApp chat →
+              </p>
+            </div>
+          </a>
 
-                <div className="space-y-1 min-w-0 flex-1">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
-                    Email Address
-                  </span>
-                  <a
-                    href={`mailto:${emailAddress}`}
-                    className="text-xs sm:text-sm font-bold text-slate-900 hover:text-[#059669] transition-colors block truncate"
-                  >
-                    {emailAddress}
-                  </a>
-
-                  <div className="pt-2 flex flex-wrap items-center gap-2">
-                    <a
-                      href={`mailto:${emailAddress}`}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#059669] hover:bg-[#005bb5] shadow-xs hover:shadow transition-all active:scale-95"
-                    >
-                      <span>Send Email</span>
-                      <span className="text-[10px] opacity-80">↗</span>
-                    </a>
-
-                    <button
-                      type="button"
-                      onClick={handleCopyEmail}
-                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
-                        copiedEmail
-                          ? "bg-emerald-50 text-emerald-700 border border-emerald-300"
-                          : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#059669] hover:border-[#059669]"
-                      }`}
-                    >
-                      {copiedEmail ? "Copied!" : "Copy Address"}
-                    </button>
-                  </div>
-                </div>
+          {/* Phone Call Direct */}
+          <div className="group rounded-2xl bg-white border border-slate-200 hover:border-[#0f172a] p-6 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-6">
+            <div className="flex items-center justify-between">
+              <div className="w-11 h-11 rounded-xl bg-slate-100 border border-slate-200 text-[#0f172a] flex items-center justify-center shrink-0 group-hover:bg-[#0f172a] group-hover:text-white transition-colors">
+                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
               </div>
+              <button
+                type="button"
+                onClick={() => handleCopy("phone", PHONE_DISPLAY)}
+                className="text-[11px] font-semibold px-2.5 py-1 rounded-lg border border-slate-200 text-slate-600 hover:text-[#0f172a] hover:border-slate-300 transition-colors cursor-pointer"
+              >
+                {copied === "phone" ? "Copied!" : "Copy"}
+              </button>
             </div>
 
-            {/* CARD 2: Phone & WhatsApp */}
-            <div className="group rounded-2xl border-2 border-[#bfd8f6] ring-1 ring-slate-900/5 bg-[#f8fbfe] p-5 hover:border-[#059669] hover:shadow-[0_6px_20px_rgba(5,150,105,0.08)] transition-all text-left">
-              <div className="flex items-start gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-[#edf5fe] border border-[#bfd8f6] text-[#059669] flex items-center justify-center shrink-0 group-hover:scale-105 group-hover:bg-[#059669] group-hover:text-white transition-all">
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                  </svg>
-                </div>
-
-                <div className="space-y-1 min-w-0 flex-1">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
-                    Phone &amp; WhatsApp
-                  </span>
-                  <span className="text-xs sm:text-sm font-bold text-slate-900 block">
-                    {phoneNumber}
-                  </span>
-
-                  <div className="pt-2 flex flex-wrap items-center gap-2">
-                    <a
-                      href={`https://wa.me/${phoneClean}?text=${encodeURIComponent("Hi Dhinesh, I saw your portfolio and would like to connect.")}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 hover:border-emerald-300 shadow-xs transition-all active:scale-95"
-                    >
-                      <span>WhatsApp</span>
-                      <span className="text-[10px] opacity-80">↗</span>
-                    </a>
-
-                    <button
-                      type="button"
-                      onClick={handleCopyPhone}
-                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
-                        copiedPhone
-                          ? "bg-emerald-50 text-emerald-700 border border-emerald-300"
-                          : "bg-white text-slate-700 border border-[#bfd8f6] hover:bg-[#f0f7ff] hover:text-[#059669] hover:border-[#059669]"
-                      }`}
-                    >
-                      {copiedPhone ? "Copied!" : "Copy Number"}
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-
+            <a href={`tel:${PHONE_RAW}`} className="space-y-1 block">
+              <p className="text-xs font-mono uppercase tracking-wider text-slate-400">
+                Phone Call
+              </p>
+              <p className="font-heading text-lg sm:text-xl font-bold text-[#0f172a]">
+                {PHONE_DISPLAY}
+              </p>
+              <p className="text-xs text-slate-600 pt-1 group-hover:text-[#059669] transition-colors">
+                Call directly →
+              </p>
+            </a>
           </div>
 
-        </div>
+          {/* Email Direct */}
+          <div className="group rounded-2xl bg-white border border-slate-200 hover:border-[#0f172a] p-6 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-6">
+            <div className="flex items-center justify-between">
+              <div className="w-11 h-11 rounded-xl bg-slate-100 border border-slate-200 text-[#0f172a] flex items-center justify-center shrink-0 group-hover:bg-[#0f172a] group-hover:text-white transition-colors">
+                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <button
+                type="button"
+                onClick={() => handleCopy("email", EMAIL)}
+                className="text-[11px] font-semibold px-2.5 py-1 rounded-lg border border-slate-200 text-slate-600 hover:text-[#0f172a] hover:border-slate-300 transition-colors cursor-pointer"
+              >
+                {copied === "email" ? "Copied!" : "Copy"}
+              </button>
+            </div>
 
+            <a href={`mailto:${EMAIL}`} className="space-y-1 block min-w-0">
+              <p className="text-xs font-mono uppercase tracking-wider text-slate-400">
+                Email
+              </p>
+              <p className="font-heading text-base sm:text-lg font-bold text-[#0f172a] truncate">
+                {EMAIL}
+              </p>
+              <p className="text-xs text-slate-600 pt-1 group-hover:text-[#059669] transition-colors">
+                Send an email →
+              </p>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );

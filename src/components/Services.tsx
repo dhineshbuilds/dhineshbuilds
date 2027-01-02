@@ -43,22 +43,6 @@ const servicesList: ServiceItem[] = [
     ),
   },
   {
-    id: "ai-video-ads",
-    title: "AI Video Ads",
-    description:
-      "High-converting 9:16 vertical product commercials engineered to drive real sales.",
-    icon: (cls = "w-5 h-5") => (
-      <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={2}
-          d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
-        />
-      </svg>
-    ),
-  },
-  {
     id: "backend-cloud",
     title: "Real-Time Cloud & APIs",
     description:
@@ -119,12 +103,12 @@ export default function Services() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            Software Development &amp; AI Video Creation
+            Software, Web &amp; Mobile Engineering
           </h2>
         </div>
 
-        {/* Ultra-Slim 4-Column Strip */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+        {/* Clean 3-Column Strip */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {servicesList.map((service, index) => (
             <div
               key={service.id}

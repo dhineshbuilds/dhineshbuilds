@@ -11,7 +11,7 @@ const faqs = [
   {
     question: "How long does it take to build and launch?",
     answer:
-      "AI video ads take around 48 hours, business websites take 1–2 weeks, and custom mobile apps or POS/billing software usually take 2–6 weeks.",
+      "Business websites take 1–2 weeks, and custom mobile apps or POS/billing software usually take 2–6 weeks.",
   },
   {
     question: "Will it work properly on mobile phones and tablets?",
@@ -103,7 +103,7 @@ export default function ServicesFAQ() {
                   <span
                     className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#10b981] text-white rotate-180"
+                        ? "bg-[#0f172a] text-[#f8fafc] rotate-180"
                         : "bg-slate-100 text-slate-600"
                     }`}
                   >

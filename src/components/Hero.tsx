@@ -2,132 +2,95 @@
 
 import Link from "next/link";
 import { TOTAL_PROJECTS_COUNT } from "@/data/projectsData";
-
-const HERO_PILLARS = [
-  {
-    title: "Web Platforms",
-    description: "Custom websites, e-commerce & client portals.",
-    href: "/builds?category=websites",
-    icon: (
-      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
-      </svg>
-    ),
-  },
-  {
-    title: "Mobile Apps",
-    description: "Cross-platform iOS & Android applications.",
-    href: "/builds?category=mobile",
-    icon: (
-      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-      </svg>
-    ),
-  },
-  {
-    title: "POS & Billing",
-    description: "Cloud & offline-first billing with thermal print.",
-    href: "/builds?category=business",
-    icon: (
-      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z" />
-      </svg>
-    ),
-  },
-  {
-    title: "AI Video Ads",
-    description: "Studio-grade commercial reels & brand campaigns.",
-    href: "/builds?category=ai-videos",
-    icon: (
-      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-      </svg>
-    ),
-  },
-];
+import Hero3DMonogram from "@/components/Hero3DMonogram";
 
 export default function Hero() {
   return (
     <section
       id="home"
-      className="relative pt-28 sm:pt-36 pb-14 sm:pb-20 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/60 bg-tech-grid overflow-hidden border-b border-slate-200/80"
+      className="relative pt-32 sm:pt-44 lg:pt-44 pb-14 sm:pb-16 lg:pb-16 px-6 sm:px-8 lg:px-12 bg-[#f8fafc] bg-tech-grid overflow-hidden border-b border-slate-200/80"
     >
       <div
         aria-hidden="true"
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[420px] rounded-full bg-gradient-to-b from-[#10b981]/8 to-transparent blur-3xl pointer-events-none -z-10"
+        className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-white via-[#f8fafc]/80 to-transparent pointer-events-none"
       />
 
-      <div className="max-w-6xl w-full mx-auto flex flex-col items-center text-center space-y-6 sm:space-y-7">
-        {/* Brand Eyebrow */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs">
-          <span className="w-2 h-2 rounded-full bg-[#10b981]" />
-          <span className="text-[11px] sm:text-xs font-mono font-bold tracking-wider uppercase text-slate-700">
-            DhineshBuilds • Software &amp; AI Studio
-          </span>
-        </div>
+      <div className="relative max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+        {/* Left Column: Crisp Copy & CTAs — flush with navbar logo */}
+        <div className="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
+          {/* Minimal Eyebrow Pill */}
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs">
+            <span className="w-2 h-2 rounded-full bg-[#10b981]" />
+            <span className="text-[11px] font-mono font-medium tracking-wider uppercase text-slate-600">
+              Software Engineering Studio • India
+            </span>
+          </div>
 
-        {/* Concrete Value Proposition Headline */}
-        <h1 className="text-3xl sm:text-5xl lg:text-[56px] font-black text-[#0f172a] tracking-tight leading-[1.08] max-w-4xl">
-          Custom Apps, POS Software &amp; AI Video
-          <span className="block text-[#10b981] mt-1">
-            Built for Real Businesses.
-          </span>
-        </h1>
-
-        {/* Concise 1-Sentence Description */}
-        <p className="text-sm sm:text-base lg:text-lg text-slate-600 max-w-2xl leading-relaxed">
-          We design and ship production web platforms, mobile apps, billing POS
-          systems, and commercial AI video campaigns — from idea to launch.
-        </p>
-
-        {/* Primary & Secondary CTAs */}
-        <div className="flex flex-wrap items-center justify-center gap-3.5 pt-1">
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs hover:shadow-md transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
-          >
-            <span>Start a Project</span>
-            <span aria-hidden="true">→</span>
-          </Link>
-
-          <Link
-            href="/builds"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold border border-slate-300 bg-white text-[#0f172a] hover:border-[#10b981] hover:text-[#10b981] shadow-2xs transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
-          >
-            <span>Explore {TOTAL_PROJECTS_COUNT} Builds</span>
-          </Link>
-        </div>
-
-        {/* 4-Column Capability Bento Strip */}
-        <div className="w-full pt-4 sm:pt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 text-left">
-          {HERO_PILLARS.map((pillar) => (
-            <Link
-              key={pillar.title}
-              href={pillar.href}
-              className="group rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] p-5 shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-4"
-            >
-              <div className="flex items-center justify-between">
-                <div className="w-10 h-10 rounded-xl bg-[#ecfdf5] border border-[#a7f3d0] text-[#10b981] flex items-center justify-center group-hover:bg-[#10b981] group-hover:text-white group-hover:border-[#10b981] transition-colors">
-                  {pillar.icon}
-                </div>
-                <span
+          {/* Crisp 2-Line Display Headline */}
+          <h1 className="mt-6 font-heading text-4xl sm:text-5xl lg:text-[46px] xl:text-[50px] font-extrabold text-[#0f172a] tracking-[-0.03em] leading-[1.1]">
+            <span className="sm:whitespace-nowrap">Custom Software &amp; Apps</span>
+            <span className="block mt-1.5">
+              Built for{" "}
+              <span className="relative inline-block whitespace-nowrap">
+                Real Businesses
+                <svg
                   aria-hidden="true"
-                  className="text-sm font-bold text-slate-300 group-hover:text-[#10b981] group-hover:translate-x-0.5 transition-all"
+                  viewBox="0 0 280 14"
+                  preserveAspectRatio="none"
+                  className="absolute left-0 -bottom-2 w-full h-3 text-[#10b981]"
                 >
-                  →
-                </span>
-              </div>
+                  <path
+                    d="M2 10 Q 140 1, 278 9"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="3.2"
+                    strokeLinecap="round"
+                  />
+                </svg>
+              </span>
+              <span className="text-[#10b981]">.</span>
+            </span>
+          </h1>
 
-              <div className="space-y-1">
-                <h2 className="text-base font-bold text-[#0f172a] group-hover:text-[#10b981] transition-colors">
-                  {pillar.title}
-                </h2>
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  {pillar.description}
-                </p>
-              </div>
+          {/* Balanced 2-Line Subtitle (no orphan word) */}
+          <p className="mt-7 text-base sm:text-[17px] text-slate-600 max-w-[540px] leading-relaxed">
+            Production web platforms, cross-platform mobile apps, and offline-first
+            POS billing systems — engineered from idea to launch.
+          </p>
+
+          {/* Primary (#0F172A) & Secondary CTAs */}
+          <div className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+            <Link
+              href="/#contact"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold border border-transparent text-[#f8fafc] bg-[#0f172a] hover:bg-slate-800 shadow-xs hover:shadow-md transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
+            >
+              <span>Start a Project</span>
+              <span aria-hidden="true">→</span>
             </Link>
-          ))}
+
+            <Link
+              href="/builds"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold border border-slate-300 bg-white text-[#0f172a] hover:border-slate-400 hover:bg-slate-50 shadow-2xs transition-all active:translate-y-px focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#10b981]"
+            >
+              <span>Explore {TOTAL_PROJECTS_COUNT} Builds</span>
+            </Link>
+          </div>
+
+          {/* Subtle Proof Line */}
+          <div className="mt-7 flex flex-wrap items-center justify-center lg:justify-start gap-x-3 gap-y-1 text-xs font-medium text-slate-500">
+            <span>Fixed Pricing</span>
+            <span className="text-slate-300" aria-hidden="true">•</span>
+            <span>Fast Delivery</span>
+            <span className="text-slate-300" aria-hidden="true">•</span>
+            <span>Full Ownership</span>
+            <span className="text-slate-300" aria-hidden="true">•</span>
+            <span>Direct Support</span>
+          </div>
+        </div>
+
+        {/* Right Column: Interactive 3D Isometric DB Monogram — anchored right to align with CTA */}
+        <div className="lg:col-span-5 flex items-center justify-center lg:justify-end">
+          <Hero3DMonogram />
         </div>
       </div>
     </section>

@@ -9,16 +9,16 @@ import ServicesFAQ from "@/components/ServicesFAQ";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services — Custom Software, Web, Mobile, AI & Video",
+  title: "Services — Custom Software, Web, Mobile & AI Automation",
   description:
-    "Explore DhineshBuilds services: Custom Software Development, Web Development, Mobile App Development, AI & Business Automation, AI Video Production, E-commerce Development, and Maintenance & Support.",
+    "Explore DhineshBuilds services: Custom Software Development, Web Development, Mobile App Development, AI & Business Automation, E-commerce Development, and Maintenance & Support.",
   alternates: {
     canonical: `${SITE_URL}/services`,
   },
   openGraph: {
     title: "Services | DhineshBuilds",
     description:
-      "Custom software, web & mobile apps, AI automation, e-commerce, and commercial AI video production.",
+      "Custom software, web & mobile apps, AI workflow automation, e-commerce, and ongoing support.",
     url: `${SITE_URL}/services`,
     images: ["/profile.webp"],
   },
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Services | DhineshBuilds",
     description:
-      "Custom software, web & mobile apps, AI automation, e-commerce, and commercial AI video production.",
+      "Custom software, web & mobile apps, AI workflow automation, e-commerce, and ongoing support.",
     images: ["/profile.webp"],
   },
 };
@@ -60,8 +60,8 @@ export default function ServicesPage() {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors"
+                href="/#contact"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 shadow-xs transition-colors"
               >
                 <span>Get a Free Quote</span>
                 <span aria-hidden="true">→</span>

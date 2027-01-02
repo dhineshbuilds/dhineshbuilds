@@ -6,7 +6,6 @@ import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ProtectedVideoModal from "@/components/ProtectedVideoModal";
 import {
   CategoryKey,
   PROJECTS_DATA,
@@ -33,14 +32,6 @@ const WORK_ORIGINS: Record<string, WorkOrigin> = {
   "aletheia-compliance": { type: "client", label: "Agency • Zapple Digital (Chennai)" },
   "zapple-digital": { type: "client", label: "Agency • Zapple Digital (Chennai)" },
 
-  // Strategy 360 Agency Marketing Campaigns — Chennai, Tamil Nadu (6)
-  "durga-gold-jewellery-ad": { type: "client", label: "Agency • Strategy 360 (Chennai)" },
-  "durga-gold-jewellery-ad-2": { type: "client", label: "Agency • Strategy 360 (Chennai)" },
-  "strategy360-performance-marketing-ad": { type: "client", label: "Agency • Strategy 360 (Chennai)" },
-  "strategy360-commercial-production-ad": { type: "client", label: "Agency • Strategy 360 (Chennai)" },
-  "textile-ecommerce-ad": { type: "client", label: "Agency • Strategy 360 (Chennai)" },
-  "app-development-ad": { type: "client", label: "Agency • Strategy 360 (Chennai)" },
-
   // Direct Clients — Erode, Tamil Nadu (2)
   "invoice-generator": { type: "client", label: "Client • Vela Dry Wash (Erode)" },
   "appu-canteen-pos": { type: "client", label: "Client • Appu Canteen (Erode)" },
@@ -51,7 +42,6 @@ const CATEGORY_TABS: { key: CategoryKey | "all"; label: string }[] = [
   { key: "mobile", label: "Mobile Apps" },
   { key: "websites", label: "Websites" },
   { key: "business", label: "Software & POS" },
-  { key: "ai-videos", label: "AI Videos" },
 ];
 
 const isDemoSlug = (slug: string) => WORK_ORIGINS[slug]?.type === "demo";
@@ -67,7 +57,6 @@ const ALL_SLUGS: string[] = Array.from(
     ...CATEGORY_PROJECT_SLUGS.mobile,
     ...CATEGORY_PROJECT_SLUGS.business,
     ...CATEGORY_PROJECT_SLUGS.websites,
-    ...CATEGORY_PROJECT_SLUGS["ai-videos"],
   ])
 );
 
@@ -77,12 +66,11 @@ function OurWorkContent() {
 
   const categoryParam = searchParams.get("category")?.toLowerCase() as CategoryKey | undefined;
   const activeCategory: CategoryKey | null =
-    categoryParam && ["mobile", "websites", "business", "ai-videos"].includes(categoryParam)
+    categoryParam && ["mobile", "websites", "business"].includes(categoryParam)
       ? categoryParam
       : null;
 
   const [workType, setWorkType] = useState<WorkType>("all");
-  const [activeVideoProject, setActiveVideoProject] = useState<ProjectDetail | null>(null);
 
   const baseSlugs = activeCategory
     ? CATEGORY_PROJECT_SLUGS[activeCategory] || []
@@ -122,7 +110,7 @@ function OurWorkContent() {
 
       <main id="main-content" className="flex-1 bg-white">
         {/* 1. Full-Width Top Banner */}
-        <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/60 bg-tech-grid border-b border-slate-200/80 overflow-hidden">
+        <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-6 sm:px-8 lg:px-12 bg-[#f8fafc] bg-tech-grid border-b border-slate-200/80 overflow-hidden">
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-center gap-8">
             <div className="lg:col-span-7 space-y-3.5 text-left">
               <div className="font-mono text-xs font-bold tracking-wider uppercase text-[#10b981] flex items-center gap-2">
@@ -172,7 +160,7 @@ function OurWorkContent() {
                       onClick={() => handleCategorySelect(tab.key)}
                       className={`inline-flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
                         isActive
-                          ? "bg-[#10b981] text-white border-[#10b981] shadow-xs"
+                          ? "bg-[#0f172a] text-[#f8fafc] border-[#0f172a] shadow-xs"
                           : "bg-white text-slate-700 border-slate-200 hover:border-[#10b981] hover:text-[#10b981]"
                       }`}
                     >
@@ -259,7 +247,7 @@ function OurWorkContent() {
                 <button
                   type="button"
                   onClick={handleResetFilters}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 transition-colors cursor-pointer"
                 >
                   Reset Filters
                 </button>
@@ -271,17 +259,14 @@ function OurWorkContent() {
                 const isDemo = origin?.type === "demo";
                 const originLabel = origin?.label || (isDemo ? "Demo / Prototype" : "Client & Agency Work");
                 const highlights = project.coreFeatures.slice(0, 3);
-                const isVideoProject = Boolean(project.videoUrl);
                 const previewUrl =
                   project.links.liveUrl ||
                   project.links.playStore ||
-                  project.videoUrl ||
                   project.links.githubUrl ||
-                  "/contact";
-                const isExternal = previewUrl.startsWith("http") || previewUrl.startsWith("/videos/");
-                const actionLabel = isVideoProject
-                  ? "Watch Video"
-                  : project.slug === "invoice-generator"
+                  "/#contact";
+                const isExternal = previewUrl.startsWith("http");
+                const actionLabel =
+                  project.slug === "invoice-generator"
                     ? "Demo Live Preview"
                     : project.links.liveUrl || project.links.playStore
                       ? "Live Preview"
@@ -295,50 +280,26 @@ function OurWorkContent() {
                     className="group rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md transition-all duration-200 p-4 sm:p-6 flex flex-col lg:flex-row gap-5 sm:gap-7 items-stretch"
                   >
                     {/* Left Uncropped 16:10 Image Frame */}
-                    {isVideoProject ? (
-                      <button
-                        type="button"
-                        onClick={() => setActiveVideoProject(project)}
-                        aria-label={`Watch ${project.title}`}
-                        className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden cursor-pointer text-left"
-                      >
-                        <Image
-                          src={project.thumbnail || "/profile.webp"}
-                          alt={project.title}
-                          fill
-                          className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500 ease-out"
-                          sizes="(max-width: 1024px) 100vw, 480px"
-                        />
-                        <span className="absolute inset-0 flex items-center justify-center bg-[#0f172a]/15 group-hover:bg-[#0f172a]/25 transition-colors">
-                          <span className="w-12 h-12 rounded-full bg-[#0f172a]/85 text-white flex items-center justify-center shadow-lg border border-white/25 group-hover:scale-105 transition-transform">
-                            <svg className="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
-                              <path d="M8 5v14l11-7z" />
-                            </svg>
-                          </span>
-                        </span>
-                      </button>
-                    ) : (
-                      <a
-                        href={previewUrl}
-                        target={isExternal ? "_blank" : undefined}
-                        rel={isExternal ? "noopener noreferrer" : undefined}
-                        className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden"
-                      >
-                        <Image
-                          src={project.thumbnail || "/profile.webp"}
-                          alt={project.title}
-                          fill
-                          className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500 ease-out"
-                          sizes="(max-width: 1024px) 100vw, 480px"
-                        />
-                      </a>
-                    )}
+                    <a
+                      href={previewUrl}
+                      target={isExternal ? "_blank" : undefined}
+                      rel={isExternal ? "noopener noreferrer" : undefined}
+                      className="relative w-full lg:w-[440px] xl:w-[480px] aspect-[16/10] shrink-0 rounded-xl bg-slate-50 border border-slate-200 overflow-hidden"
+                    >
+                      <Image
+                        src={project.thumbnail || "/profile.webp"}
+                        alt={project.title}
+                        fill
+                        className="object-contain object-center p-2 group-hover:scale-[1.03] transition-transform duration-500 ease-out"
+                        sizes="(max-width: 1024px) 100vw, 480px"
+                      />
+                    </a>
 
                     {/* Right Details */}
                     <div className="flex-1 flex flex-col justify-between space-y-4 text-left min-w-0 py-1">
                       <div className="space-y-2">
                         <div className="flex flex-wrap items-center gap-2">
-                          <span className="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-[#ecfdf5] text-[#10b981] border border-[#a7f3d0]">
+                          <span className="inline-block px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-[#ecfdf5] text-[#10b981] border border-slate-200">
                             {project.subcategoryTitle}
                           </span>
                           <span
@@ -377,28 +338,15 @@ function OurWorkContent() {
                       </ul>
 
                       <div className="pt-2 flex items-center justify-end border-t border-slate-100">
-                        {isVideoProject ? (
-                          <button
-                            type="button"
-                            onClick={() => setActiveVideoProject(project)}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors cursor-pointer"
-                          >
-                            <span>{actionLabel}</span>
-                            <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                              <path d="M8 5v14l11-7z" />
-                            </svg>
-                          </button>
-                        ) : (
-                          <a
-                            href={previewUrl}
-                            target={isExternal ? "_blank" : undefined}
-                            rel={isExternal ? "noopener noreferrer" : undefined}
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors"
-                          >
-                            <span>{actionLabel}</span>
-                            <span aria-hidden="true">↗</span>
-                          </a>
-                        )}
+                        <a
+                          href={previewUrl}
+                          target={isExternal ? "_blank" : undefined}
+                          rel={isExternal ? "noopener noreferrer" : undefined}
+                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 shadow-xs transition-colors"
+                        >
+                          <span>{actionLabel}</span>
+                          <span aria-hidden="true">↗</span>
+                        </a>
                       </div>
                     </div>
                   </article>
@@ -408,9 +356,9 @@ function OurWorkContent() {
             )}
 
             {/* Bottom CTA Banner */}
-            <section className="rounded-2xl bg-gradient-to-r from-[#ecfdf5] to-[#e6f0fd] border border-[#a7f3d0] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <section className="rounded-2xl bg-gradient-to-r from-[#ecfdf5] to-[#e6f0fd] border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-start sm:items-center gap-4">
-                <div className="w-11 h-11 rounded-xl bg-white border border-[#a7f3d0] flex items-center justify-center text-[#10b981] shrink-0 shadow-2xs">
+                <div className="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-[#10b981] shrink-0 shadow-2xs">
                   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
@@ -426,7 +374,7 @@ function OurWorkContent() {
               </div>
 
               <Link
-                href="/contact"
+                href="/#contact"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-bold text-white bg-[#0f172a] hover:bg-[#10b981] shadow-xs transition-colors shrink-0"
               >
                 <span>Discuss Your Project</span>
@@ -438,12 +386,6 @@ function OurWorkContent() {
       </main>
 
       <Footer />
-
-      <ProtectedVideoModal
-        project={activeVideoProject}
-        originLabel={activeVideoProject ? WORK_ORIGINS[activeVideoProject.slug]?.label : undefined}
-        onClose={() => setActiveVideoProject(null)}
-      />
     </div>
   );
 }

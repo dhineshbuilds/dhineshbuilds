@@ -28,7 +28,7 @@ const orbitNodes: OrbitNode[] = [
     id: "mobile",
     label: "Mobile Apps",
     detail: "Flutter & Android Play Store releases",
-    angleDeg: -38.5,
+    angleDeg: -30,
     popular: true,
     icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -40,7 +40,7 @@ const orbitNodes: OrbitNode[] = [
     id: "ai-automation",
     label: "AI Automation",
     detail: "Workflow bots & smart integrations",
-    angleDeg: 13,
+    angleDeg: 30,
     icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
@@ -48,21 +48,10 @@ const orbitNodes: OrbitNode[] = [
     ),
   },
   {
-    id: "ai-video",
-    label: "AI Video Ads",
-    detail: "9:16 commercial reels built to convert",
-    angleDeg: 64.5,
-    icon: (cls = "w-5 h-5") => (
-      <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-      </svg>
-    ),
-  },
-  {
     id: "ecommerce",
     label: "E-commerce",
     detail: "Online stores, Razorpay & stock sync",
-    angleDeg: 116,
+    angleDeg: 90,
     icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
@@ -73,7 +62,7 @@ const orbitNodes: OrbitNode[] = [
     id: "maintenance",
     label: "Support",
     detail: "Updates, hosting, DNS & uptime care",
-    angleDeg: 167,
+    angleDeg: 150,
     icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
@@ -84,7 +73,7 @@ const orbitNodes: OrbitNode[] = [
     id: "custom-software",
     label: "Custom Software",
     detail: "POS, billing & tailored business tools",
-    angleDeg: 218.5,
+    angleDeg: 210,
     icon: (cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
@@ -113,7 +102,7 @@ export default function ServicesHero() {
   };
 
   return (
-    <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-4 sm:px-8 lg:px-12 bg-[#ecfdf5]/60 bg-tech-grid border-b border-slate-200/80 overflow-hidden">
+    <section className="relative pt-28 sm:pt-32 pb-8 sm:pb-10 px-4 sm:px-8 lg:px-12 bg-[#f8fafc] bg-tech-grid border-b border-slate-200/80 overflow-hidden">
       <div
         aria-hidden="true"
         className="absolute top-0 right-1/4 w-[480px] h-[480px] rounded-full bg-gradient-to-b from-[#10b981]/8 to-transparent blur-3xl pointer-events-none -z-10"
@@ -129,13 +118,13 @@ export default function ServicesHero() {
           </h1>
 
           <p className="animate-fadeIn text-sm sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            From websites, mobile apps, and POS billing software to AI automation and product video ads — we craft reliable digital solutions tailored to your goals.
+            From websites, mobile apps, and offline-first POS billing software to workflow automation — we craft reliable digital solutions tailored to your goals.
           </p>
 
           <div className="animate-fadeIn flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-3.5 pt-1">
             <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-sm hover:shadow-md transition-all active:translate-y-px"
+              href="/#contact"
+              className="inline-flex items-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 shadow-sm hover:shadow-md transition-all active:translate-y-px"
             >
               <span>Get a Quote</span>
               <span aria-hidden="true">→</span>
@@ -227,7 +216,7 @@ export default function ServicesHero() {
                       onClick={() => setActiveIndex(idx)}
                       className={`animate-[spin_36s_linear_infinite_reverse] group-hover/orbit:[animation-play-state:paused] relative w-[68px] h-[68px] sm:w-[88px] sm:h-[88px] lg:w-[94px] lg:h-[94px] rounded-xl sm:rounded-2xl border flex flex-col items-center justify-center gap-1 sm:gap-1.5 px-1 sm:px-2 text-center transition-all duration-300 cursor-pointer ${
                         isActive
-                          ? "bg-[#10b981] text-white border-[#10b981] shadow-[0_12px_28px_rgba(16,185,129,0.38)] scale-110 z-30"
+                          ? "bg-[#0f172a] text-[#f8fafc] border-[#0f172a] shadow-[0_12px_28px_rgba(16,185,129,0.38)] scale-110 z-30"
                           : "bg-white/95 text-slate-800 border-slate-200 shadow-sm hover:border-[#10b981]/60 hover:scale-105"
                       }`}
                     >

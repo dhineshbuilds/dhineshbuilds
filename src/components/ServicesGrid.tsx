@@ -39,15 +39,6 @@ const serviceCards = [
     alt: "3D AI workflow automation and API integration illustration",
   },
   {
-    title: "AI Video Production",
-    description:
-      "Commercial-grade 9:16 vertical product ads, brand reels, and promotional video campaigns designed to drive real customer conversions.",
-    tags: ["Product Ads", "9:16 Reels", "Gemini Veo", "48h Delivery"],
-    ctaLabel: "INQUIRE AI VIDEO",
-    image: "/services/ai-video.jpg",
-    alt: "Dark-mode AI video editing studio and commercial reel preview",
-  },
-  {
     title: "E-commerce Development",
     description:
       "Full-stack online storefronts with product catalogs, secure Razorpay checkout, automated order tracking, and atomic stock locking.",
@@ -72,7 +63,7 @@ export default function ServicesGrid() {
             Engineering solutions. Built for growth.
           </h2>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            From business software and mobile apps to AI automation and video ads, we turn complex requirements into reliable digital products.
+            From business software and mobile apps to AI workflow automation and e-commerce, we turn complex requirements into reliable digital products.
           </p>
         </div>
 
@@ -84,7 +75,7 @@ export default function ServicesGrid() {
               className="group p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md transition-all duration-200 flex flex-col justify-between gap-4"
             >
               {/* Top Realistic Image */}
-              <div className="relative w-full h-44 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden">
+              <div className="relative w-full h-44 rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
                 <Image
                   src={service.image}
                   alt={service.alt}
@@ -118,7 +109,7 @@ export default function ServicesGrid() {
                   </div>
 
                   <Link
-                    href="/contact"
+                    href="/#contact"
                     className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase text-slate-800 bg-slate-100/90 group-hover:bg-[#0f172a] group-hover:text-white transition-colors"
                   >
                     <span>{service.ctaLabel}</span>
@@ -133,7 +124,7 @@ export default function ServicesGrid() {
         {/* 7th Service: Maintenance & Support Full-Width Horizontal Card */}
         <div className="group p-4 sm:p-5 rounded-2xl bg-white border border-slate-200 hover:border-[#10b981] shadow-2xs hover:shadow-md transition-all duration-200 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center">
           {/* Left Realistic Image */}
-          <div className="lg:col-span-4 relative w-full h-44 rounded-xl bg-[#ecfdf5] border border-[#d1fae5] overflow-hidden">
+          <div className="lg:col-span-4 relative w-full h-44 rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
             <Image
               src="/services/maintenance.jpg"
               alt="System security, uptime monitoring, and cloud backup support mockup"
@@ -167,7 +158,7 @@ export default function ServicesGrid() {
               </div>
 
               <Link
-                href="/contact"
+                href="/#contact"
                 className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-bold tracking-wider uppercase text-slate-800 bg-slate-100/90 group-hover:bg-[#0f172a] group-hover:text-white transition-colors shrink-0"
               >
                 <span>INQUIRE SUPPORT</span>

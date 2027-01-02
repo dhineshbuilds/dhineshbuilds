@@ -16,7 +16,7 @@ export default function ComingSoonSection({
   description,
   primaryHref = "/builds",
   primaryLabel = "Explore Builds",
-  secondaryHref = "/contact",
+  secondaryHref = "/#contact",
   secondaryLabel = "Get a Quote",
 }: ComingSoonSectionProps) {
   return (
@@ -25,7 +25,7 @@ export default function ComingSoonSection({
 
       <main
         id="main-content"
-        className="flex-1 flex items-center justify-center pt-32 pb-16 px-6 sm:px-8 bg-[#ecfdf5]/50 bg-tech-grid"
+        className="flex-1 flex items-center justify-center pt-32 pb-16 px-6 sm:px-8 bg-[#f8fafc] bg-tech-grid"
       >
         <div className="max-w-2xl w-full text-center space-y-6 rounded-3xl bg-white border border-slate-200 shadow-sm p-8 sm:p-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold tracking-wider uppercase text-[#10b981] bg-blue-50 border border-blue-200">
@@ -44,7 +44,7 @@ export default function ComingSoonSection({
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link
               href={primaryHref}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#10b981] hover:bg-[#059669] shadow-xs transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold text-white bg-[#0f172a] hover:bg-slate-800 shadow-xs transition-colors"
             >
               <span>{primaryLabel}</span>
               <span aria-hidden="true">→</span>

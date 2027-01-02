@@ -31,7 +31,7 @@ export default function Footer() {
             </div>
 
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
-              Custom software, web platforms, Play Store mobile apps, AI automation, and commercial video production built to grow your business.
+              Custom software, web platforms, Play Store mobile apps, and offline-first POS systems built to grow your business.
             </p>
 
             <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/10 border border-emerald-400/25 text-emerald-300">
@@ -80,7 +80,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  href="/#contact"
                   className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs font-semibold text-white"
                 >
                   Get a Quote →
@@ -117,14 +117,6 @@ export default function Footer() {
                   className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
                 >
                   POS &amp; Billing
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/builds?category=ai-videos"
-                  className="hover:text-[#34d399] transition-colors focus-visible:outline-2 focus-visible:outline-[#34d399] rounded-xs"
-                >
-                  AI Video Ads
                 </Link>
               </li>
             </ul>
@@ -274,7 +266,7 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-center sm:text-left">
             <span>© 2026–2027 DhineshBuilds™. All rights reserved.</span>
             <span className="hidden sm:inline text-slate-600" aria-hidden="true">•</span>
-            <span>Tamil Nadu, India • IST (UTC+5:30)</span>
+            <span>Erode, Tamil Nadu – 638009 • IST (UTC+5:30)</span>
           </div>
 
           <div className="flex items-center">

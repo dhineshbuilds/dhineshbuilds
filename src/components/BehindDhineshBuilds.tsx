@@ -21,7 +21,7 @@ export default function BehindDhineshBuilds() {
               <div className="relative w-full aspect-square rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 shadow-xs">
                 <Image
                   src="/profile.webp"
-                  alt="Dhinesh V — Software Developer & AI Creator"
+                  alt="Dhinesh V — Software Developer"
                   fill
                   className="object-cover object-center"
                   sizes="240px"
@@ -76,16 +76,15 @@ export default function BehindDhineshBuilds() {
                   Dhinesh V
                 </h2>
                 <p className="text-sm sm:text-base font-bold text-[#10b981]">
-                  Software Developer &amp; AI Creator
+                  Web, Mobile &amp; Software Developer
                 </p>
               </div>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-                I&apos;m Dhinesh — a software developer and AI video creator from
-                Tamil Nadu. Through DhineshBuilds, I work with local businesses
-                in Erode and digital agencies in Chennai to build practical web
-                platforms, mobile apps, POS billing systems, and commercial
-                video ads.
+                I&apos;m Dhinesh — a software developer from Erode, Tamil Nadu (638009). Through
+                DhineshBuilds, I work with local businesses in Erode and digital
+                agencies in Chennai to build practical web platforms, mobile
+                apps, and offline-first POS billing systems.
               </p>
 
               <div className="pt-1 flex justify-center md:justify-start">
@@ -101,7 +100,7 @@ export default function BehindDhineshBuilds() {
               </div>
 
               {/* Personal Quote */}
-              <blockquote className="mt-2 w-full rounded-xl bg-[#ecfdf5]/75 border border-[#dce8f8] border-l-4 border-l-[#10b981] px-4 py-3 text-left">
+              <blockquote className="mt-2 w-full rounded-xl bg-slate-50 border border-[#dce8f8] border-l-4 border-l-[#10b981] px-4 py-3 text-left">
                 <p className="text-sm sm:text-[15px] font-bold italic text-[#0f172a] leading-snug">
                   &ldquo;Driven by curiosity. Defined by what I build.&rdquo;
                 </p>

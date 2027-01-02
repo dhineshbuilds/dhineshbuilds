@@ -93,7 +93,7 @@ export default function DeliveryProcess() {
   return (
     <section
       ref={sectionRef}
-      className="py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-[#ecfdf5]/50 bg-tech-grid border-t border-slate-200/80 overflow-hidden"
+      className="py-8 sm:py-10 px-6 sm:px-8 lg:px-12 bg-[#f8fafc] bg-tech-grid border-t border-slate-200/80 overflow-hidden"
     >
       <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
         {/* Left-Aligned Header */}
@@ -145,8 +145,8 @@ export default function DeliveryProcess() {
                     <div
                       className={`w-10 h-10 rounded-xl flex items-center justify-center border transition-colors duration-300 ${
                         isActive
-                          ? "bg-[#10b981] text-white border-[#10b981]"
-                          : "bg-[#ecfdf5] text-[#10b981] border-[#a7f3d0] group-hover:bg-[#10b981] group-hover:text-white group-hover:border-[#10b981]"
+                          ? "bg-[#0f172a] text-[#f8fafc] border-[#0f172a]"
+                          : "bg-slate-100 text-[#0f172a] border-slate-200 group-hover:bg-[#10b981] group-hover:text-white group-hover:border-[#10b981]"
                       }`}
                     >
                       {item.icon("w-5 h-5")}
@@ -179,7 +179,7 @@ export default function DeliveryProcess() {
                 {hasNext && (
                   <div
                     aria-hidden="true"
-                    className="hidden lg:flex absolute -right-3.5 top-1/2 -translate-y-1/2 z-20 items-center justify-center w-5 h-5 rounded-full bg-white border border-[#a7f3d0] shadow-xs pointer-events-none"
+                    className="hidden lg:flex absolute -right-3.5 top-1/2 -translate-y-1/2 z-20 items-center justify-center w-5 h-5 rounded-full bg-white border border-slate-200 shadow-xs pointer-events-none"
                   >
                     <svg
                       className={`w-3 h-3 transition-transform duration-300 ${

@@ -6,12 +6,12 @@ const HOME_FAQS = [
   {
     question: "What does DhineshBuilds specialize in?",
     answer:
-      "We build custom web platforms and e-commerce stores, cross-platform mobile apps (Android & iOS), cloud and offline-first POS billing software, and commercial AI video campaigns for growing brands.",
+      "We build custom web platforms and e-commerce stores, cross-platform mobile apps (Android & iOS), and cloud and offline-first POS billing software for growing brands.",
   },
   {
     question: "Do you work with both direct businesses and digital agencies?",
     answer:
-      "Yes. We partner directly with local and remote businesses (such as retail shops, laundries, and canteens) as well as digital marketing agencies that need reliable web engineering or AI video production for their client campaigns.",
+      "Yes. We partner directly with local and remote businesses (such as retail shops, laundries, and canteens) as well as digital agencies that need reliable web and mobile engineering for their clients.",
   },
   {
     question: "Can your POS and billing software work offline and print thermal receipts?",
@@ -21,7 +21,7 @@ const HOME_FAQS = [
   {
     question: "How long does a typical project take to launch?",
     answer:
-      "Commercial AI video ads are typically delivered within 48 hours. Business websites usually take 1–2 weeks, while custom web platforms, POS systems, and mobile apps take 2–6 weeks depending on features and integrations.",
+      "Business websites usually take 1–2 weeks, while custom web platforms, POS systems, and mobile apps take 2–6 weeks depending on features and integrations.",
   },
   {
     question: "How does pricing work, and do I own my website or software?",
@@ -87,7 +87,7 @@ export default function HomeFAQ() {
                     aria-hidden="true"
                     className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200 ${
                       isOpen
-                        ? "bg-[#10b981] text-white rotate-180"
+                        ? "bg-[#0f172a] text-[#f8fafc] rotate-180"
                         : "bg-slate-100 text-slate-600 rotate-0"
                     }`}
                   >
